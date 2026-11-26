@@ -4012,6 +4012,31 @@ knowledge-needs:
       description: Wants to add an AWS-powered chatbot to an OutSystems app when a
         Forge component isn't available, so users can interact with the app
         through a conversational interface.
+  - name: REST payload logging
+    id: rest-payload-logging
+    description: Wants to capture the request and response payloads of a failed REST call in ODC, so they can read what the call sent and received when diagnosing an integration issue.
+    subtopics:
+    - name: Understand REST log levels
+      id: understand-rest-log-levels
+      description: Wants to understand the available REST log levels in ODC and what each one records, so they can choose the level that gives them the detail they need.
+    - name: Turn on payload capture
+      id: turn-on-payload-capture
+      description: Wants to enable payload capture for a consumed or exposed REST API, so they can read request and response details when diagnosing calls.
+    - name: Choose a capture duration
+      id: choose-capture-duration
+      description: Wants to pick a duration for Info with payload from the available tiers, so they can capture every call for the time they need, knowing that even the longest tier reverts.
+    - name: Understand payload limits
+      id: understand-payload-limits
+      description: Wants to know what a captured payload can omit, including binary content shown as a placeholder and bodies truncated at a size limit, so they don't mistake an incomplete log entry for a bug.
+    - name: Grant log view access
+      id: grant-log-view-access
+      description: Wants to give users the permission to view asset logs and traces, separate from the permission to edit asset configurations, so they can read payloads without being able to change log levels.
+    - name: Find payloads in Logs
+      id: find-payloads-in-logs
+      description: Wants to find the payload details of a failed REST call in the Logs screen rather than in Traces, so they can read the request and response.
+    - name: Read a call with no response
+      id: read-call-without-response
+      description: Wants to read a request log entry that has no matching response entry as an incomplete call rather than missing data, so they can investigate a timeout or a stopped process correctly.
   - name: REST API request formats
     id: rest-api-request-formats
     description: Wants to understand how exposed REST API requests handle supported media
@@ -8217,6 +8242,9 @@ knowledge-needs:
       id: rest-output-parameter
       description: Wants to understand how to configure an exposed REST API method's
         output parameter properties, so they can define the response contract correctly.
+    - name: Redact REST logs
+      id: redact-rest-logs
+      description: Wants to hide sensitive input and output parameter values in exposed REST API logs by setting Log Redaction to Yes on each parameter before a call is logged, so values such as passwords or access codes stay out of logs; redaction cannot be applied at runtime or hide data already captured.
     - name: Fix REST param type
       id: fix-rest-param-type
       description: 'Wants to fix the "Cannot send a ''Binary Data''/''List''
@@ -8488,10 +8516,7 @@ knowledge-needs:
         exposed endpoint.
     - name: Redact REST inputs
       id: redact-rest-input-logs
-      description: Wants to hide sensitive input parameter values in consumed REST API logs by setting Log Redaction to Yes on the parameter, so values such as salary or health data do not appear in logs.
-    - name: Redact REST logs
-      id: redact-rest-logs
-      description: Wants to hide sensitive input and output parameter values in exposed REST API logs by setting Log Redaction to Yes on each parameter, so values such as passwords or access codes do not appear in logs.
+      description: Wants to hide sensitive input parameter values in consumed REST API logs by setting Log Redaction to Yes on the parameter before a call is logged, so values such as salary or health data stay out of logs; redaction cannot be applied at runtime or hide data already captured.
     - name: Consume REST methods
       id: consume-rest-methods
       description: Wants to import REST API methods in Service Studio from an

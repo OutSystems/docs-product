@@ -17,7 +17,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
-  - fix-invalid-dependency
+  - fix-data-dependency-warning
 ---
 
 # Data Dependency Warning

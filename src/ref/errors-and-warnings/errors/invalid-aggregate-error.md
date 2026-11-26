@@ -21,7 +21,8 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
-  - fix-invalid-aggregate
+  - fix-calculated-column-aggregation
+  - fix-multi-database-aggregate-join
 ---
 
 # Invalid Aggregate Error

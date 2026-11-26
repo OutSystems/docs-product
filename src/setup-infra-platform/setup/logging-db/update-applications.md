@@ -20,7 +20,7 @@ coverage-type:
   - understand
   - apply
 topic:
-  - fix-invalid-aggregate
+  - fix-multi-database-aggregate-join
   - o11-separate-log-database
 ---
 

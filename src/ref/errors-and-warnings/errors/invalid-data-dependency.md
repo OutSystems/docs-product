@@ -18,7 +18,8 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
-  - fix-invalid-dependency
+  - fix-circular-data-source-references
+  - fix-conflicting-fetch-properties
 ---
 
 # Invalid Data Dependency

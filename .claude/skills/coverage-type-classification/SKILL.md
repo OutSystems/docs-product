@@ -19,7 +19,7 @@ The five coverage types map to Bloom's taxonomy cognitive processes:
 | `understand` | Explain a concept, an architecture, or the theory behind a feature. | Conceptual |
 | `apply` | Demonstrate how to perform a task or outline the necessary steps to take. | Process, Procedure, Tutorial, Demo, Exercise |
 | `evaluate` | Help the user compare options, understand trade-offs, or judge suitability. | Best practice |
-| `unblock` | Show the user what went wrong, where to look, or what a solution looks like. | Troubleshooting, Error/warning docs |
+| `unblock` | Show the user what went wrong, where to look, or what a solution looks like. | Troubleshooting, Error/warning docs, recovery steps, procedures that read logs or traces to find out what went wrong |
 
 ## Step 1 — read the content piece
 

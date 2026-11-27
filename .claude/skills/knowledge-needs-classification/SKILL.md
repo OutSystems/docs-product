@@ -253,10 +253,55 @@ intent + accomplishment + condition, or a strict subset, counts as a match).
   full long-form knowledge need, in `[Wants to] + [accomplish what] +
   [condition]` form) that a second reader can rely on for scope. Every new
   knowledge need must have a description — never leave it out.
-- Run every new candidate through the same five validation rules used in
-  knowledge-need-validator (user-framed, single content unit, specific
-  enough, goal-oriented, condition present or justified) before including it
-  — don't propose a candidate that would itself fail validation.
+
+  **Name the subject, never the learning level.** The coverage type
+  (remember, understand, apply, evaluate, unblock) is a property of each
+  page and is set separately by the `coverage-type-classification` skill, so
+  a name must not contain a coverage-type word: no `Understand …`,
+  `Remember …`, `Apply …`, `Evaluate …`, `Unblock …`, `Troubleshoot …`,
+  `Learn …`, `Look up …` or `Know …`. A need named "Understand agent skills"
+  can't honestly be tagged by a page that teaches how to apply, evaluate or
+  troubleshoot skills, so it locks the need to one coverage type. Write
+  "Agent skills", not "Understand agent skills". A verb that names the task
+  itself (`Configure …`, `Create …`, `Import …`) is fine.
+
+  The rule covers the whole entry, not only the `name`. The `id` is derived
+  from the name, so `agent-skills`, not `understand-agent-skills`. In the
+  description, don't make a coverage-type word the verb: write "Wants to know
+  what an agent skill is…", not "Wants to understand what an agent skill
+  is…", and "knowing which fields carry over", not "understanding which
+  fields carry over". A word that names the subject is fine ("agent
+  evaluations", "guardrail behavior"). When you rename an entry that
+  already exists in the register, change only the `name` and keep the `id`,
+  because pages on other branches may already tag it. Rename the `id` only
+  for an entry you are adding in the same change.
+
+  **Troubleshooting is a coverage type, not a need of its own.** When a
+  chunk only explains how to recover from, work around or diagnose problems
+  with something the register already covers, `REUSE` that entry (or the
+  entry for that subject's errors) and let the page carry `unblock`. Don't
+  draft a "Recover from …" or "Troubleshoot …" need beside it. Draft a
+  separate need only when the failure itself is what readers look up: a
+  specific error message or code, or a symptom with its own fix.
+- Run every new candidate through every rule of the `knowledge-need-validator`
+  skill before including it — don't propose a candidate that would itself
+  fail validation. Read that skill's `SKILL.md` for the current rules rather
+  than relying on a list copied here, because the rules change. These habits
+  avoid the failures that come up most often:
+  - **No hard-coded volatile detail.** Name the category, not today's
+    values: don't list product or tool names, form fields, component parts,
+    supported sources or hosts, workflow names, limits, durations or
+    figures. Write "any optional metadata", not "optional labels, license,
+    compatibility, and metadata"; write "types of external sources", not
+    "Azure AI Search, Amazon Kendra, or a custom data source". Those
+    specifics belong in the content, where they can be kept current.
+  - **Single content unit.** One task or one question per entry. If the
+    description joins two tasks with "and" (import and export, verify and
+    recover, a limit and how to handle it), write two entries.
+  - **Register overlap.** Before drafting, run `search_register.py` with two
+    or three keywords from the chunk against the existing entries, and
+    compare your candidates with each other: two candidates from this run
+    that ask the same thing are one entry.
 
 ## Step 6 — Cap the total by article length
 

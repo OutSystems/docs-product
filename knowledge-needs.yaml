@@ -4623,6 +4623,12 @@ knowledge-needs:
       description: Wants to understand how the circuit breaker pattern handles
         failing integrations and prevents cascading failures, so they can
         design more resilient integrations.
+    - name: BPT agent trigger (O11)
+      id: bpt-agent-trigger-o11
+      description: Wants to replace a manual Human Activity in an O11 BPT process with an Automatic Activity that triggers an ODC agent over REST, so that the intake step runs without manual work.
+    - name: BPT agent decision wait (O11)
+      id: bpt-agent-wait-o11
+      description: Wants to add a Wait activity to an O11 BPT process that closes when the entity is updated with the agent's decision, so that the process continues or ends based on the intake result.
   - name: Extensions
     id: extensions
     subtopics:
@@ -6515,8 +6521,8 @@ knowledge-needs:
         Workflow editor, configuring it to run a service action without manual
         intervention when the workflow reaches that node, so that the process
         continues automatically.
-    - name: Call agent from workflow
-      id: call-agent-from-workflow
+    - name: Call agent from workflow (ODC)
+      id: call-agent-from-workflow-odc
       description: Wants to add and configure an Agent activity in an ODC
         workflow, mapping the agent input and output, so that the workflow can
         send text to a published agent and continue when the agent responds.
@@ -15952,6 +15958,12 @@ knowledge-needs:
       description: Wants to review an open O11 module's logic for maintainability
         issues by having the Service Studio MCP agent inspect it, so they can
         prioritize code-quality improvements before changing the module.
+    - name: MCP session expiry
+      id: mcp-session-expiry
+      description: Wants to know how an inactive Mentor session in an OutSystems MCP workflow affects unpublished edits, so that they publish before pausing work.
+    - name: MCP publish sequencing
+      id: mcp-publish-sequencing
+      description: Wants to know why starting a publish while another publish is still running can leave an app unable to publish, so that they wait for each publish to finish before starting the next one.
   - name: Agentic dev vs AI apps
     id: agentic-vs-ai-powered-apps
     description: Wants to distinguish agentic development (AI helping the
@@ -15972,6 +15984,9 @@ knowledge-needs:
         supports mobile app development and identify ODC Studio as the manual
         alternative, so they can choose the right tool when building a mobile
         app in ODC.
+    - name: Choose AI build path
+      id: choose-ai-build-path
+      description: Wants to choose an AI-assisted app-building approach in ODC by comparing the capabilities and use cases of the available approaches, so that they start from the path that fits the task.
   - name: Mentor asset support
     id: mentor-asset-support
     description: Wants to understand which ODC asset elements Mentor Studio
@@ -16002,6 +16017,9 @@ knowledge-needs:
         defines an AI agent's personality and rules, so they can distinguish
         it from grounding data, memory, and the LLM when configuring or
         reading an agent.
+    - name: Agent core components
+      id: agent-core-components
+      description: Wants to know the core components of an AI agent and how they contribute to its autonomous behavior, so that they know what to configure when building an agent.
   - name: Agentic Apps
     id: agentic-apps
     subtopics:
@@ -16011,7 +16029,7 @@ knowledge-needs:
     - name: Choose agent call context
       id: choose-agent-call-context
       description: Wants to choose whether to call a published ODC agent from an app or a workflow based on where the surrounding process runs and whether the call needs synchronous or asynchronous behavior, so that they can integrate agent calls in the appropriate execution context.
-    - name: Evaluate agent benefits
+    - name: Agent benefits
       id: evaluate-agent-benefits
       description: Wants to understand the benefits and trade-offs of using an
         ODC agent instead of an agentic app, so they can decide when an agent is
@@ -16215,14 +16233,6 @@ knowledge-needs:
       description: Wants to understand how the ReAct reason-act loop cycles
         through thought, action, and observation, so they can explain how an
         autonomous AI agent adapts its behavior while pursuing a goal.
-    - name: Combine grounding sources
-      id: combine-grounding-sources
-      description: Wants to combine data from multiple entities into an AI
-        agent's grounding data by serializing each entity's aggregate to
-        JSON with separate JSON Serialize actions and combining the results
-        in GetGroundingData, so that the agent can compare more than one
-        data source (for example, applicant data and policy rules) in a
-        single grounding context.
     - name: Configure grounding data
       id: configure-grounding-data
       description: Wants to configure GetGroundingData in an ODC agentic app
@@ -16362,7 +16372,7 @@ knowledge-needs:
       description: Wants to compare AI models by running the same agent evaluation
         dataset against each candidate and reviewing quality and resource-use
         metrics, so that they can choose a model before promoting the agent.
-    - name: Understand A2A protocol
+    - name: A2A protocol
       id: understand-a2a-protocol
       description: Wants to understand what agent-to-agent (A2A) communication is in ODC,
         including its benefits and the roles and architectural building blocks
@@ -16394,12 +16404,6 @@ knowledge-needs:
         call the agent, a polling action to check status, and a timer to clean
         up completed queue entries, so that long-running AI Model responses
         don't block the calling app.
-    - name: Agent conversation memory
-      id: agent-conversation-memory
-      description: Wants to configure an AI agent's BuildMessages logic to
-        include prior conversation turns and grounding data in each system
-        message, so that the agent maintains contextual memory across
-        multiple user prompts in a conversational agentic app.
     - name: Enable agent traces
       id: enable-agent-traces
       description: Wants to enable detailed execution traces for an AI agent in
@@ -16432,14 +16436,6 @@ knowledge-needs:
         (jailbreak or harmful prompts) from unsafe output, and what a low
         score indicates, so they can determine whether the issue is on the
         input or output side and check it against their Guardrails policy.
-    - name: Limit response length
-      id: limit-response-length
-      description: Wants to prevent an AI agent's free-text response from
-        exceeding a downstream database column's character limit, by
-        enforcing an explicit length rule in the SystemPrompt and adding a
-        truncation fallback (e.g., Substr) before saving the response, so
-        that the app avoids DB string-truncation errors and constraint
-        violations.
     - name: Manage agentic apps
       id: manage-agentic-apps
       description: Wants to open an existing agentic app or start creating a
@@ -16502,6 +16498,48 @@ knowledge-needs:
       description: Wants to undeploy an ODC agent from one stage while preserving
         the agent, its revisions, and in-progress requests, so they can stop new
         requests on that stage without affecting other stages.
+    - name: Agent call time limits
+      id: agent-call-time-limits
+      description: Wants to know which time limit applies to an agent call from an app or a workflow, so that they know how long a call can run before it times out.
+    - name: Handle agent call timeouts
+      id: handle-agent-call-timeouts
+      description: Wants to know what happens when an agent call times out and how to handle the outcome, so that they handle slow agents without uncaught exceptions.
+    - name: Move agent call to workflow
+      id: move-agent-call-to-workflow
+      description: Wants to decide when to move a long-running agent call to a workflow, so that the call isn't cut off by the request time limit of an app.
+    - name: Test with inputs panel
+      id: test-with-inputs-panel
+      description: Wants to test an agentic app with input parameters in the auto-generated test app by entering values for simple and structured inputs before sending a prompt, so that they can simulate specific data inputs, edge cases, and errors.
+    - name: Orchestrate agentic apps
+      id: orchestrate-agentic-apps
+      description: Wants to orchestrate agentic apps in an ODC workflow by calling each one through an automatic activity and applying a sequential, parallel, loop, or human-in-the-loop pattern, so that multi-step business processes combine agent reasoning with workflow structure, state management, and human oversight.
+    - name: Agent skills
+      id: agent-skills
+      description: Wants to know what an agent skill is, what it contains, and how it differs from a tool, so they can decide when to give an agent a skill instead of longer instructions or a tool.
+    - name: Agent skill loading
+      id: agent-skill-loading
+      description: Wants to know how an agent loads skills progressively, receiving each skill's name and description on every call and the full instructions only when a skill applies, so they can write descriptions that trigger the right skill and keep token cost low.
+    - name: Agent skill revisions
+      id: agent-skill-revisions
+      description: Wants to know how skill revisions work for agents, including which saves create a revision and why an agent stays on the revision it was added with until updated, so they can control when an agent's behavior changes.
+    - name: Create agent skill
+      id: create-agent-skill
+      description: Wants to create a skill in the ODC Portal by defining its identifying information, behavior, and optional metadata, so that the skill is available to attach to agents in the portfolio.
+    - name: Add skills to agent
+      id: add-skills-to-agent
+      description: Wants to add skills from the portfolio to an agent in the Agent editor, so that the agent can use them when it handles a task.
+    - name: Manage attached skills
+      id: manage-agent-skills
+      description: Wants to disable, remove, or update the skills attached to an agent to their latest revision before publishing the agent, so that the agent uses the intended skills at the intended revisions.
+    - name: Import skills
+      id: import-skills
+      description: Wants to import an existing SKILL.md file into ODC, knowing how ODC handles its fields and which compatibility constraints apply to referenced resources and scripts, so that they reuse skills built for the Agent Skills standard.
+    - name: Export skills
+      id: export-skills
+      description: Wants to export an ODC skill as a SKILL.md file, knowing which of its fields carry over, so that they reuse the skill in other tools that follow the Agent Skills standard.
+    - name: Evaluation prerequisites
+      id: evaluation-prerequisites
+      description: Wants to confirm what must be in place before running an agent evaluation, so that they can set up evaluations without an empty agent list or an unsupported run.
   - name: Tools and connectors
     id: tools-and-connectors
     subtopics:
@@ -16572,14 +16610,6 @@ knowledge-needs:
         server actions available in ODC Studio, understanding that ODC
         validates each tool's JSON schema and imports only supported input
         types during that process.
-    - name: Use connector tools in agent
-      id: use-connector-tools-in-agent
-      description: Wants to add imported prebuilt-connector tools as
-        dependencies in ODC Studio and invoke them in server logic or an
-        agent's Call Agent element, mapping required inputs and handling
-        common errors (invalid key, empty results, rate limit), so that
-        external service functionality can be used within apps and agentic
-        flows.
     - name: Use MCP tools in agent
       id: use-mcp-tools-in-agent
       description: Wants to add imported MCP tool server actions as
@@ -16614,6 +16644,24 @@ knowledge-needs:
         the external MCP server or creating a wrapper tool with a
         simplified input set, so the action becomes usable in an ODC app
         or agent.
+    - name: Create agent tools
+      id: create-agent-tools
+      description: Wants to create a tool in the shared tools catalog and write the description the model reads when it chooses among tools, so that agents can select the tool for the right tasks.
+    - name: Register OAuth callback
+      id: register-oauth-callback
+      description: Wants to register the ODC Portal OAuth callback URI (the portal URL followed by /connections/rest/oauth2/callback, or the custom domain if one is configured) in an external system when setting up OAuth for a Custom MCP or MCP Server connection, knowing that connectors with Dynamic Client Registration need no manual registration, so that users return to ODC after signing in.
+    - name: Choose MCP connector
+      id: choose-mcp-connector
+      description: Wants to choose between the available MCP connector types by comparing which consumer each serves, the authentication methods each supports, and Private Gateway support, so that they connect an MCP server through the connector that matches what will call its tools.
+    - name: Agent tools
+      id: agent-tools
+      description: Wants to know what a tool is for an ODC agent, why an agent needs tools to reach business data and act on it, and where tools come from (service actions from their apps or external connections such as MCP servers), so that they decide which capabilities to give the agent.
+    - name: Refresh A2A skills
+      id: refresh-a2a-skills
+      description: Wants to pick up an external agent's new or changed skills in an A2A connection by refreshing the connection details in the ODC Portal, saving, and republishing the consuming apps, so that their agents work from the current skill description instead of a stale one.
+    - name: OutSystems MCP
+      id: outsystems-mcp
+      description: Wants to know what OutSystems MCP is in ODC, how it works, and what it enables, so that they decide whether to build apps from their MCP host.
   - name: Semantic Search
     id: semantic-search
     subtopics:
@@ -16717,6 +16765,12 @@ knowledge-needs:
         natural-language prompt describing the entity, screens, and access
         rules, and reviewing the resulting blueprint before generating, so
         that the described app is produced in a single pass.
+    - name: Mentor Web limitations
+      id: mentor-web-limitations
+      description: Wants to know the constraints that apply to Mentor Web, covering session persistence, prompt capacity, settings that are fixed during the blueprint phase, and limits on editing the data model in the editor, so that they plan what to configure before generation and when to continue in ODC Studio.
+    - name: Write requirement doc
+      id: write-requirement-doc
+      description: Wants to write a requirement document for Mentor Web in a supported format under the size limit, structured with the app overview, data model with attribute types, roles and permissions, and screens, and free of personal data, code, and ambiguous language, so that ODC generates an accurate blueprint.
   - name: Mentor Web prompts
     id: mentor-web-prompts
     subtopics:
@@ -16768,8 +16822,8 @@ knowledge-needs:
         open asset type in ODC Studio, since web apps, libraries, and
         agentic apps each support a different subset, so that they
         understand what changes are possible before describing a request.
-    - name: Mentor Studio constraints
-      id: mentor-studio-constraints
+    - name: Mentor Studio limitations
+      id: mentor-studio-limitations
       description: Wants to know that Mentor Studio conversations aren't
         persistent and that agentic development capabilities evolve, so
         they save work frequently and check documentation for current
@@ -16779,6 +16833,15 @@ knowledge-needs:
       description: Wants to run the AI Mentor Studio demo by opening the demo
         site and following the scripted Sikuli flow, so that they can see AI
         Mentor Studio analyze application architecture and suggest fixes.
+    - name: Verify Mentor changes
+      id: verify-mentor-changes
+      description: Wants to verify Mentor Studio changes after each request, because a change can be reported as successful without being applied, so that they rely only on confirmed results.
+    - name: Attach file to Mentor
+      id: attach-file-to-mentor
+      description: Wants to attach files to a Mentor Studio prompt, within the supported formats and size limits, so that Mentor generates or modifies elements of the open app grounded in the file and they review the result against the source.
+    - name: Use selection as context
+      id: use-selection-context
+      description: Wants to select an element or open a view in ODC Studio before prompting Mentor Studio, so that Mentor reads the selected element and the open view as context and the prompt can refer to them directly, such as asking it to explain this logic or fix this error.
   - name: Mentor Studio prompts
     id: mentor-studio-prompts
     subtopics:
@@ -16972,6 +17035,12 @@ knowledge-needs:
         upload source data, configure the data source, and retrieve the
         details needed to add the source to AI Agent Builder, so that they
         can ground agents on Amazon Kendra content.
+    - name: Search service overview
+      id: search-service-overview
+      description: Wants to know what an AI search service connection is in ODC and which types of external sources it links to, so that they know what they can ground an AI model in.
+    - name: AI search or semantic search
+      id: choose-ai-search-or-semantic-search
+      description: Wants to decide when to use an AI search service instead of semantic search for retrieval-augmented generation, so that they choose how to ground an AI model in their content.
   - name: Knowledge bases (ODC)
     id: knowledge-bases-odc
     subtopics:
@@ -17019,6 +17088,9 @@ knowledge-needs:
         published knowledge base to an app in ODC Studio, so the app can
         run semantic search against that knowledge base's indexed content
         without custom integration code.
+    - name: Connect KB to agent
+      id: connect-kb-to-agent
+      description: Wants to ground an ODC agent in a knowledge base by selecting an existing knowledge base on the agent's Knowledge bases tab in the Agent editor, so that the agent answers from the organization's documents, such as a lending policy, instead of the model's general knowledge.
   - name: Agent guardrails
     id: agent-guardrails
     subtopics:
@@ -17044,7 +17116,7 @@ knowledge-needs:
       description: Wants to review guardrail violation events in the ODC
         Portal's Monitor > Logs area, so that policy effectiveness can
         be assessed.
-    - name: Understand guardrail behavior
+    - name: Guardrail behavior
       id: understand-guardrail-behavior
       description: Wants to understand how agent guardrails enforce safety
         rules, including filter categories, response actions, regional
@@ -17231,6 +17303,39 @@ knowledge-needs:
       description: Wants to send prompts from an OutSystems app to an Azure OpenAI
         deployment and handle generated responses, so the app can provide
         AI-assisted text generation.
+  - name: Agentic dev concepts
+    id: agentic-dev-concepts
+    subtopics:
+    - name: Agentic terms
+      id: agentic-terms
+      description: Wants to look up key terms used in agentic development, including terms whose meaning changes with context, so that they read the agentic development pages correctly.
+    - name: Mentor working loop
+      id: mentor-working-loop
+      description: Wants to know how Mentor gathers context from the open asset and the tenant, plans, applies changes to the OutSystems Model, and hands the result to the compiler and to their review, so that they know where their prompt and context influence the outcome.
+    - name: Control Mentor changes
+      id: control-mentor-changes
+      description: Wants to know how they stay in control of Mentor's changes through plans, blueprints, clarifying questions, and review of the result, so that they review and accept changes before they reach the app.
+    - name: Confirm MCP requests
+      id: confirm-mcp-requests
+      description: Wants to know how confirmation works when the agent in an MCP host sends a request that changes an app, so that they approve the request before it takes effect.
+    - name: Platform vs AI output
+      id: platform-vs-ai-output
+      description: Wants to distinguish what ODC guarantees for every compiled app, such as one model, compiler-enforced standards, and governance parity, from what the AI interprets probabilistically and proposes, so that they know where the output is reliable and where their review is required.
+    - name: Review Mentor output
+      id: review-mentor-output
+      description: Wants to check AI-generated app models and behavior against the requirement at the right step of the describe, review, refine loop, so that they confirm the result is correct and not only valid.
+  - name: Mentor security
+    id: mentor-security
+    subtopics:
+    - name: Mentor data privacy
+      id: mentor-data-privacy
+      description: Wants to know how OutSystems protects data sent to Mentor, including the ban on training third-party models on prompts, tenant isolation and encryption, and what Mentor reads and sends, so that they assess data handling and keep personal data out of prompts, attached files, and app content.
+    - name: Mentor prompt logging
+      id: mentor-prompt-logging
+      description: Wants to know how OutSystems logs and retains Mentor prompts, including attached file content and conversations that the interface discards, so that they plan what to include in prompts.
+    - name: Mentor safeguards
+      id: mentor-safeguards
+      description: Wants to know how provider and OutSystems guardrails, structured model output, human approval, and ODC roles and permissions limit what Mentor can do, so that they confirm agentic development fits their governance requirements.
 - name: Integrating with Plugins
   guid: 1af9eece-e820-40ec-8483-b1243267b038
   topics:
@@ -27311,6 +27416,9 @@ knowledge-needs:
       description: Wants to read an AI agent's budget status level, from under
         budget to at or over its limit, so that they can see which agents are
         close to their limit.
+    - name: Read agent cost figures
+      id: read-agent-cost-figures
+      description: Wants to interpret the cost figures in ODC Analytics for agents, knowing that Current cost is an average AI model estimate rather than the provider charge and that the Cost breakdown lists only agents that have a budget, so that they compare agents and spot trends without misreading the numbers.
 - name: Project Tracking and Collaboration
   guid: ''
   topics:

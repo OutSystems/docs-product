@@ -9,7 +9,9 @@ tags:
   - Authentication
   - Authorization
   - OAuth
+  - REST
   - Security
+  - Web services
 audience:
   - Developer
   - Front-end developer

@@ -2,6 +2,8 @@
 summary: This article explains that O11 modules containing Business Process Technology (BPT) cannot be converted to ODC and advises on how to proceed.
 locale: en-us
 guid: 53396f3a-ec98-4870-adb5-47dc8c52e8ea
+topic:
+  - unsupported-bpt-elements
 app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma:

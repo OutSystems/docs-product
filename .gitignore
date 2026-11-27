@@ -20,3 +20,7 @@ styles/*
 .DS_Store
 # Ignore temp files
 temp/
+# Python bytecode and caches (the CI scripts under .github/scripts are Python)
+__pycache__/
+*.py[cod]
+.pytest_cache/

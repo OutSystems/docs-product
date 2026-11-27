@@ -19,10 +19,9 @@ outsystems-tools:
 coverage-type:
   - apply
 topic:
-  - automatic-form-validation
-  - customize-validation-messages
+  - automatic-form-validation-o11
+  - customize-form-messages
   - implement-form-validation
-  - invalid-widget-feedback
 ---
 
 # Validate the fields of a form

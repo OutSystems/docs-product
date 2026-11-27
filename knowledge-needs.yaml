@@ -13900,12 +13900,11 @@ knowledge-needs:
     - name: Invalid Combo Box error
       id: invalid-combo-box-error
       description: 'Wants to resolve the "Invalid Combo Box Widget" error in
-        Service Studio, caused by missing or inconsistent Source Entity/Struct,
-        Source Record List, Special List, Variable, or Source Attribute
-        properties on a Combo Box widget, by editing the widget to set the
-        correct combination of properties matching the specific error
-        message, in OutSystems 11, so that the module compiles and publishes
-        successfully.'
+        Service Studio, caused by missing or inconsistent data-binding,
+        list-source, variable, or attribute configuration on a Combo Box
+        widget, by editing the widget to set the correct configuration
+        matching the specific error message, in OutSystems 11, so that the
+        module compiles and publishes successfully.'
     - name: Invalid List Box error
       id: invalid-list-box-error
       description: 'Wants to resolve the "Invalid List Box Widget" error in

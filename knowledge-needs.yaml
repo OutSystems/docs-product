@@ -1585,10 +1585,11 @@ knowledge-needs:
         page sizes.
     - name: Refresh table pagination
       id: refresh-table-pagination
-      description: Wants to determine the correct execution order for refreshing a
-        paginated Table Records widget and its List_Navigation widget in an OnNotify
-        action, so that page changes display the correct records in Traditional Web
-        Apps (O11).
+      description: Wants to determine when to refresh the screen Aggregate in
+        OnNavigate and the correct execution order for refreshing a paginated
+        Table Records widget and its List_Navigation widget in an OnNotify action,
+        so that page changes display the correct records in Traditional Web Apps
+        (O11).
     - name: Limit record fetches
       id: limit-record-fetches
       description: Wants to limit how many records a screen fetches and displays by
@@ -1844,6 +1845,9 @@ knowledge-needs:
     - name: Identifier defaults
       id: identifier-defaults
       description: Wants to understand the default data type and Auto Number setting for an entity Identifier in Service Studio for OutSystems 11, so they can recognize the generated identifier configuration when modeling data.
+    - name: Entity identifier shape
+      id: entity-identifier-shape
+      description: Wants to understand that an entity Identifier consists of a single attribute in Service Studio for OutSystems 11, so they can model entity identifiers correctly.
     - name: Database auto numbers
       id: database-auto-numbers
       description: Wants to understand how OutSystems implements an Integer attribute with IsAutoNumber set to Yes in SQL Server and Oracle, so they know which database objects are created and why the generated values can differ across environments.
@@ -14481,6 +14485,11 @@ knowledge-needs:
     description: Wants to understand what continuous delivery is and how its
       frequent, reliable production delivery reduces risk and improves speed,
       so they can explain its value in software development.
+  - name: Chaos engineering
+    id: chaos-engineering
+    description: Wants to use controlled failure injection to test application
+      resilience, so they can improve DevOps practices for OutSystems
+      applications.
   - name: Factor accelerator
     id: factor-accelerator
     description: Wants to understand how Factor helps OutSystems platform teams
@@ -15840,6 +15849,11 @@ knowledge-needs:
       with low-code to accelerate innovation, streamline operations, and
       enhance customer experience in banking, so they can evaluate similar
       approaches for their organization.
+  - name: Agentic AI strategy
+    id: agentic-ai-strategy
+    description: Wants to assess an organization's readiness for adopting agentic AI
+      by evaluating orchestration, data foundations, and change management, so
+      leaders can prioritize a resilient implementation plan.
   - name: Contact center AI
     id: contact-center-ai
     description: Wants to understand how generative AI combines with OutSystems
@@ -28351,6 +28365,12 @@ knowledge-needs:
       description: Wants to create a digital transformation roadmap by working
         backward from goals and defining key outcomes, so they can simplify
         adoption and guide transformation.
+    - name: Dual-speed modernization
+      id: dual-speed-modernization
+      description: Wants to understand how a dual-speed strategy modernizes
+        legacy systems, improves data quality, and delivers innovation under
+        budget and resource constraints, so they can plan a modernization
+        approach for an enterprise application portfolio.
 - name: Emerging technologies
   guid: c3a122e9-b484-43bc-8428-76e937ab3af6
   topics:

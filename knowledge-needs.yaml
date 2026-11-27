@@ -12423,6 +12423,12 @@ knowledge-needs:
         to set the input's Valid property to False and its ValidationMessage,
         so invalid data (such as a past due date or a malformed phone number)
         is rejected before it's saved to the database.
+    - name: Customize form messages
+      id: customize-form-messages
+      description: Wants to customize validation messages for form fields by
+        editing module-level defaults or assigning ValidationMessage during
+        client-side validation, in OutSystems 11 Reactive Web and Mobile apps,
+        so users receive clear feedback for invalid input.
     - name: Go To Destination
       id: go-to-destination
       description: Wants to look up the purpose and properties (Destination)

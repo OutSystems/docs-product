@@ -16562,6 +16562,12 @@ knowledge-needs:
         a prebuilt connector in ODC Portal, providing authentication and
         importing selected tools as server actions, so that the tools
         become available for use in apps and agents.
+    - name: Use connector tools
+      id: use-connector-tools
+      description: Wants to add imported prebuilt connector tools as
+        dependencies in ODC Studio and invoke them in server logic or an
+        agent's Call Agent element, so that apps and agents can use connected
+        external services.
     - name: MCP server concepts
       id: mcp-server-concepts
       description: Wants to compare the MCP transport types available for ODC
@@ -24600,6 +24606,13 @@ knowledge-needs:
   - name: Certificate Management
     id: certificate-management
     subtopics:
+    - name: Certificate validation
+      id: certificate-validation
+      description: Wants to identify which checks belong to certificate
+        validation, including expiration, trusted Certificate Authority
+        issuance, and digital signature verification, so that they can
+        distinguish certificate validation from browser address-bar spoofing
+        checks.
     - name: App Server Certificates
       id: app-server-certificates
       description: Wants to understand how application server SSL

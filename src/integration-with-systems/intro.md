@@ -23,6 +23,10 @@ outsystems-tools:
 coverage-type:
   - evaluate
   - understand
+topic:
+  - forge-overview
+  - integration-overview
+  - integration-studio-basics
 ---
 
 # Integration with external systems

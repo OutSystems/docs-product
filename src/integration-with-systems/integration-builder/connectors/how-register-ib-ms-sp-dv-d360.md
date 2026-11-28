@@ -17,6 +17,9 @@ outsystems-tools:
   - integration builder
 coverage-type:
   - apply
+topic:
+  - configure-app-permissions
+  - register-microsoft-entra-app
 ---
 
 # How to register SharePoint Online, Microsoft Dataverse, or Microsoft Dynamics 365 apps in Microsoft Entra

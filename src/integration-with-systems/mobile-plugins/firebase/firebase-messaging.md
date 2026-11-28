@@ -20,6 +20,9 @@ outsystems-tools:
 coverage-type:
   - understand
   - apply
+topic:
+  - cloud-messaging-actions
+  - send-push-notifications-odc
 ---
 
 # Firebase Cloud Messaging Plugin using server actions

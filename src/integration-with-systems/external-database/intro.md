@@ -16,6 +16,8 @@ outsystems-tools:
 coverage-type:
   - apply
   - understand
+topic:
+  - external-database-options-o11
 ---
 
 # Integrate with an External Database

@@ -18,6 +18,9 @@ outsystems-tools:
 coverage-type:
   - apply
   - remember
+topic:
+  - set-up-qna-maker-connector
+  - test-qna-maker-connector
 ---
 
 # Use the Azure QnA Maker Connector in OutSystems apps

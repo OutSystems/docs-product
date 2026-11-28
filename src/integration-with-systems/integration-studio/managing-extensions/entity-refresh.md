@@ -19,6 +19,8 @@ outsystems-tools:
 coverage-type:
   - understand
   - apply
+topic:
+  - refresh-entity-definition
 ---
 
 # Refresh an Entity

@@ -15,6 +15,8 @@ outsystems-tools:
   - integration studio
 coverage-type:
   - apply
+topic:
+  - action-parameters
 ---
 
 # Action Parameters

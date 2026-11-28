@@ -21,6 +21,8 @@ outsystems-tools:
   - service studio
 coverage-type:
   - apply
+topic:
+  - import-external-tables
 ---
 
 # Import Entities from a Database

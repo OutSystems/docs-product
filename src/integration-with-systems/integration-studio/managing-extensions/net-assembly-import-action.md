@@ -14,6 +14,9 @@ outsystems-tools:
   - integration studio
 coverage-type:
   - apply
+topic:
+  - import-actions-from-dotnet-assembly
+  - imported-null-checks
 ---
 
 # Import Actions from .NET Assembly

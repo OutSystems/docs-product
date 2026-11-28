@@ -17,6 +17,10 @@ outsystems-tools:
   - service studio
 coverage-type:
   - apply
+topic:
+  - create-net-proxy
+  - handle-imported-types
+  - import-actions-from-dotnet-assembly
 ---
 
 # Import Web Services from a .NET Assembly

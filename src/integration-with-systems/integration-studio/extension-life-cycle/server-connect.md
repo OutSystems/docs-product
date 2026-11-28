@@ -18,6 +18,8 @@ outsystems-tools:
 coverage-type:
   - understand
   - apply
+topic:
+  - configure-integration-studio-server-connection
 ---
 
 # Connect to an environment

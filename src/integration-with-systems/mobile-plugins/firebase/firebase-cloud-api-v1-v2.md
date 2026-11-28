@@ -16,6 +16,8 @@ outsystems-tools:
   - service studio
 coverage-type:
   - remember
+topic:
+  - cloud-messaging-apis
 ---
 
 # Cloud Messaging Configurator APIs

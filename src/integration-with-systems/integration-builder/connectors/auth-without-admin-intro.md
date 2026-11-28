@@ -16,6 +16,9 @@ outsystems-tools:
   - integration builder
 coverage-type:
   - apply
+topic:
+  - connect-salesforce
+  - register-microsoft-entra-app
 ---
 
 # Register an OutSystems Integration Builder app in your system

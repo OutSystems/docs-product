@@ -9,7 +9,6 @@ tags:
   - Web services
 audience:
   - Developer
-  - Front-end developer
 outsystems-tools:
   - integration builder
 coverage-type:

@@ -9,9 +9,8 @@ tags:
   - Extensions
   - Platform Server
 audience:
-  - Developer
-  - Front-end developer
   - Architect
+  - Developer
 outsystems-tools:
   - integration studio
   - platform server

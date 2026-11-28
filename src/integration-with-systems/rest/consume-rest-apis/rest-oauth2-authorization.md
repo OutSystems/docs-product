@@ -1,6 +1,7 @@
 ---
 summary: Explore OAuth 2.0 client flow authorization for REST API web services in OutSystems 11 (O11).
 tags:
+  - Authentication
   - Authorization
   - OAuth
   - REST

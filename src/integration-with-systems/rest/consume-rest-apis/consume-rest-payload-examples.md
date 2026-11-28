@@ -1,6 +1,7 @@
 ---
 summary: Explore payload request examples for consuming a single REST method in OutSystems 11 (O11).
 tags:
+  - Forms
   - REST
   - Web services
 locale: en-us

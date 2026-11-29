@@ -10,7 +10,7 @@ guid: d74dc607-6024-4733-8a3e-4ce55e37f1cb
 app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma: https://www.figma.com/file/jSgZ0l0unYdVymLxKZasno/Extensibility%20and%20Integration?node-id=418:49
-summary: OutSystems 11 (O11) enables integration with SAP systems, allowing data fetching and updating for application use.
+summary: OutSystems 11 (O11) SAP integration uses BAPI remote functions, authentication callbacks, and stateful calls to exchange application data.
 audience:
   - Developer
 outsystems-tools:

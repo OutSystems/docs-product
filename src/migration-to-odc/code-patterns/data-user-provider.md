@@ -1,7 +1,7 @@
 ---
 guid: a38b687f-5515-4cb5-a12d-85a7662a8c22
 locale: en-us
-summary: The data migration of O11 modules with user provider different than Users isn't supported.
+summary: OutSystems Developer Cloud (ODC) data migration excludes O11 modules with a non-Users effective provider.
 figma:
 coverage-type:
   - unblock

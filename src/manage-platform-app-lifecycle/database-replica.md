@@ -5,6 +5,9 @@ tags:
   - External Databases
   - Infrastructure
   - Performance
+  - Platform Server
+  - SQL
+  - Table
 locale: en-us
 guid: 706c08f9-df6b-4bac-bb20-0e683262cadd
 app_type: traditional web apps, mobile apps, reactive web apps

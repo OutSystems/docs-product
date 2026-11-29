@@ -13,6 +13,9 @@ audience:
 tags:
   - Data
   - Data Integrity
+  - Data Model
+  - Entities
+  - File Storage
 outsystems-tools:
   - conversion assessment tool
 helpids: 30720

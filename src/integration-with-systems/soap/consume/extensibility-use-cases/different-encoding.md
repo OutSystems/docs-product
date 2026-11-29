@@ -6,9 +6,11 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma: https://www.figma.com/file/jSgZ0l0unYdVymLxKZasno/Extensibility-and-Integration?type=design&node-id=418%3A30&mode=design&t=8a1ub9syb4QKHbuk-1
 tags:
+  - .NET
   - C#
   - Extensions
   - SOAP
+  - Troubleshooting
   - Web services
 audience:
   - Developer

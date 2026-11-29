@@ -7,9 +7,12 @@ platform-version: o11
 figma: https://www.figma.com/file/jSgZ0l0unYdVymLxKZasno/Extensibility-and-Integration?type=design&node-id=1265%3A86185&mode=design&t=187UAgmZTPxcY0ZG-1
 tags:
   - Android
+  - Data
   - iOS
+  - Logic
   - Mobile app
   - Plugins
+  - UI
 audience:
   - Developer
 outsystems-tools:

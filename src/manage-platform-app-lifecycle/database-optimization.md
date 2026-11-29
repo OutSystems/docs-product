@@ -8,9 +8,11 @@ figma:
 tags:
   - Best Practices
   - Caching
+  - Data Model
   - Indexes
   - Optimization
   - Performance
+  - SQL
 audience:
   - Developer
   - Platform administrator

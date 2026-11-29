@@ -15,6 +15,7 @@ audience:
   - Developer
 tags:
   - Data
+  - Entities
   - SQL
 outsystems-tools:
   - odc studio

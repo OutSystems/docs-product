@@ -7,9 +7,11 @@ platform-version: o11
 figma:
 helpids: 30526
 tags:
+  - Architecture
   - Business Processes
   - REST
   - Troubleshooting
+  - Web services
   - Workflows
 audience:
   - Developer

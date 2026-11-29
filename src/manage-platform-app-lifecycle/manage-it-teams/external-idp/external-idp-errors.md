@@ -4,8 +4,8 @@ tags:
   - Authentication
   - External Authentication
   - IdP
-  - IT Teams
   - OIDC
+  - Platform Server
   - SSO
   - Troubleshooting
 locale: en-us

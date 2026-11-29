@@ -4,6 +4,8 @@ locale: en-us
 summary: Learn how to solve the findings for the conversion code pattern "Library with cyclic dependency to another ODC library".
 figma:
 coverage-type:
+  - understand
+  - apply
   - unblock
 topic:
   - module-reference-tradeoffs

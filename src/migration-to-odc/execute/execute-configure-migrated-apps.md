@@ -14,7 +14,6 @@ tags:
 platform-version: o11
 figma: https://www.figma.com/design/daglmSUESdKw9J3HdT87a8/O11-to-ODC-migration?m=auto&node-id=2150-444&t=HG8PieYurYat1wsj-1
 audience:
-  - Front-end developer
   - Developer
   - Platform administrator
 outsystems-tools:

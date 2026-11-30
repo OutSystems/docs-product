@@ -4,6 +4,7 @@ tags:
   - Authentication
   - Business Processes
   - Logging
+  - Logic
   - Mobile app
   - Multi-Tenant
   - Workflows

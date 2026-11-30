@@ -1,6 +1,7 @@
 ---
 tags:
   - OutSystems UI
+  - UI
   - Widgets
 summary: Explore a variety of chart types including Area, Bar, Column, Donut, Line, Pie, and Radar in OutSystems 11 (O11).
 locale: en-us

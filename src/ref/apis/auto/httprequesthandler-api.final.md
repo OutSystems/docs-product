@@ -1,7 +1,9 @@
 ---
 summary: OutSystems 11 (O11) provides a comprehensive HTTPRequestHandler API for managing HTTP requests and responses across various application types.
 tags:
-  - Security
+  - CSS
+  - Front-End
+  - JavaScript
   - Traditional Web
   - Web
 locale: en-us

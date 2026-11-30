@@ -20,10 +20,10 @@ tags:
   - Agentic
   - AI
   - Architecture
-  - C#
   - Deploy
   - Development lifecycle
   - Mentor
+  - Service Studio
 outsystems-tools:
   - service studio
 helpids:
@@ -44,6 +44,7 @@ The following table summarizes the differences:
 | Scope | The module you have open in Service Studio | Your tenant and the full app lifecycle |
 | App model changes | The agent, through the OutSystems Model API | Mentor, the OutSystems AI, on the agent's behalf |
 | Change review | **Compare and Merge**, set by **Write permissions** | The ODC lifecycle, with confirmation before publish, deploy, or rollback |
+| Supported MCP hosts | [Supported MCP hosts for O11](outsystems-mcp-overview.md#supported-mcp-hosts) | [Supported MCP hosts for ODC](https://www.outsystems.com/tk/redirect?g=acf55a04-48ee-4732-bfca-ce3938a72020#supported-mcp-hosts) |
 
 ## MCP server location
 
@@ -53,7 +54,7 @@ The O11 connection needs network access only for your MCP host's own connection 
 
 ## Scope
 
-In O11, the agent reads and changes an existing application, one module at a time: the module you have open in Service Studio. In ODC, the agent works across your tenant and the full application lifecycle. It creates an app from a template, changes an existing app, and publishes and deploys the result.
+In O11, the agent reads and changes an existing application, one module at a time: the module you have open in Service Studio. In ODC, the agent works across your tenant and the full application lifecycle. It has Mentor create an app or change an existing app, and it publishes and deploys the result.
 
 In O11, the agent works on applications you've already built. In ODC, the agent also builds an app in an empty tenant.
 
@@ -67,4 +68,4 @@ In ODC, the agent delegates each change to Mentor, the OutSystems AI that edits 
 
 In O11, a change from the agent merges through the same **Compare and Merge** window a manual change goes through, as the **Write permissions** setting determines. For the settings and who publishes under each one, refer to [Write review](security-data-handling.md#write-review).
 
-In ODC, a change runs through the ODC lifecycle and audit trail, tied to ODC Portal roles and permissions. Before a publish, deploy, or rollback, the agent is instructed to restate the operation and wait for your confirmation. Every change produces a record you can trace to the user whose identity authorized it, the same as a change from ODC Portal or ODC Studio.
+In ODC, a change runs through the ODC lifecycle, tied to ODC Portal roles and permissions. Before a publish, deploy, or rollback, the agent is instructed to restate the operation and wait for your confirmation. Each operation runs under the identity that signs in to OutSystems MCP and requires the same permissions as the equivalent action in ODC Portal.

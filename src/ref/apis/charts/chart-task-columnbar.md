@@ -20,6 +20,7 @@ outsystems-tools:
   - service studio
 coverage-type:
   - remember
+  - apply
 ---
 
 # Create Column and Bar Charts

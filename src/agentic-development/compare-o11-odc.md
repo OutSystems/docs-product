@@ -22,8 +22,8 @@ tags:
   - Architecture
   - Deploy
   - Development lifecycle
+  - Lifecycle
   - Mentor
-  - Service Studio
 outsystems-tools:
   - service studio
 helpids:

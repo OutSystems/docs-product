@@ -6436,15 +6436,15 @@ knowledge-needs:
     - name: Check cookie size before publishing
       id: check-cookie-size-before-publishing
       description: Wants to measure an app's cookies, including the new authentication cookies, before publishing to production against the per-domain cookie-size limit, so the app is not blocked by the web application firewall.
-    - name: Replace token reads in custom code
-      id: replace-token-reads-custom-code
-      description: Wants to replace custom JavaScript that reads tokens from browser storage with a supported platform call, so the code keeps working after the change.
     - name: Read auth cookies in hybrid apps
       id: read-auth-cookies-hybrid-apps
       description: Wants to read the HttpOnly authentication cookies in an iOS native shell through the native cookie manager, so the app can access what it needs.
     - name: Remove storeUserInfo for token storage
       id: remove-storeuserinfo-token-storage
       description: Wants to remove storeUserInfo calls that only existed to store tokens, so the app does not depend on a call that no longer does that job.
+    - name: Look up authentication cookies
+      id: authentication-cookie-reference
+      description: Wants to look up the names, flags, lifetimes, and sending rules of the ODC authentication cookies, so they can match the cookies in browser developer tools to what the platform sets.
     - name: Other tabs after a logout
       id: other-tabs-after-logout
       description: Wants to know when another open tab of the same app is signed out after a logout in one tab, so the user is not surprised by a stale tab.

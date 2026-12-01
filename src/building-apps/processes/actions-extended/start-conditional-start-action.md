@@ -18,6 +18,7 @@ outsystems-tools:
 coverage-type:
   - remember
   - understand
+  - apply
 topic:
   - start-conditional-start
 ---

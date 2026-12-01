@@ -6,8 +6,10 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma: https://www.figma.com/file/iBD5yo23NiW53L1zdPqGGM/Developing-an-Application?type=design&node-id=4397%3A522&mode=design&t=GF97AOUqsRf9tsAh-1
 tags:
+  - Aggregates
   - Data
   - Entities
+  - Indexes
   - Logic
   - Security
 audience:

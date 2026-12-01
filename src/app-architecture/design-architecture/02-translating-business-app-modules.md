@@ -8,7 +8,6 @@ figma: https://www.figma.com/design/rdSCF3WV51agwVCcEFkx2I/App-architecture?node
 tags:
   - Architecture
   - Business Processes
-  - Development lifecycle
   - Lifecycle
   - Modular Programming
 audience:

@@ -3,6 +3,7 @@ summary: Extensibility Configurations JSON schema for OutSystems 11 (O11) mobile
 tags:
   - Android
   - Cordova
+  - Extensions
   - iOS
   - Mobile app
   - Plugins
@@ -207,6 +208,8 @@ The following section provides more details about the options you can use in the
 | NSAllowsArbitraryLoadsInWebContent | iOS | NA | Boolean value to set or remove NSAllowsArbitraryLoadsInWebContent value in Apple App Transport Security. |
 | NSAllowsLocalNetworking | iOS | NA | Boolean value to set or remove NSAllowsLocalNetworking value in Apple App Transport Security. |
 | RemoveSystemCertificates | Android | false | Set to true to remove system certificates from the trust anchors in network_security_config.xml. |
+| OSAndroidMinifyEnabled | Android | true for MABS ≥ 13; <br/> false for MABS 12.1 | Turns R8 code optimization on or off for Android release builds. R8 optimization reduces the app's DEX code size and makes the code harder to reverse engineer. Debug builds ignore this preference. The value must be a JSON boolean. For more information, refer to [Optimize Android code with R8](optimize-android-code-r8.md). |
+| OSAndroidProguardRules | Android | NA | Keep rules for R8, encoded in Base64 as a single line with the standard alphabet, `=` padding, and no line breaks. It applies only when R8 code optimization is on. MABS combines these rules with the rules that libraries provide. For more information, refer to [Add keep rules to your app](optimize-android-code-r8.md#app-keep-rules). |
 | RemoveUserCertificates | Android | true for MABS ≥ 9; <br/> false for MABS &lt; 9 | Set to true to remove user certificates from the trust anchors in network_security_config.xml. |
 
 ## Resources

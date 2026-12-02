@@ -690,7 +690,8 @@
             - href: deploying-apps/mobile-app-packaging-delivery/customize-mobile-app/customize-errors-screen.md
             - href: deploying-apps/mobile-app-packaging-delivery/customize-mobile-app/configure-accessible-domains.md
             - href: deploying-apps/mobile-app-packaging-delivery/customize-mobile-app/customize-deeplink-behavior.md
-            
+            - href: deploying-apps/mobile-app-packaging-delivery/customize-mobile-app/optimize-android-code-r8.md
+
             - href: deploying-apps/mobile-app-packaging-delivery/customize-mobile-app/extensibility-configurations-json-schema.md
         - href: deploying-apps/mobile-app-packaging-delivery/generate-distribute-mobile-app/intro.md
         - topics:

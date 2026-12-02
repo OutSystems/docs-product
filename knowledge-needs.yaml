@@ -17868,6 +17868,9 @@ knowledge-needs:
       description: Wants to resolve the OS-PLUG-FLVW-0006 error by ensuring the
         file path passed to the File Viewer action is non-empty before the
         action runs, so the document opens successfully.
+    - name: File Viewer not found
+      id: file-viewer-not-found
+      description: 'Wants to resolve the OS-PLUG-FLVW-0004 "The file you are trying to open does not exist." error by verifying that the target file exists on the device before calling the File Viewer action and ensuring any required download completes first, so the document opens successfully.'
     - name: File Viewer resources
       id: file-viewer-resources
       description: Wants to add a file as an app resource and reference it with

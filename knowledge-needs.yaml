@@ -8371,8 +8371,9 @@ knowledge-needs:
       description: 'Wants to authenticate requests to a consumed SOAP web
         service with a client certificate in OutSystems 11 by creating an
         Integration Studio extension that configures the SOAP binding to
-        require client certificates and loads the certificate from binary
-        content, so that the service call succeeds.'
+        require client certificates, loads the certificate from binary
+        content, and invokes the extension action from the
+        OnBeforeRequestAdvanced callback, so that the service call succeeds.'
     - name: Fix SOAP WSDL schema error
       id: fix-soap-wsdl-schema-error
       description: Wants to fix a SOAP web service import error in Service

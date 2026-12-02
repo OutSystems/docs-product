@@ -1,14 +1,16 @@
 ---
 summary: Explore how to customize the application status bar in mobile apps using OutSystems 11 (O11) without plugins.
 tags:
+  - Cordova
   - Mobile app
   - Native App
+  - Plugins
   - UI
 locale: en-us
 guid: 3a9110d2-7128-413c-a6a4-3b2deed94d87
 app_type: mobile apps
 platform-version: o11
-figma: https://www.figma.com/file/RizSdkiVSDYFb97Vqvc7oj/Delivering%20Mobile%20Apps?node-id=307:224
+figma: https://www.figma.com/design/RizSdkiVSDYFb97Vqvc7oj/Delivering-Mobile-Apps?node-id=307-224
 audience:
   - Developer
   - Front-end developer
@@ -83,7 +85,7 @@ Use the following template as a reference for defining a custom behavior for the
 
 ### Transparent status bar in full screen app
 
-![Example of a mobile app with a transparent status bar in full screen mode](images/transparent-statusbar-diag.png "Transparent Status Bar Example")
+![Example of a mobile app with a transparent status bar in full screen mode](images/transparent-statusbar-sa.png "Transparent Status Bar Example")
 
 ```javascript
 {
@@ -98,7 +100,7 @@ Use the following template as a reference for defining a custom behavior for the
 
 ### Status bar with a different color
 
-![Example of a mobile app with a status bar colored in gold](images/differentcolor-statusbar-diag.png "Colored Status Bar Example")
+![Example of a mobile app with a status bar colored in gold](images/differentcolor-statusbar-ss.png "Colored Status Bar Example")
 
 ```javascript
 {

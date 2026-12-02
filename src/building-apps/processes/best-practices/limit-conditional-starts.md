@@ -21,7 +21,7 @@ outsystems-tools:
 coverage-type:
   - understand
   - apply
-  - unblock
+  - evaluate
 topic:
   - limit-conditional-starts
 ---

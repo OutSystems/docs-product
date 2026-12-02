@@ -16,6 +16,7 @@ audience:
 outsystems-tools:
   - service studio
 coverage-type:
+  - apply
   - understand
 topic:
   - define-process-entities

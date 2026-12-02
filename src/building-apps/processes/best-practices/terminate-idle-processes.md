@@ -6,13 +6,11 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma: https://www.figma.com/file/iBD5yo23NiW53L1zdPqGGM/Developing%20an%20Application?node-id=273:28
 tags:
-  - Asynchronous Processes
   - Best Practices
   - Business Processes
   - Optimization
   - Performance
   - Timers
-  - Workflows
 audience:
   - Developer
   - Platform administrator

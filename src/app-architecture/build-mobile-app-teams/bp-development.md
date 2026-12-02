@@ -1,5 +1,5 @@
 ---
-summary: OutSystems 11 (O11) emphasizes best practices such as modular development, effective communication, and sandbox testing for mobile app efficiency.
+summary: OutSystems 11 (O11) mobile development covers blocks, denormalized local storage, visual merging, and sandbox deployment.
 tags:
   - Best Practices
   - Blocks

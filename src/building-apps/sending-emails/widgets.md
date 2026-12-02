@@ -1,5 +1,5 @@
 ---
-summary: OutSystems 11 (O11) features widgets for creating lightweight, compatible emails in Service Studio.
+summary: OutSystems 11 email widgets in Service Studio create lightweight emails with limited data handling and no JavaScript or custom actions.
 tags:
   - Front-End
   - Mobile app

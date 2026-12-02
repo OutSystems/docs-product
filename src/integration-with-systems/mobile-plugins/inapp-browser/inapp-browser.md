@@ -1,18 +1,27 @@
 ---
-summary: Explore the InAppBrowser plugin in OutSystems 11 (O11) for opening external URLs directly in your application.
+summary: InAppBrowser plugin for OutSystems 11 (O11) opens URLs in web views, system browsers, or external browsers and handles browser events.
 guid: 4ebc33f6-62ca-4c89-9c52-2e3d43f31f62
 locale: en-us
 app_type: mobile apps
 platform-version: o11
 figma: https://www.figma.com/design/jSgZ0l0unYdVymLxKZasno/Extensibility-and-Integration?node-id=3732-79&t=Ib80O7AL6sHpUAoc-0
-tags: plugin implementation, external url integration, webview customization, mobile app development, cordova api
+tags:
+  - Android
+  - Cordova
+  - Events
+  - iOS
+  - Mobile app
+  - Native App
+  - Plugins
 audience:
   - Developer
+  - Front-end developer
 outsystems-tools:
   - service studio
 coverage-type:
   - understand
   - apply
+isautopublish: true
 ---
 
 # InAppBrowser plugin
@@ -27,7 +36,9 @@ This documentation page applies to version 3.0.0 of the plugin and onwards.
 
 Use the InAppBrowser plugin to open external URLs directly in your application, either within a web view, or a system in-app browser (Custom Tabs for Android and SafariViewController for iOS). You can also use the plugin to open URLs in the device's default browser.
 
-All three browser targets of the plugin behave like standard web browsers, and can't access Cordova APIs. For this reason, the plugin is recommended if you need to load third-party (untrusted) content, instead of loading it into the main Cordova WebView (for example, using the RedirectToURL destination). The plugin's browser targets aren't subject to the whitelist.
+All three browser targets of the plugin behave like standard web browsers, and can't access Cordova APIs. For this reason, use the plugin to show third-party (untrusted) content, instead of loading it into the main Cordova WebView. The plugin's browser targets aren't subject to the navigation allowlist of the main WebView. The network settings of the app still apply, for example cleartext HTTP is only available when the app allows it.
+
+In apps built with MABS 13 or later, the main WebView only loads pages from the app's own host. A **RedirectToURL** destination or a link that points to another host opens in the device's default browser instead of the WebView. To show external content inside your app, use one of the plugin's browser targets. To embed content from another host in the main WebView, for example in an iframe, add that host to `network.allowNavigation` in the extensibility configurations of the app. For more information, refer to [Configure Accessible Domains for Your Mobile App](../../../deploying-apps/mobile-app-packaging-delivery/customize-mobile-app/configure-accessible-domains.md#allow-navigation).
 
 As a good practice, verify that the plugin is available in the app. Use the **Logic > Client Actions > InAppBrowserPlugin > CheckInAppBrowserPlugin** action to check for the plugin's availability before using other plugin actions. If the plugin isn't available to the app, display an error to your users.
 

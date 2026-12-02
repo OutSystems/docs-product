@@ -1,11 +1,11 @@
 ---
 summary: OutSystems 11 (O11) allows configuring accessible domains for mobile apps to enhance security through allowlists.
 tags:
+  - Android
   - Cordova
   - Domains
   - iOS
   - Mobile app
-  - Native App
   - Security
 locale: en-us
 guid: 0b12a757-5043-40ae-ac5f-4f009d2d5c5c
@@ -18,9 +18,11 @@ outsystems-tools:
   - service studio
 coverage-type:
   - remember
+  - apply
+isautopublish: true
 ---
 
-# Configure Accessible Domains for Your Mobile App
+# Configure accessible domains for your mobile app
 
 <div class="info" markdown="1">
 
@@ -50,7 +52,7 @@ To define the list of accessible domains for your mobile app do the following:
 
 1. After defining the domains that are accessible, users must install an [updated build of the mobile app](<../mobile-app-update-scenarios.md#situations-when-the-user-must-install-a-new-build>) on their devices for the changes to take effect.
 
-## Default Configuration
+## Default configuration
 
 When no `access` JSON extensibility configuration entry is defined, the accessible domains by default, match the result of defining an entry with the following single list element:
 
@@ -64,7 +66,7 @@ When no `access` JSON extensibility configuration entry is defined, the accessib
 
 In other words, by default all domains are accessible, regardless of the exact protocol (HTTP or HTTPS) and domain name.
 
-## Blocking HTTP Connections
+## Blocking HTTP connections
 
 Using extended configuration entries to limit the domains that are accessible is useful when using **HTTP connections**. Since all domains accessed through HTTPS are already using a secure transport channel, when using HTTPS your application will be able to access any domains. To define limitations to the content that is loaded when using HTTPS connections, consider using [Content Security Policy directives](<../../../security/apply-content-security-policy.md>).
 
@@ -80,7 +82,7 @@ To block **all** HTTP connections (to any domain), use a configuration similar t
 
 In the previous example, by declaring that the only allowed origin must have an HTTPS protocol (regardless of the exact domain and URL), you will be effectively blocking all HTTP connections to every domain.
 
-## Optional Fields
+## Optional fields
 
 <div class="info" markdown="1">
 
@@ -105,7 +107,48 @@ Note that the last three fields can only be included in an `access` list element
 
 Check the relevant Cordova ([Allow List Guide](<https://cordova.apache.org/docs/en/latest/guide/appdev/allowlist/>)) and Apple ([App Transport Security](<https://developer.apple.com/library/content/releasenotes/General/WhatsNewIniOS/Articles/iOS9.html#//apple_ref/doc/uid/TP40016198-SW14>)) documentation topics for more information on these fields.
 
-## Accessible Domains JSON Template { #accessible-domains-json-template }
+## Allow navigation to other hosts {#allow-navigation}
+
+The `access` entries control which domains the app can send requests to. They don't control which pages the main WebView can navigate to.
+
+In apps built with MABS 13 or later, the main WebView only loads pages from the app's own host. Navigation to any other host, for example through a **RedirectToURL** destination, a link, or `window.location`, opens the URL in the device's default browser. `data:` URLs don't load in the WebView. Pages opened with the [InAppBrowser plugin](../../../integration-with-systems/mobile-plugins/inapp-browser/inapp-browser.md) aren't affected.
+
+Some apps embed content from another host in the main WebView, for example a video player in an iframe. On iOS, the iframe stays blank unless its host is allowed. To allow the main WebView to load pages from other hosts, list them in `network.allowNavigation` in the extensibility configurations of the app, using the universal extensibility configurations schema:
+
+```json
+{
+  "appConfigurations": {
+    "network": {
+      "allowNavigation": ["https://player.vimeo.com/*", "https://player.example.com/*"]
+    }
+  }
+}
+```
+
+Each entry is a URL that uses `http` or `https` and names a host. You can use a wildcard for subdomains, for example `https://*.example.com/*`. Entries that don't follow this format, such as a wildcard host like `https://*/*`, fail the validation of the extensibility configurations. The app's own host is always allowed.
+
+To use a different list on one platform, set `allowNavigation` under `android` or `ios`. A platform list replaces the global list for that platform. In the following example, iOS can load the Vimeo player and player.example.com, and Android can load the maps host only:
+
+```json
+{
+  "appConfigurations": {
+    "network": {
+      "allowNavigation": ["https://player.vimeo.com/*", "https://player.example.com/*"]
+    },
+    "android": {
+      "network": {
+        "allowNavigation": ["https://maps.example.com/*"]
+      }
+    }
+  }
+}
+```
+
+Only add hosts whose content you want to show inside the app's WebView, because pages loaded there have access to the Cordova plugins of the app. For content you don't control, use the InAppBrowser plugin instead.
+
+After changing the list, users must install an [updated build of the mobile app](<../mobile-app-update-scenarios.md#situations-when-the-user-must-install-a-new-build>) for the change to take effect.
+
+## Accessible domains JSON template {#accessible-domains-json-template}
 
 ```javascript
 {

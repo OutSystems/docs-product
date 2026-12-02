@@ -51,7 +51,33 @@ The default for code optimization depends on the MABS version that builds your a
 
 To meet the Google Play requirement with MABS 13, generate a **Release** or **Google Play** build as usual. R8 runs automatically on these builds, and you don't change the extensibility configuration of your app. In MABS 12.1, turn on code optimization first. For more information, refer to [Turn code optimization on or off](#toggle-optimization).
 
+Before the build, update the plugins that your app uses. For more information, refer to [Plugin versions that include R8 keep rules](#plugin-versions).
+
 After the build, test the app on a device. R8 can rename or remove code that your app reaches by name at runtime, so test the flows that use plugins, such as camera, barcode, push notifications, payments, health, and local storage, and the flows that use your own plugins. If a flow fails in the optimized build, refer to [Keep rules for code that R8 can't trace](#keep-rules).
+
+## Plugin versions that include R8 keep rules {#plugin-versions}
+
+Supported OutSystems plugins include their own keep rules from the versions in the following table. Update the plugins that your app uses to these versions or later before you generate an optimized build. Plugins that aren't in the table don't need an update for R8.
+
+The versions apply to MABS 12.1 or later. If the MABS version that builds your app requires a higher plugin version, use the higher version.
+
+The following table lists the minimum plugin versions for O11 apps.
+
+| Plugin | Minimum version |
+| :---- | :---- |
+| [Analytics (Firebase)](https://www.outsystems.com/forge/component-versions/10704) | 2.4.3 |
+| [Barcode](https://www.outsystems.com/forge/component-versions/1403) | 6.1.3 |
+| [Camera](https://www.outsystems.com/forge/component-versions/1390) | 8.0.4 |
+| [Ciphered Local Storage](https://www.outsystems.com/forge/component-versions/1500) | 3.3.1 |
+| [Cloud Messaging (Firebase)](https://www.outsystems.com/forge/component-versions/12174) | 4.4.9 |
+| [Crash Reporting (Firebase)](https://www.outsystems.com/forge/component-versions/10705) | 2.2.4 |
+| [Health & Fitness](https://www.outsystems.com/forge/component-versions/11715) | 3.0.3 |
+| [Key Store](https://www.outsystems.com/forge/component-versions/1550) | 2.5.1 |
+| [Location](https://www.outsystems.com/forge/component-overview/1395/location-plugin) | 6.2.3 |
+| [OneSignal](https://www.outsystems.com/forge/component-versions/2119) | 3.8.3 |
+| [Payments](https://www.outsystems.com/forge/component-versions/13678) | 1.2.9 |
+| [Performance Monitoring (Firebase)](https://www.outsystems.com/forge/component-versions/10706) | 2.2.2 |
+| [Touch ID](https://www.outsystems.com/forge/component-versions/1431) | 3.5.1 |
 
 ## Turn code optimization on or off {#toggle-optimization}
 
@@ -128,7 +154,7 @@ When R8 renames or removes this code, the lookup by name fails at runtime. A kee
 
 Most apps don't need custom keep rules. The OutSystems shell and core plugins include default keep rules, and supported OutSystems plugins bring their own. You need keep rules in the following cases:
 
-* **You use an older version of a supported plugin that doesn't include keep rules:** Upgrade the plugin, or add the plugin rules to your app.
+* **You use an older version of a supported plugin that doesn't include keep rules:** Upgrade the plugin to the version in [Plugin versions that include R8 keep rules](#plugin-versions), or add the plugin rules to your app.
 * **You maintain your own Cordova plugin, and its native code is reached by name:** Put the rules in the plugin, not in each app that uses it. For more information, refer to [Add keep rules to a plugin that you maintain](#plugin-keep-rules).
 
 ### Write a keep rule {#write-rule}

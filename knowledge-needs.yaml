@@ -16246,13 +16246,6 @@ knowledge-needs:
         AI model, defining grounding data and system messages, adding actions,
         and building the AgentFlow server action, so that the agent can
         autonomously orchestrate responses in an agentic app.
-    - name: AgentFlow logic overview
-      id: agentflow-logic-overview
-      description: Wants to understand the built-in AgentFlow server action
-        structure in Agent Workbench (GetGroundingData, BuildMessages, Call
-        Agent, StoreMemory) and what each step does by default in an agentic
-        app template, so that they know the out-of-the-box logic before
-        customizing any component.
     - name: Agentic patterns overview
       id: agentic-patterns-overview
       description: Wants to understand common agentic architecture patterns,
@@ -16278,17 +16271,6 @@ knowledge-needs:
       description: Wants to understand how the ReAct reason-act loop cycles
         through thought, action, and observation, so they can explain how an
         autonomous AI agent adapts its behavior while pursuing a goal.
-    - name: Configure grounding data
-      id: configure-grounding-data
-      description: Wants to configure GetGroundingData in an ODC agentic app
-        by supplying relevant data from aggregates, REST APIs, or RAG, so
-        that the agent uses current business context to produce accurate
-        responses.
-    - name: Optimize grounding data
-      id: optimize-grounding-data
-      description: Wants to optimize an AI agent's grounding data by providing
-        only factual, concise, and current information, so that responses are
-        accurate, efficient, and timely.
     - name: External data references
       id: external-data-references
       description: Wants to design an agentic flow that stores massive datasets

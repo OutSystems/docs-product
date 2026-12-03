@@ -20,7 +20,6 @@ coverage-type:
   - apply
 topic:
   - bpt-activity-callbacks
-  - bpt-conditional-callbacks
   - bpt-process-callbacks
 ---
 

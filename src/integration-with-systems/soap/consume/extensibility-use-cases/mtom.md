@@ -20,7 +20,7 @@ outsystems-tools:
 coverage-type:
   - apply
 topic:
-  - custom-soap-encoding
+  - enable-mtom
 ---
 
 # Use MTOM

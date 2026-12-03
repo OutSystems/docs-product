@@ -19,6 +19,9 @@ outsystems-tools:
 coverage-type:
   - remember
   - apply
+topic:
+  - accessible-domains
+  - allow-webview-navigation
 isautopublish: true
 ---
 

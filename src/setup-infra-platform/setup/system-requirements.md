@@ -2,12 +2,13 @@
 summary: OutSystems 11 (O11) system requirements cover Platform Server hardware, Windows Server, SQL Server, Oracle, .NET, RabbitMQ, and development tools.
 tags:
   - .NET
+  - Android
   - End-users
   - External Databases
   - Infrastructure
+  - iOS
   - Mobile app
   - Platform Server
-  - SQL
 locale: en-us
 guid: 244db17a-7a98-4cb0-93c0-db91f1c91fd8
 app_type: traditional web apps, mobile apps, reactive web apps
@@ -35,7 +36,7 @@ This article applies to: **OutSystems 11**&#8195;&#8195;Other version available:
 
 </div>
 
-Before installing OutSystems on-premises, verify that your setup meets the hardware and software requirements outlined in this article. To start the installation, refer to [Setting Up OutSystems](intro.md).
+Before installing OutSystems on-premises, verify that your setup meets the hardware and software requirements outlined in this article. To start the installation, refer to [Setting Up OutSystems](intro.md). The same requirements apply to OutSystems Cloud, where OutSystems performs the installation.
 
 ## Platform Server {#platform-server}
 

@@ -21,8 +21,8 @@ outsystems-tools:
   - service studio
 isautopublish: true
 topic:
-  - calendar-plugin-reference
-  - set-calendar-ios-permission
+  - calendar-permissions
+  - calendar-plugin-o11
 ---
 
 # Calendar plugin

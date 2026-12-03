@@ -17,6 +17,7 @@ outsystems-tools:
   - service studio
 coverage-type:
   - understand
+  - evaluate
 topic:
   - choose-app-type-o11
 ---

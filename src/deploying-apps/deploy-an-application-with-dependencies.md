@@ -13,6 +13,7 @@ tags:
 audience:
   - Developer
   - Front-end developer
+  - Platform administrator
 outsystems-tools:
   - lifetime
   - service studio

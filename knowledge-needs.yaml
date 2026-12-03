@@ -1266,6 +1266,11 @@ knowledge-needs:
       description: Wants to design a real-time OutSystems application with
         synchronized player data, connection handling, and a fast, scalable
         user interface, so they can build smooth gameplay for a public game.
+    - name: Real-time web events
+      id: real-time-web-events
+      description: Wants to know how real-time web communication supports
+        bidirectional and server-to-client updates, so they can select an
+        appropriate approach for responsive user interfaces.
     - name: Build live commerce apps
       id: build-live-commerce-apps
       description: Wants to build a live commerce app that combines live video,
@@ -9626,6 +9631,11 @@ knowledge-needs:
       description: Wants to create a new UI pattern as a Block in OutSystems 11,
         either from scratch or by wrapping a JavaScript library, so the
         pattern's behavior lives in a reusable block.
+    - name: Integrate UI components
+      id: integrate-ui-components
+      description: Wants to integrate external UI components into an OutSystems
+        app, accounting for platform requirements and limitations, so they can
+        extend the app's front end while avoiding common integration pitfalls.
     - name: Block communication
       id: block-communication
       description: Wants to use block events and parent-passed input parameters to
@@ -14841,6 +14851,10 @@ knowledge-needs:
       id: odc-portal-app-lifecycle
       description: Wants to publish an app in ODC Portal, so they can move it
         through the right lifecycle stage for their release.
+    - name: Update app metadata
+      id: update-app-metadata
+      description: Wants to update an ODC application's metadata in ODC Studio
+        after publishing, so they can keep application details current.
     - name: Delete apps and libraries
       id: delete-apps-and-libraries
       description: Wants to delete apps and libraries from ODC Portal when they are
@@ -22122,6 +22136,11 @@ knowledge-needs:
     - name: Testing in iterations
       id: testing-in-iterations
       description: Wants to understand what a tester does during an iteration, including coordinating user acceptance testing, creating the next iteration test plan, and supporting shaping and build work, so that they can manage testing activities across the iteration.
+    - name: Application testing
+      id: application-testing
+      description: Wants to choose the appropriate test type for validating a specific OutSystems application
+        behavior, so they can verify that behavior at the right level of the delivery
+        lifecycle.
   - name: Quality planning
     id: quality-planning
     subtopics:

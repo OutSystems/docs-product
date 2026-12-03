@@ -4432,6 +4432,15 @@ knowledge-needs:
         through Data Fabric, including stage mapping, security, lifecycle,
         limitations, prerequisites, performance, and licensing, so they can
         plan the integration.
+    - name: O11-ODC data interoperability
+      id: o11-odc-interoperability
+      description: Wants to connect OutSystems 11 and ODC to expose O11 data for
+        use in ODC apps, so that they can reuse existing business data across
+        the platforms.
+    - name: Extend O11 apps with ODC-hosted AI
+      id: extend-o11-apps-with-odc-hosted-ai
+      description: Wants to extend an OutSystems 11 app with AI capabilities
+        hosted in ODC, so that the app can use ODC AI features.
     - name: O11-ODC version needs
       id: o11-odc-version-needs
       description: Wants to identify the minimum LifeTime, Platform Server,
@@ -15851,11 +15860,18 @@ knowledge-needs:
       agents, the OutSystems Model, and the compiler work together under the
       hood, so that they can decide whether it fits their use case.
   - name: Apply AI with low-code
-    id: apply-ai-with-low-code
-    description: Wants to understand how generative AI and agentic AI combine
-      with low-code to accelerate innovation, streamline operations, and
-      enhance customer experience in banking, so they can evaluate similar
-      approaches for their organization.
+    subtopics:
+    - name: Apply AI with low-code
+      id: apply-ai-with-low-code
+      description: Wants to understand how generative AI and agentic AI combine
+        with low-code to accelerate innovation, streamline operations, and
+        enhance customer experience in banking, so they can evaluate similar
+        approaches for their organization.
+    - name: Build agentic apps
+      id: build-agentic-apps
+      description: Wants to understand how to design an OutSystems app that uses an AI
+        agent to automate a defined business workflow with low-code, so they can
+        evaluate whether agentic development fits their organization.
   - name: Agentic AI strategy
     id: agentic-ai-strategy
     description: Wants to assess an organization's readiness for adopting agentic AI
@@ -16027,6 +16043,21 @@ knowledge-needs:
     - name: Understand agents and apps
       id: understand-agents-and-apps
       description: Wants to understand how ODC agents and agentic apps differ as objects, including where they are built, how they are extended, how callers invoke them, and how they deploy, so they can choose the right model for an agentic use case.
+    - name: Build RAG question-answering assistant
+      id: build-rag-assistant
+      description: Wants to build a context-aware OutSystems assistant that
+        retrieves relevant information from a knowledge source to answer user
+        questions, so that it can provide grounded responses.
+    - name: Automate meeting scheduling
+      id: automate-meeting-scheduling
+      description: Wants to build an OutSystems assistant that schedules
+        meetings from user requests, so that users can arrange meetings
+        through conversation.
+    - name: Capture assistant notes
+      id: capture-assistant-notes
+      description: Wants to build an OutSystems assistant that captures and
+        saves notes from user conversations, so that users can retrieve them
+        later.
     - name: Choose agent call context
       id: choose-agent-call-context
       description: Wants to choose whether to call a published ODC agent from an app or a workflow based on where the surrounding process runs and whether the call needs synchronous or asynchronous behavior, so that they can integrate agent calls in the appropriate execution context.

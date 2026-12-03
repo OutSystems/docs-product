@@ -13,7 +13,7 @@ description: >-
   Trigger phrases: "create a diagram", "make a diagram", "I want a diagram",
   "new diagram", "create a mermaid diagram", "generate a diagram".
 argument-hint: <description of what to diagram>
-allowed-tools: Read,Edit,AskUserQuestion
+allowed-tools: Read,Edit,Grep,AskUserQuestion
 ---
 
 # Create diagram
@@ -69,7 +69,7 @@ Otherwise, using visual-rules.md, cross-reference the audience and purpose to se
 appropriate Mermaid diagram type:
 
 * Process or workflow → `flowchart TD` / `flowchart LR` / `sequenceDiagram`
-* System / component overview → `architecture` / `flowchart TB`
+* System / component overview → `architecture-beta` / `flowchart TB`
 * Data model → `erDiagram`
 * Concept overview / mental model → `mindmap` / `flowchart TD`
 
@@ -93,6 +93,12 @@ Generate brand-compliant Mermaid code following brand-guidelines.md exactly:
 * **Semantic classes**: `:::start`/`:::stop` are only for workflow entry/exit points; `:::error` is only for failure outcome nodes. Use `:::process` for all component/server nodes regardless of state — show unavailability with dashed arrows (`-.->`) and a descriptive label.
 * **No empty node labels**: verify every node has non-empty text before presenting.
 * **Nested subgraphs for containment**: when the concept requires a containment hierarchy (e.g. Environment → Zone → Servers), **keep the nested subgraphs** — do not flatten or restructure away the nesting. Fix title visibility with two rules: (1) declare a sibling node _before_ the inner subgraph, and (2) add `direction TB` inside every nested subgraph. Without `direction TB`, Mermaid places the sibling node and the inner subgraph side-by-side horizontally even in a `flowchart TB` diagram. See the nested subgraph section in brand-guidelines.md for the full code pattern.
+* **Icons** (flowchart and `architecture-beta` only; on by default; see the Icons section in brand-guidelines.md): give each node the icon that best represents it, and leave a node without one only when no icon fits. Skip icons for the whole diagram only when it is a sequence diagram, mindmap, or entity-relationship diagram, or when the user asks for none.
+    * Use only the `mdi`, `fa6-solid`, and `logos` packs. **Verify every icon name with Grep in the matching `icon-names/<pack>.txt` index before you write it** (whole-line match, for example `^server$`), and never output an unverified name: an unknown name renders as a blue question mark, with no error. The index is in the `suggest-visuals` skill's folder, next to brand-guidelines.md.
+    * Flowcharts: `ID@{ icon: "mdi:server", label: "App server" }`. Always set a non-empty `label`, never set `form`, and declare each node once.
+    * Icons are always 48 px: never set `h`, `w`, or another size. `architecture-beta` needs `"architecture": {"iconSize": 48}` and the `themeCSS` from the Icons section in the init block.
+    * `logos:*` icons are for nodes that are that exact third-party product only. Don't use Font Awesome labels (`fa:fa-user`).
+    * If the user asks to change or remove icons in Step 7, swap the named icon (verified in the index) or rewrite the icon nodes as plain `ID(Label):::process` nodes; an `architecture-beta` diagram without icons is redrawn as a flowchart with subgraphs.
 * **Sequence diagram autonumber circles**: add `"labelBoxBkgColor": "#686E76"` and `"labelTextColor": "#FFFFFF"` to themeVariables — numbered circles render in OutSystems dark-grey with white text.
 * **Sequence diagram notes**: add `"noteBkgColor": "#F5F6FA"`, `"noteBorderColor": "#686E76"`, and `"noteTextColor": "#0A141E"` to themeVariables — overrides Mermaid's default yellow `Note over` boxes with the OutSystems light-grey1 palette.
 * **Sequence diagram `themeCSS` fallback**: include the `themeCSS` block from brand-guidelines.md's sequence recipe alongside the theme variables. Some renderers (including VS Code's Markdown preview) ignore `labelBoxBkgColor`/`noteBkgColor`; the CSS overrides win where the variables don't.

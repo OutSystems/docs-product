@@ -94,6 +94,19 @@ Mandate: Simple graph TD (Max 5-7 nodes).
 
 Color Usage: Use Primary Brand (#F5F6FA) for core concepts and Space-Grey Light for attached attributes.
 
+### Icons in Mermaid diagrams
+
+Icons are on by default in flowcharts and `architecture-beta` diagrams: give each node the icon that best represents it, and leave a node without one only when none fits. Never use them in sequence diagrams, mindmaps, or entity-relationship diagrams.
+
+* Syntax in a flowchart: `ID@{ icon: "mdi:server", label: "App server" }`. In `architecture-beta`: `service app(mdi:server)[App server]`.
+* Use only icons from the `mdi`, `fa6-solid`, and `logos` packs, and only names that exist in the pack (the suggest-visuals skill keeps an index of valid names in `icon-names/`). Other packs and unknown names render as a blue question mark, with no error.
+* Always set a non-empty `label`. Don't set `form`: it adds a white box behind the icon and misaligns the labels.
+* Declare each node once. Use a `logos` icon only for a node that is that exact third-party product, and don't use Font Awesome labels (`fa:fa-user`).
+* Keep the standard init block. It sets the icon color. Never put single quotes inside `themeCSS`.
+* When you convert a diagram with icons to SVG, give the converter the same icon packs. Without them the icons don't render.
+
+The approved icon names and recipes are in the suggest-visuals skill's brand-guidelines.md.
+
 ## 5. Mermaid templates (copy and adapt)
 
 ### Template: 3-layer architecture canvas (Evaluate)

@@ -17,7 +17,7 @@ description: >-
   Trigger phrases: "add diagrams", "diagram this article", "suggest visuals",
   "add visuals to my article".
 argument-hint: <path-to-markdown-file>
-allowed-tools: Read,Edit,AskUserQuestion
+allowed-tools: Read,Edit,Grep,AskUserQuestion
 ---
 
 # Suggest visuals
@@ -107,6 +107,15 @@ Reference in visual-rules.md. Then use the audience row in visual-rules.md to
 shape the diagram's complexity and focus — which nodes to show, how abstract or
 detailed to make it.
 
+**Icon check:** icons are on by default. Add them to every `architecture-beta` diagram and
+to every flowchart, giving each node the icon that best represents it. Leave a node without
+one only when no icon in the packs fits it, and then follow the same-level note in
+brand-guidelines.md. Skip icons for the whole diagram only when it is a sequence diagram,
+mindmap, or entity-relationship diagram, or when the user asks for none. Say in the proposal
+that the diagram has icons; the user can change or remove them with **edit**. If the user
+asks for no icons at any point, including before the first proposal, don't add icons to any
+later diagram in this run.
+
 ### Step 5: Generate and propose each diagram
 
 For each identified section, present a proposal in this exact format:
@@ -118,6 +127,7 @@ For each identified section, present a proposal in this exact format:
 **Jump to:** [filename:LINE](relative/path/from/workspace/root#LLINE)
 **Rationale:** [1–2 sentences: why this diagram, what concept it clarifies, which audience need it serves]
 **Diagram type:** [flowchart TD / sequenceDiagram / etc.]
+**Icons:** [Yes / No (reason)]
 
 ---
 
@@ -164,6 +174,16 @@ Always follow brand-guidelines.md exactly. Key rules:
 * **Semantic classes**: `:::start`/`:::stop` are only for workflow entry/exit points; `:::error` is only for failure outcome nodes. Use `:::process` for all component/server nodes regardless of state — show unavailability with dashed arrows (`-.->`) and a descriptive label.
 * **No empty node labels**: verify every node has non-empty text before inserting.
 * **Nested subgraphs for containment**: when a concept requires a containment hierarchy (e.g. Environment → Zone → Servers), **keep the nested subgraphs** — do not flatten or restructure them. Fix title visibility with two rules: (1) declare a sibling node _before_ the inner subgraph, and (2) add `direction TB` inside every nested subgraph. Without `direction TB`, Mermaid places the sibling node and the inner subgraph side-by-side horizontally even in a `flowchart TB` diagram, making both titles hard to read. See the nested subgraph section in brand-guidelines.md for the full code pattern.
+* **Icons** (flowchart and `architecture-beta` only; on by default; see the Icons section in brand-guidelines.md):
+    * Use only the `mdi`, `fa6-solid`, and `logos` packs. **Verify every icon name with Grep in the matching `icon-names/<pack>.txt` index before you write it** (whole-line match, for example `^server$`). If the name isn't there, pick one the index does contain, or leave the node without an icon. Never output an unverified name: an unknown name renders as a blue question mark, with no error.
+    * Flowcharts: `ID@{ icon: "mdi:server", label: "App server" }`. Always set a non-empty `label`, never set `form`, and declare each node once.
+    * **Changing an icon** is part of **edit**: the user names the node and the icon they want (for example, "use a database icon for Storage"). Swap it for the requested name, verified in the index as above (or the closest verified one), and show the revised code block. If the request is for an icon from another pack, say so, offer the closest available names, and don't use it.
+    * **Removing icons** is also part of **edit** ("no icons", or one node by name). Rewrite each icon node as a plain node, `ID(Label):::process` with the same label and the class it would normally have, and show the revised code block. An `architecture-beta` diagram can't drop its icons, so redraw it as a flowchart with subgraphs for the groups. Remember the choice for the remaining diagrams.
+    * **Icon size** is always 48 px: the flowchart default, and `"architecture": {"iconSize": 48}` in the `architecture-beta` init block. Never set `h`, `w`, or another size, even if the user asks: say that icons share one size and keep 48 px.
+    * `logos:*` icons are for nodes that are that exact third-party product only. Use `mdi` for generic nodes. Don't use Font Awesome labels (`fa:fa-user`).
+    * `architecture-beta`: prefer `mdi:` icons. The built-in icons need the `themeCSS` from the Icons section.
+    * Never add icons to sequence diagrams, mindmaps, or entity-relationship diagrams.
+    * Never put single quotes inside `themeCSS`: the renderer drops the whole init block.
 * **Sequence diagram autonumber circles**: add `"labelBoxBkgColor": "#686E76"` and `"labelTextColor": "#FFFFFF"` to themeVariables — numbered circles render in OutSystems dark-grey with white text.
 * **Sequence diagram notes**: add `"noteBkgColor": "#F5F6FA"`, `"noteBorderColor": "#686E76"`, and `"noteTextColor": "#0A141E"` to themeVariables — overrides Mermaid's default yellow `Note over` boxes with the OutSystems light-grey1 palette.
 * **Sequence diagram `themeCSS` fallback**: include the `themeCSS` block from brand-guidelines.md's sequence recipe alongside the theme variables. Some renderers (including VS Code's Markdown preview) ignore `labelBoxBkgColor`/`noteBkgColor`; the CSS overrides win where the variables don't.

@@ -139,6 +139,91 @@ If the relationship must be described, use one of these alternatives:
 
 ---
 
+## Icons (flowchart and architecture-beta only)
+
+Icons are on by default. They help the reader scan a diagram. Give each node the icon that best represents it, and leave a node without one only when no icon fits it.
+
+### Where icons work
+
+| Diagram type | Icons | How |
+| --- | --- | --- |
+| `flowchart` | ✅ Yes | Icon shape: `ID@{ icon: "mdi:server", label: "App server" }` |
+| `architecture-beta` | ✅ Yes | `service app(mdi:server)[App server]` |
+| `sequenceDiagram`, `mindmap`, `erDiagram` | ❌ No | Icons don't render, or add nothing. Don't add them. |
+
+### Approved icons
+
+Use only the icon packs the renderer registers: `mdi` (default), `fa6-solid`, and `logos`. Any other pack, or a name that doesn't exist in its pack, renders as a blue box with a question mark and raises no error, so **never write an icon name you haven't verified**.
+
+**Verify every icon name before you use it.** Each pack has an index of its valid names, one per line, in the `icon-names/` folder next to this file: `icon-names/mdi.txt`, `icon-names/fa6-solid.txt`, and `icon-names/logos.txt`. Search for the exact name with Grep, matching the whole line (for example, pattern `^server$` in `icon-names/mdi.txt`).
+
+* One match: use the name.
+* No match: search for a close name (for example, pattern `database` to list the names that contain it) and use one the index returns.
+* Still none that fits: leave the node without an icon. Never keep an unverified name.
+
+These names are already verified and render in the docs renderer, so they need no search:
+
+* `mdi`: `account`, `account-group`, `web`, `laptop`, `server`, `database`, `shield-lock`, `bell`, `email`, `cloud-outline`
+* `fa6-solid`: `user`
+* `logos` (product logos): `aws`, `aws-s3`, `aws-lambda`, `aws-rds`, `aws-ec2`, `aws-cloudfront`, `microsoft-azure`, `azure-icon`, `google-cloud`, `kubernetes`, `docker-icon`, `postgresql`, `mysql`, `mongodb-icon`, `redis`, `nodejs-icon`, `dotnet`, `github-icon`, `slack-icon`, `jira`, `figma`, `sap`, `salesforce`, `openai`, `okta`
+
+The indexes list the canonical names of the `@iconify-json/mdi`, `@iconify-json/fa6-solid`, and `@iconify-json/logos` packs (aliases left out). A name added to a pack after the renderer's copy was built can still show a question mark, so prefer the verified names above when a diagram is important.
+
+To regenerate an index after a pack update, write the sorted keys of the pack's `icons.json` `icons` object, one per line.
+
+`logos` icons are multicolor product logos that keep their own colors and shapes, so they stand out against the grey `mdi` icons. Use one only for a node that is that exact product (for example, `logos:postgresql` for a PostgreSQL database), and use an `mdi` icon for generic nodes (for example, `mdi:database` for "Database"). Don't recolor a logo, and don't use one to stand for a different product.
+
+### Icon node rules
+
+* Write `ID@{ icon: "mdi:name", label: "Label" }`. Always include a non-empty `label`, because an icon-only node has no text for the reader.
+* Don't set `form`. `form: circle` and `form: square` push labels out of line across nodes, and every `form` adds a white box behind the icon. Without `form`, labels stay aligned and the icon sits on the container color.
+* Declare each node once, with its icon and label together. Redefining a node later with a second `@{ }` line gives conflicting icons and labels.
+* Icon nodes ignore `classDef` fill and stroke, so they have no border. Plain nodes keep their `classDef` border, so a node without an icon next to icon nodes looks different. That is fine for the few nodes with no fitting icon, but if most nodes at one level have no icon, give that whole level none.
+* Don't use Font Awesome labels (`fa:fa-user`). They need a Font Awesome stylesheet that the docs renderer doesn't load.
+* The init block is still required. It sets the icon color to the OutSystems dark grey.
+* Every icon is 48 px, in every diagram. A flowchart icon node is 48 px by default, so set no size. In `architecture-beta` the default is 80 px, so its init block always sets `"architecture": {"iconSize": 48}`, as in the recipe below. Never set `h`, `w`, or another `iconSize`: mixed sizes push labels out of line. Keep `architecture-beta` labels short (one or two words). A label wraps onto a second line once it is wider than 72 px, which is 1.5 times the icon size, so a label such as "App server" can take two lines. That is acceptable.
+
+### Flowchart with icons
+
+```mermaid
+%%{init: {"theme": "base", "themeVariables": {"primaryColor": "#FFFFFF","primaryTextColor": "#0A141E","primaryBorderColor": "#686E76","lineColor": "#686E76","secondaryColor": "#F5F6FA","clusterBkg": "#F5F6FA","clusterBorder": "#686E76"}, "flowchart": {"subGraphTitleMargin": {"top": 16, "bottom": 16}}}}%%
+flowchart LR
+    subgraph ENV["<span style='font-size:18px;font-weight:500;white-space:nowrap;padding:0 16px'>Environment</span>"]
+        direction LR
+        A@{ icon: "mdi:bell", label: "Notifier" }
+        B@{ icon: "mdi:email", label: "Email" }
+        C@{ icon: "mdi:account-group", label: "Team" }
+    end
+    A --> B --> C
+```
+
+### Architecture with icons
+
+Prefer `mdi` icons. They have no background box, but they render black unless the `themeCSS` in this init block sets them to the OutSystems dark grey.
+
+```mermaid
+%%{init: {"architecture": {"iconSize": 48}, "theme": "base", "themeVariables": {"primaryColor": "#FFFFFF","primaryTextColor": "#0A141E","primaryBorderColor": "#686E76","lineColor": "#686E76"}, "themeCSS": ".architecture-services svg, .architecture-groups svg { color: #686E76; fill: #686E76; }"}}%%
+architecture-beta
+    group cloud(mdi:cloud-outline)[OutSystems cloud]
+
+    service gw(mdi:shield-lock)[Gateway] in cloud
+    service app(mdi:server)[App server] in cloud
+    service db(mdi:database)[Database] in cloud
+
+    gw:R --> L:app
+    app:R --> L:db
+```
+
+The built-in icons (`cloud`, `database`, `disk`, `internet`, `server`) render as white line icons on Mermaid's default blue squares, which are off-brand. Use them only with this `themeCSS` added to the init block, together with `"iconSize": 48` as in the recipe above. It recolors the services and the group icon:
+
+```text
+"themeCSS": ".architecture-services svg rect, .architecture-groups svg rect { fill: #F5F6FA !important; stroke: #686E76 !important; } .architecture-services svg line, .architecture-services svg circle, .architecture-services svg path, .architecture-services svg ellipse, .architecture-services svg polyline, .architecture-groups svg path { stroke: #686E76 !important; }"
+```
+
+Never put single quotes inside `themeCSS`. The parser drops the whole init block and the diagram reverts to Mermaid's defaults.
+
+---
+
 ## Diagram-type recipes
 
 ### Flowchart (process / hierarchy)

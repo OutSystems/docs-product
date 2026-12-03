@@ -22,6 +22,10 @@ outsystems-tools:
 coverage-type:
   - evaluate
   - understand
+topic:
+  - platform-server-automatic-cleanup
+  - platform-server-safe-folder-deletion
+  - platform-server-storage-folders
 ---
 
 # Guide to disk space usage and control on OutSystems Platform servers

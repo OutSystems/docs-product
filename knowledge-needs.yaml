@@ -4256,6 +4256,9 @@ knowledge-needs:
     - name: ODC integrations overview
       id: external-database-options-odc
       description: Wants to understand how ODC integrations connect applications to external databases, so that they can choose an integration approach when extending application capabilities.
+    - name: Supported databases
+      id: supported-databases
+      description: Wants to identify which external database types and versions ODC supports, so they can verify compatibility before creating an external database connection.
     - name: Use Integration Builder
       id: use-integration-builder
       description: Wants to integrate a supported external relational or MongoDB database with an OutSystems 11 app by configuring a connection, selecting tables or collections, publishing the integration, and consuming the generated entities or actions, so they can use external data in the app.
@@ -20263,6 +20266,12 @@ knowledge-needs:
         the mobile compilation and opening a support case with OutSystems
         Support if the problem persists, so that the native mobile build
         completes successfully.'
+    - name: Invalid layered icon
+      id: invalid-layered-icon
+      description: 'Wants to resolve the OS-MABS-PRJ-40006 "The iOS layered
+        icon couldn''t be used: <Reason>" error by correcting the compressed
+        Icon Composer bundle so it contains exactly one valid .icon folder,
+        then regenerating the mobile app package.'
     - name: Missing app icon
       id: missing-app-icon-error
       description: 'Wants to resolve the OS-MCO-40015 "The app doesn''t have

@@ -4077,6 +4077,9 @@ knowledge-needs:
     - name: Add SOAP header
       id: add-soap-header
       description: Wants to add a custom SOAP header to consumed SOAP requests in OutSystems 11 by creating an Integration Studio extension with a WCF endpoint behavior and message inspector and calling it from the OnBeforeRequestAdvanced callback, so that the generated requests include the custom header.
+    - name: Enable MTOM
+      id: enable-mtom
+      description: Wants to enable MTOM binary encoding for consumed SOAP web service requests in OutSystems 11 by creating an Integration Studio extension and invoking it from the OnBeforeRequestAdvanced callback, so that binary message content is transmitted efficiently.
     - name: Customize web references
       id: customize-web-references
       description: Wants to customize OutSystems 11 Web Reference requests with
@@ -4666,7 +4669,7 @@ knowledge-needs:
         generate the ZIP file with the provided script, and prepare it for upload
         to ODC Portal, so they can publish the custom C# logic.
     - name: Consume SOAP in library
-      id: consume-soap-in-library
+      id: consume-soap-in-library-odc
       description: Wants to consume a SOAP web service from a C# external library
         in ODC by generating a WCF client from a WSDL, implementing SDK interfaces
         and actions, and publishing the library, so they can expose SOAP operations
@@ -4800,13 +4803,12 @@ knowledge-needs:
         constraints, so they can design external libraries that behave
         correctly in ODC.
     - name: Consume via extension
-      id: consume-webservice-via-extension
-      description: Wants to consume a Web Service that can't be natively imported
-        into OutSystems, by creating an Extension in Integration Studio with an
-        Action per method, building a matching data model, importing the WSDL
-        via Visual Studio's Add Web Reference dialog, and implementing the action
-        to call the generated proxy class, so that Service Studio can call the
-        Web Service like a built-in action, in OutSystems 11.
+      id: consume-webservice-via-extension-o11
+      description: Wants to consume a Web Service that cannot be natively imported
+        into OutSystems by wrapping it in an OutSystems 11 extension, mapping its
+        operations and data types to extension actions and structures, and
+        implementing the generated client in custom code, so that Service Studio
+        can call it like a built-in action.
     - name: Define extension elements
       id: define-extension-elements
       description: Wants to define an extension's actions, structures, entities,
@@ -18184,6 +18186,16 @@ knowledge-needs:
         and processing resources to adding plugins, signing keys, and producing
         the platform package, so they can follow the native package generation
         flow.
+    - name: Optimize Android code
+      id: optimize-android-code
+      description: Wants to configure Android code optimization for an OutSystems
+        mobile app, including shrinking, optimization, and obfuscation, so that
+        the app meets store requirements and remains functional.
+    - name: Add R8 keep rules
+      id: r8-keep-rules
+      description: Wants to configure Android keep rules for code that R8 reaches
+        indirectly, so that optimized mobile builds retain required classes,
+        methods, and fields without disabling optimization.
     - name: Choose mobile framework
       id: choose-mobile-framework
       description: Wants to choose Cordova or Capacitor when creating a mobile package in
@@ -18531,6 +18543,18 @@ knowledge-needs:
   - name: MABS release notes
     id: mabs-release-notes
     subtopics:
+    - name: MABS 13 upgrade overview
+      id: mabs-13-upgrade-overview
+      description: Wants to understand what's new in MABS 13, including iOS and
+        Android SDK updates, supported mobile frameworks, default build
+        behaviors, and minimum plugin versions, so that they can plan whether
+        and how to upgrade their mobile app's build service version.
+    - name: MABS 13 breaking changes
+      id: mabs-13-breaking-changes
+      description: Wants to understand the breaking changes introduced in MABS
+        13 for Cordova iOS apps, including project layout, native module, web
+        view engine, and URL event changes, so that they can update their app
+        and plugins before or after upgrading the MABS version.
     - name: MABS 12 upgrade overview
       id: mabs-12-upgrade-overview
       description: Wants to understand what's new in MABS 12, including new
@@ -19322,6 +19346,12 @@ knowledge-needs:
       description: 'Wants to configure the `access` extensibility configuration entry for a
         mobile app when they need to allowlist domains, block HTTP by allowing only HTTPS
         origins, or set the iOS-only optional fields that control ATS behavior.'
+    - name: Allow WebView navigation
+      id: allow-webview-navigation
+      description: Wants to configure the `network.allowNavigation` extensibility
+        configuration for a mobile app when content from other hosts must load in the
+        main WebView, so that selected HTTP or HTTPS hosts open inside the app while
+        other navigation uses the device browser.
     - name: Custom splash screens
       id: custom-splash-screens
       description: Wants to customize a mobile app's native splash screen by packaging the
@@ -24824,14 +24854,21 @@ knowledge-needs:
         servers, increasing security and traceability, and ensuring high availability
         through load balancing and failover, so they can justify adopting a reverse
         proxy in their OutSystems architecture.
-    - name: Reverse proxy scenarios
-      id: reverse-proxy-scenarios
-      description: Wants to determine which reverse proxy configurations to combine
-        (SSL offloading, end-to-end SSL, header manipulation with referenced content
-        exposure, URL rewriting, keep-alive timeout adjustment) for common OutSystems
-        deployment scenarios such as plain HTTP redirection, end-to-end HTTPS, SSL
-        offload, and multi-app path-based routing, so they can implement the correct
-        configuration set for their specific setup.
+    - name: Configure HTTP to HTTPS redirection
+      id: configure-http-to-https-redirection
+      description: Wants to choose compatible reverse proxy capabilities and settings
+        for redirecting HTTP requests to HTTPS in an OutSystems deployment, so they
+        can enforce secure access without breaking generated URLs.
+    - name: Configure end-to-end HTTPS
+      id: configure-end-to-end-https
+      description: Wants to choose compatible reverse proxy capabilities and settings
+        for preserving HTTPS from the client to the OutSystems application, so they
+        can secure traffic across the entire deployment path.
+    - name: Configure multi-app path-based routing
+      id: configure-multi-app-path-routing
+      description: Wants to choose compatible reverse proxy capabilities and settings
+        for routing multiple OutSystems applications by URL path, so each application
+        and its dependent resources remain reachable under the intended public address.
     - name: Environment addresses
       id: environment-addresses
       description: Wants to configure hostname, deployment-zone, and LifeTime

@@ -1266,6 +1266,11 @@ knowledge-needs:
       description: Wants to design a real-time OutSystems application with
         synchronized player data, connection handling, and a fast, scalable
         user interface, so they can build smooth gameplay for a public game.
+    - name: Build live commerce apps
+      id: build-live-commerce-apps
+      description: Wants to build a live commerce app that combines live video,
+        chat, synchronized product data, and a real-time product carousel in
+        OutSystems, so they can deliver an interactive shopping experience.
     - name: Build SSE event hub
       id: build-sse-event-hub
       description: Wants to implement a native Server-Sent Events event hub in
@@ -20649,6 +20654,13 @@ knowledge-needs:
         icon image file, by replacing the icon with a valid image in the
         correct format, so that the mobile app package generates
         successfully.'
+    - name: Adaptive icon image size
+      id: adaptive-icon-image-size-error
+      description: 'Wants to resolve the OS-MABS-PRJ-40005 error that blocks
+        mobile app package generation when an Android adaptive icon layer
+        image is not square or is smaller than the required raster image
+        dimensions, by replacing the layer image with a valid square raster
+        or SVG image and regenerating the app package.'
     - name: Fix app zip error
       id: fix-app-zip-error
       description: 'Wants to resolve the OS-MABS-FIN-50000 "Something happened

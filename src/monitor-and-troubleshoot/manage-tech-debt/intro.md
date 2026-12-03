@@ -23,7 +23,10 @@ outsystems-tools:
 coverage-type:
   - understand
 topic:
+  - code-analysis-process
+  - code-quality-basics
   - code-quality-overview
+  - enable-auto-classification
 isautopublish: true
 ---
 

@@ -23,9 +23,9 @@ outsystems-tools:
 coverage-type:
   - understand
 topic:
-  - code-quality-overview
-  - domain-driven-design
+  - code-quality-basics
   - isolated-workspaces
+  - test-lifecycle-overview
 isautopublish: true
 ---
 

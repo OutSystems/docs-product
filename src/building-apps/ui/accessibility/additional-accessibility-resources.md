@@ -2,6 +2,12 @@
 summary: Explore essential web accessibility resources and tools to enhance your OutSystems 11 (O11) applications' compliance with WCAG guidelines.
 tags:
   - Accessibility
+  - Front-End
+  - Mobile app
+  - Testing
+  - Traditional Web
+  - UX
+  - Web
 locale: en-us
 guid: ee0ffa43-b179-4214-bcd2-3b692817c51c
 app_type: traditional web apps, mobile apps, reactive web apps

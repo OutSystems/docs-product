@@ -6,7 +6,6 @@ tags:
   - Front-End
   - Screens
   - UI
-  - UI Patterns
   - Widgets
 locale: en-us
 guid: 6140a263-aa35-45e6-92a7-dc4453dae1c6

@@ -4,10 +4,12 @@ locale: en-us
 guid: 6e64adce-b059-4d50-be68-5bb9fa4d87d8
 app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
-figma: https://www.figma.com/design/cPLNnZfDOZ1NX3avcjmq3g/Enterprise-Customers?node-id=6488-2
+figma:
 coverage-type:
   - understand
   - apply
+topic:
+  - ltbr-retention
 tags:
   - Data
   - Infrastructure
@@ -46,9 +48,24 @@ This service backs up the production database only. The following are **not incl
 
 </div>
 
-The following diagram shows how the long-term backup retention pipeline works. Find below the description of each step.
+The following diagram shows how the long-term backup retention pipeline works. Each step is described after the diagram.
 
-![Long-term backup retention diagram.](images/long-term-backup-retention-diag.png "Long-Term Backup Retention Pipeline")
+```mermaid
+%%{init: {"theme": "base", "themeVariables": {"primaryColor": "#FFFFFF","primaryTextColor": "#0A141E","primaryBorderColor": "#686E76","lineColor": "#686E76","secondaryColor": "#F5F6FA","edgeLabelBackground": "#FFFFFF","clusterBkg": "#F5F6FA","clusterBorder": "#686E76"}, "flowchart": {"subGraphTitleMargin": {"top": 16, "bottom": 16}}}}%%
+flowchart LR
+    classDef process fill:#FFFFFF,stroke:#686E76,color:#0A141E
+
+    SYS@{ icon: "mdi:backup-restore", label: "Backup system" }
+    SNAP@{ icon: "logos:aws-rds", label: "RDS snapshot" }
+    TEMP@{ icon: "logos:aws-rds", label: "Temporary<br/>RDS instance" }
+    BAK@{ icon: "mdi:file-outline", label: "Backup files" }
+    S3@{ icon: "logos:aws-s3", label: "S3 storage" }
+
+    SYS -->|"<span style='font-size:14px'>Step 1</span>"| SNAP
+    SNAP -->|"<span style='font-size:14px'>Step 2</span>"| TEMP
+    TEMP -->|"<span style='font-size:14px'>Step 3</span>"| BAK
+    BAK -->|"<span style='font-size:14px'>Step 4</span>"| S3
+```
 
 1. On a monthly basis, OutSystems automatically takes an RDS snapshot of your production database.
 

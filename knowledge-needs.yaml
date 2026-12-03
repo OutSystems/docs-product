@@ -14369,6 +14369,10 @@ knowledge-needs:
       description: Wants to identify which ODC public REST API domain addresses a given
         automation task, based on each domain's high-level purpose, so they can
         locate the correct API reference for implementation.
+    - name: ODC REST API use cases
+      id: odc-rest-api-use-cases
+      description: Wants to identify the workflows supported by ODC REST APIs, so they
+        can choose the API workflow that fits their automation task.
     - name: ODC API rate limits
       id: odc-api-rate-limits
       description: Wants to know the domain-wide and specific endpoint request-per-minute
@@ -14458,6 +14462,10 @@ knowledge-needs:
       description: Wants to look up the Environment Configurations API reference,
         including the base URL and available endpoints, so they can call it
         correctly when managing ODC environment configuration data.
+    - name: Organization API
+      id: organization-api
+      description: Wants to look up the Organization API reference so they can call it
+        correctly when managing ODC organization data.
     - name: Send full request body
       id: send-full-request-body
       description: Wants to call the User and Access Management API from ODC Studio with
@@ -17718,21 +17726,21 @@ knowledge-needs:
         DEPRECATED_RemoveFromContacts if preferred), so that the correct
         action signature is used for their installed plugin version.
     - name: Calendar plugin reference
-      id: calendar-plugin-reference
-      description: Wants to look up the Calendar plugin's client actions
-        (CheckCalendarPlugin, CreateEvent, CreateEventWithOptions,
-        DeleteEvent, DeleteEventById, FindEvent, ListCalendars,
-        OpenCalendar), their parameters, output parameters (Success, Error,
-        Events), and MABS version compatibility, so that they can implement
-        calendar event creation, deletion, and lookup in an O11 mobile app.
+      id: calendar-plugin-o11
+      description: Wants to look up the Calendar plugin's available client actions,
+        their parameters and outputs, and platform compatibility requirements,
+        so that they can implement calendar event creation, deletion, and lookup
+        in an O11 mobile app.
     - name: Set calendar iOS permission
-      id: set-calendar-ios-permission
-      description: Wants to configure the NSCalendarsUsageDescription and
-        NSCalendarsFullAccessUsageDescription iOS permissions for the
-        Calendar plugin, using either the universal extensibility
-        configurations schema or the Cordova-based schema for MABS versions
-        lower than 12, so that the app can access the device's calendar on
-        iOS without falling back to default system messages.
+      id: calendar-permissions
+      description: Wants to configure iOS calendar permission descriptions for the
+        Calendar plugin using the appropriate extensibility configuration, so the
+        app can access the device's calendar without default system messages.
+    - name: ODC calendar plugin
+      id: calendar-plugin-odc
+      description: Wants to use the Calendar plugin client actions in ODC
+        Studio to create, delete, find, and open events on a device calendar,
+        so they can implement calendar functionality in an ODC mobile app.
     - name: Common plugin actions
       id: common-plugin-actions
       description: Wants to use the Common plugin's client actions to log to the device

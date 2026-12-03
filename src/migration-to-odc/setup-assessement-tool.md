@@ -97,7 +97,7 @@ Additionally, you can trigger an assessment at any time in the Conversion Assess
 
 Before setting up the Conversion Assessment Tool, make sure the following requirements are met:
 
-* Your O11 infrastructure has an OutSystems subscription. If you're an OutSystems Partner, an O11 Cloud demo environment also meets this requirement. O11 Personal environments aren't supported.
+* Your O11 infrastructure has an OutSystems subscription. If you're an OutSystems Partner, an O11 Cloud demo environment also meets this requirement but you should set up the Conversion Assessment Tool using the [manual setup process](manual-setup-assessement-tool.md). O11 Personal environments aren't supported.
 
 * Your O11 environments use Platform Server 11.18.1 or later.
 

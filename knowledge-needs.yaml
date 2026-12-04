@@ -14493,6 +14493,11 @@ knowledge-needs:
         settings, start iOS and Android native builds, monitor build status, and
         download build outputs and logs, so they can automate native mobile package
         generation in ODC.
+    - name: Manage KB with API
+      id: manage-kb-with-api
+      description: Wants to manage the life cycle of knowledge bases and their files
+        by calling the Knowledge base REST API, so they can automate knowledge base
+        management without using the ODC Portal.
     - name: CI/CD API mapping
       id: cicd-api-mapping
       description: Wants to map each ODC CI/CD step to the right public API or

@@ -950,16 +950,14 @@
     - href: setup-infra-platform/setup/disable-registered-role-error.md
     - href: monitor-and-troubleshoot/monitor-env-activity.md
     - href: monitor-and-troubleshoot/monitor-usage-with-audit-logs.md
-    - href: monitor-and-troubleshoot/enable-analytics-for-an-environment.md
+    # Lifetime Analytics
     - href: monitor-and-troubleshoot/troubleshoot-the-performance-of-an-application.md
+    - href: monitor-and-troubleshoot/enable-analytics-for-an-environment.md
     - href: monitor-and-troubleshoot/how-application-performance-is-measured.md
+    - href: monitor-and-troubleshoot/how-app-performance-is-measured-reactive.md
     - href: monitor-and-troubleshoot/use-cases.md
     - href: monitor-and-troubleshoot/the-apdex-performance-score.md
-    # Lifetime Analytics
-    - href: monitor-and-troubleshoot/reactive-app-lifetime-analytics/lifetime-analytics-reactive-apps-overview.md
-    - topics:
-        - href: monitor-and-troubleshoot/reactive-app-lifetime-analytics/lifetime-analytics-reactive-apps-enable.md
-        - href: monitor-and-troubleshoot/reactive-app-lifetime-analytics/lifetime-analytics-reactive-apps-cq.md
+    - href: monitor-and-troubleshoot/lifetime-analytics-reactive-apps-cq.md
     #Logging
     - href: monitor-and-troubleshoot/logging/intro.md
     - topics:

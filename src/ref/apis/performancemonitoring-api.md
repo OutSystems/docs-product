@@ -6,7 +6,6 @@ tags:
   - Monitoring
   - Performance
   - REST
-  - UX
 locale: en-us
 guid: 0e09d502-6d81-4bdb-a2fa-1194ce483098
 app_type: traditional web apps, mobile apps, reactive web apps
@@ -22,6 +21,7 @@ coverage-type:
   - remember
 topic:
   - performance-monitoring-api
+isautopublish: true
 ---
 
 # PerformanceMonitoring API
@@ -361,7 +361,7 @@ Applies to Mobile Apps and Reactive Web Apps only.
 
 </div>
 
-This event is disabled by default. This means that the event is not generated. Even when the event is enabled, it isn't processed by LifeTime Analytics because Mobile and Reactive Web Apps are not supported in LifeTime Analytics. You can enable the ScreenServer event in Factory Configuration under the **Platform Configurations** section.  
+This event is disabled by default. This means that the event is not generated. You can enable the ScreenServer event in Factory Configuration under the **Platform Configurations** section. The event is automatically enabled when you activate monitoring for the environment in LifeTime Analytics.
 
 This event occurs whenever the server finishes handling a request. This is identical to WebScreenServerExecuted without its client counterpart. The event's properties are the following:
 

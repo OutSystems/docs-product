@@ -100,9 +100,11 @@ Before registering and setting up your infrastructure in Code Quality, make sure
 
     | Code Quality probes version | Minimum LifeTime Management Console version |
     | --- | --- |
-    | 6.0.0 | 11.31.0 |
+    | 6.0.0 | 11.31.0 (*) |
     | 5.0 | 11.16.1 |
     | 4.3 (Deprecated) | 11.5.0 |
+
+    (*) If you want Code Quality to collect and leverage metrics from LifeTime Analytics, refer to [Performance analytics in Code Quality](../lifetime-analytics-reactive-apps-cq.md).
 
     <div class="warning" markdown="1">
 
@@ -165,6 +167,8 @@ Depending on your authentication method, the interface might differ slightly fro
     </div>
 
 1. Optionally, if you want Code Quality to collect and leverage metrics from LifeTime Analytics, configure the **runtime performance probe** by selecting the production environment as the **Target environment**.
+
+    For more information, refer to [Using performance analytics in Code Quality](../lifetime-analytics-reactive-apps-cq.md).
 
     ![Configuring the target environments for the code analysis and runtime performance probes in LifeTime](images/setup-probe-environment-lt.png "Setting Up Probe Environments in LifeTime")
 

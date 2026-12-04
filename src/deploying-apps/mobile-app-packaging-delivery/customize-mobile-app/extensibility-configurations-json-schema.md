@@ -14,8 +14,10 @@ app_type: mobile apps
 platform-version: o11
 figma:
 audience:
+  - Architect
   - Developer
   - Front-end developer
+  - Tech lead
 outsystems-tools:
   - service studio
 coverage-type:
@@ -195,7 +197,7 @@ The following section provides more details about the options you can use in the
 | (iOS_FEATURE)UsageDescription | iOS | NA | Adds preferences that match the pattern of UsageDescription to the Info.plist file. For full list, see [Cocoa Keys](https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CocoaKeys.html#//apple_ref/doc/uid/TP40009251-SW1) and filter by UsageDescription. For an example, see information about [iOS usage descriptions](https://success.outsystems.com/Support/Release_Notes/Mobile_Apps_Build_Service_Versions/MABS_7_Release_notes#ios-usage-descriptions) in the release notes. |
 | AddUploadWidgetPermissions | Android, iOS | false | Set as false to skip adding permissions required by the upload widget to AndroidManifest.xml or Info.plist. For an example, see information about [Upload widget permissions](https://success.outsystems.com/Support/Release_Notes/Mobile_Apps_Build_Service_Versions/MABS_7_Release_notes#upload-widget-permissions) in the release notes. |
 | AllowHttpConnections | Android, iOS | false | Set to true to allow the usage of cleartext HTTP traffic in your mobile app. |
-| DeepLinksHandlerType | Android, iOS | default | Defines how the mobile app [handles deeplinks](customize-deeplink-behavior.md). This can have 4 possible values: `default`, `event`, `function` or `legacy`. |
+| DeepLinksHandlerType | Android, iOS | default | Defines how the mobile app [handles deeplinks](customize-deeplink-behavior.md). This can have 4 possible values: `default`, `event`, `function` or `legacy`.<br/>Has no effect in MABS 13 or later. For more information, refer to [Deeplinks in MABS 13 or later](customize-deeplink-behavior.md#mabs-13). |
 | DisableInspectorNotification | iOS | false | Set to true to remove the notification from the [Network inspector](https://www.outsystems.com/tk/redirect?g=2bea2ff9-7655-4952-a00c-2a3f1e3316e9) plugin in iOS debug builds. |
 | DisableBuildCache | Android, iOS | true for MABS ≥ 13 | When set to false, MABS tries to reuse the build binaries (.apk or .ipa) to speed up creation of new native builds. Caching is applied only if the published changes [do not require a new native build](../mobile-app-update-scenarios.md). Set this preference to true for apps with plugins that invoke post-build scripts, since these scripts trigger after Gradle or Xcode finishes compiling the app resources, or when you update the files referenced in the [`resources`](#resources) property. |
 | DisplayName | Android, iOS | NA | Overrides the name of app that is displayed in a mobile device. |

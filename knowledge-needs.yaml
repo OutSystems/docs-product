@@ -9642,6 +9642,11 @@ knowledge-needs:
       description: Wants to integrate external UI components into an OutSystems
         app, accounting for platform requirements and limitations, so they can
         extend the app's front end while avoiding common integration pitfalls.
+    - name: React component setup
+      id: react-component-setup
+      description: Wants to integrate React components into OutSystems applications,
+        accounting for technical requirements and platform limitations, so they
+        can avoid common integration pitfalls.
     - name: Block communication
       id: block-communication
       description: Wants to use block events and parent-passed input parameters to
@@ -16091,6 +16096,11 @@ knowledge-needs:
       description: Wants to build a context-aware OutSystems assistant that
         retrieves relevant information from a knowledge source to answer user
         questions, so that it can provide grounded responses.
+    - name: Semantic text matching
+      id: semantic-text-matching
+      description: Wants to replace regex-based text matching with semantic
+        similarity and natural-language business rules, so they can select the
+        right content variant in an AI-powered application.
     - name: Automate meeting scheduling
       id: automate-meeting-scheduling
       description: Wants to build an OutSystems assistant that schedules

@@ -6,8 +6,8 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma: https://www.figma.com/file/jSgZ0l0unYdVymLxKZasno/Extensibility-and-Integration?type=design&node-id=418%3A54&mode=design&t=187UAgmZTPxcY0ZG-1
 tags:
-  - .NET
   - 1-Click Publish
+  - .NET
   - Extensions
   - External Databases
 audience:

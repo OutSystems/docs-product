@@ -2,7 +2,11 @@
 summary: Integrate Azure Machine Learning with OutSystems 11 (O11) using the Azure ML Connector to enhance real-time predictive analytics capabilities.
 tags:
   - AI
+  - Data
   - Forge
+  - Logic
+  - REST
+  - Web services
 locale: en-us
 guid: e59aad71-2eea-41aa-ae91-0aa531532cc1
 app_type: traditional web apps, mobile apps, reactive web apps

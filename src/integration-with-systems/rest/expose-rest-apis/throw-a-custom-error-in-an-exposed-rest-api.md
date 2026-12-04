@@ -1,7 +1,9 @@
 ---
 summary: OutSystems 11 (O11) allows for custom error handling in exposed REST APIs, enhancing client communication during errors.
 tags:
+  - Logic
   - REST
+  - Web services
 locale: en-us
 guid: b8d6dc5c-a55e-4cf2-8215-127ab53ce0db
 app_type: traditional web apps, mobile apps, reactive web apps

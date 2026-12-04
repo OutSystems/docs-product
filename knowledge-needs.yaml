@@ -4376,6 +4376,12 @@ knowledge-needs:
       description: Wants to resolve OS-INTC-60006 when the selected entity list
         fails to load on the entity table by reloading the page and opening a
         support case if the issue persists, so that they can select entities.
+    - name: Attribute validation
+      id: attribute-validation
+      description: Wants to resolve OS-INTC-60003 when ODC Studio cannot find
+        an entity inside a container while validating an attribute name, by
+        reloading the page and opening a support case if the issue persists,
+        so that entity and attribute selection works.
     - name: Set physical table names
       id: set-physical-table-names
       description: Wants to enter the three-part Physical Table Name for each
@@ -20665,6 +20671,15 @@ knowledge-needs:
         required property missing in the app''s extensibility configuration,
         by reviewing the extensibility configuration and adding the missing
         property, so that the mobile app package generates successfully.'
+    - name: Invalid preference value
+      id: invalid-preference-value-error
+      description: 'Wants to resolve the OS-MABS-CNF-40007 "Invalid value for
+        preference {0} in your extensibility configurations. Review it and try
+        again." error, caused by an invalid value for an Android code
+        optimization preference in the app''s or library''s extensibility
+        configurations, by correcting the preference value according to its
+        expected format, so that the Android mobile app package generates
+        successfully.'
     - name: Fix invalid icon format
       id: fix-invalid-icon-format-error
       description: 'Wants to resolve the OS-MABS-CST-40000 "This icon file is

@@ -18,6 +18,7 @@ outsystems-tools:
   - service center
 coverage-type:
   - apply
+  - unblock
 topic:
   - view-soap-logs
 ---

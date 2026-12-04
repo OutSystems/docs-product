@@ -18,6 +18,7 @@ outsystems-tools:
   - service center
 coverage-type:
   - remember
+  - apply
 topic:
   - configure-soap-auth
 ---

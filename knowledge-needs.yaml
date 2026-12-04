@@ -3101,6 +3101,12 @@ knowledge-needs:
       combining service actions and events while keeping state consistent
       after failures and retries.
     subtopics:
+    - name: Saga orchestration
+      id: saga-orchestration
+      description: Wants to apply the Saga orchestration pattern to coordinate a
+        sequence of local transactions across apps from one orchestrator, so
+        that data stays consistent when each call or event handler runs in its
+        own transaction.
     - name: Choreography tradeoffs
       id: choreography-tradeoffs
       description: Wants to compare choreography with orchestration for

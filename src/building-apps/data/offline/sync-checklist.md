@@ -11,7 +11,9 @@ app_type: mobile apps
 platform-version: o11
 figma:
 audience:
+  - Architect
   - Developer
+  - Front-end developer
 outsystems-tools:
   - service studio
 coverage-type:

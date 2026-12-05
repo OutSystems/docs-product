@@ -18,6 +18,7 @@ coverage-type:
   - apply
   - evaluate
 topic:
+  - execute-sub-process
   - split-process-flow
 ---
 

@@ -20,6 +20,7 @@ coverage-type:
   - apply
 topic:
   - navigate-to-detail-screen
+  - screen-inputs-and-variables
   - use-input-parameters
 ---
 

@@ -15,6 +15,7 @@ outsystems-tools:
   - forge
 coverage-type:
   - remember
+  - understand
 topic:
   - offline-sync-overview
 ---

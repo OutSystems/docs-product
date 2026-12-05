@@ -11,8 +11,10 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma: https://www.figma.com/design/rdSCF3WV51agwVCcEFkx2I/App-architecture?node-id=12-4&t=7oBKT8XjBwOX3wkQ-1
 audience:
+  - Architect
   - Developer
   - Front-end developer
+  - Tech lead
 outsystems-tools:
   - service studio
 coverage-type:

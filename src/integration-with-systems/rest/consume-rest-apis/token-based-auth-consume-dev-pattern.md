@@ -10,6 +10,7 @@ guid: e475d7de-23dc-40ff-9308-0c64c3ae6c87
 app_type: traditional web apps,mobile apps,reactive web apps
 platform-version: o11
 audience:
+  - Architect
   - Developer
 outsystems-tools:
   - service studio

@@ -14,8 +14,11 @@ tags:
   - Security
   - SQL
 audience:
+  - Architect
   - Developer
   - Front-end developer
+  - Platform administrator
+  - Tech lead
 outsystems-tools:
   - service studio
 coverage-type:

@@ -8,7 +8,9 @@ figma: https://www.figma.com/design/iBD5yo23NiW53L1zdPqGGM/Developing-an-Applica
 tags:
   - Best Practices
   - Business Processes
+  - Data Model
   - Entities
+  - Indexes
   - Optimization
   - Performance
 audience:

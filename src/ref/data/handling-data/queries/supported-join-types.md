@@ -1,6 +1,7 @@
 ---
 tags:
   - Aggregates
+  - Data
   - Data Model
   - Entities
 locale: en-us

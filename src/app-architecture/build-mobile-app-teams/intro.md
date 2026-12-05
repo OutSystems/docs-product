@@ -3,6 +3,7 @@ summary: Explore best practices for building mobile apps with multiple independe
 tags:
   - Architecture
   - Best Practices
+  - IT Teams
   - Mobile app
 guid: eeb1ecc6-8b4e-4c29-8f20-9c811cb1a65b
 locale: en-us

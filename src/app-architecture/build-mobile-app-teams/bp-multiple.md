@@ -4,6 +4,7 @@ tags:
   - Architecture
   - Best Practices
   - Data Synchronization
+  - Layouts
   - Mobile app
   - Modular Programming
   - Themes

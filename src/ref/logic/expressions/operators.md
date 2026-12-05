@@ -1,5 +1,5 @@
 ---
-summary: Explore the comprehensive guide on using various operators in OutSystems 11 (O11) for numeric, logical, and comparison operations in expressions.
+summary: OutSystems 11 (O11) expression operators cover arithmetic, Boolean logic, LIKE wildcards, list indexing, and operator precedence.
 tags:
   - Data
   - Logic

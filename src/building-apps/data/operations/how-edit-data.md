@@ -3,6 +3,7 @@ summary: "OutSystems 11 (O11) Service Studio entity data: add, remove, and modif
 tags:
   - Data
   - Entities
+  - Troubleshooting
 locale: en-us
 guid: f83e9afb-de9b-4b5e-9564-24490bc762e5
 app_type: traditional web apps, mobile apps, reactive web apps

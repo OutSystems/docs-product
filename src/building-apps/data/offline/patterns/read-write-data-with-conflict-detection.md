@@ -1,8 +1,12 @@
 ---
 summary: Read/Write Conflict Detection sync pattern for OutSystems 11 (O11) mobile apps sends local changes to the server, flags conflicts, and updates local storage.
 tags:
+  - Data Integrity
   - Data Model
   - Data Synchronization
+  - Entities
+  - Forge
+  - Logic
   - Mobile app
 locale: en-us
 guid: 9440e4f9-b77c-44ab-9b9a-f5cc985fbfbb

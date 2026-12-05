@@ -4,6 +4,7 @@ tags:
   - Aggregates
   - Data
   - Entities
+  - Screens
   - Widgets
 locale: en-us
 guid: c1c2a735-0768-4e33-8e42-73329e7944ae

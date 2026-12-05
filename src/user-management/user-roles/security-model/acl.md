@@ -3,8 +3,10 @@ summary: Implement permission-based data access in OutSystems 11 (O11) using Acc
 tags:
   - Authorization
   - Best Practices
+  - Data
   - Data Model
   - Entities
+  - Performance
   - Security
 guid: 3114f98f-16d0-4106-8628-5b0e80c6d21c
 locale: en-us

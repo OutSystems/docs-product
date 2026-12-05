@@ -2,6 +2,10 @@
 summary: "SQL element in OutSystems 11 (O11): write and test queries using input parameters, output structures, and convert Aggregates to SQL."
 tags:
   - Aggregates
+  - Best Practices
+  - Data
+  - Data Integrity
+  - Entities
   - SQL
   - Testing
 locale: en-us

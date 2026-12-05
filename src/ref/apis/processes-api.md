@@ -1,10 +1,8 @@
 ---
 summary: Explore and extend process management capabilities in OutSystems 11 (O11) using the comprehensive Processes API.
 tags:
-  - Architect
   - Business Processes
   - Data Model
-  - Developer
   - Entities
   - Taskbox
 locale: en-us

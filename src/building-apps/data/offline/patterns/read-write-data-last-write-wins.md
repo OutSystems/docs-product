@@ -1,8 +1,11 @@
 ---
 summary: Read/Write Data Last Write Wins pattern in OutSystems 11 (O11) uses a last-write-wins strategy to sync mobile app local storage with the server database.
 tags:
+  - Data
   - Data Model
   - Data Synchronization
+  - Entities
+  - Logic
   - Mobile app
 locale: en-us
 guid: 053acd13-6c13-4849-b496-35631a4ad7f3

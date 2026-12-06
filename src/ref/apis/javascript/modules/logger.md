@@ -1,6 +1,5 @@
 ---
 tags:
-  - Debugging
   - JavaScript
   - Logging
   - Mobile app

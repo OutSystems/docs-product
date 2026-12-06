@@ -1,6 +1,6 @@
 ---
 tags:
-  - Forms
+  - Front-End
   - JavaScript
   - Widgets
 summary: Explore validation methods for widgets in OutSystems 11 (O11), including checking validity and setting validation statuses.

@@ -5,7 +5,9 @@ tags:
   - CSS
   - Layouts
   - OutSystems UI
+  - Screens
   - Themes
+  - UI
 locale: en-us
 guid: fa7dc8c3-aea1-4ccb-a2d6-219772a1a7f2
 app_type: traditional web apps, mobile apps, reactive web apps

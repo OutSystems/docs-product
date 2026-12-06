@@ -1,7 +1,11 @@
 ---
 tags:
+  - Events
+  - Front-End
   - JavaScript
   - Lifecycle
+  - Mobile app
+  - Web
 summary: OutSystems 11 (O11) provides tools to manage the application lifecycle, including monitoring upgrades and customizing the loading process.
 locale: en-us
 guid: 90d5caaf-3d6a-4ddc-b2de-012bbec4c2f3

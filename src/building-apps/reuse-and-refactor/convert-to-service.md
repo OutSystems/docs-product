@@ -1,5 +1,5 @@
 ---
-summary: OutSystems 11 (O11) enables systematic conversion of logic, modules, and applications to services without data loss or versioning issues.
+summary: OutSystems 11 (O11) service conversion covers modules, Server Actions, and applications while preserving version history and avoiding data migration.
 tags:
   - Architecture
   - Microservices

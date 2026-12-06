@@ -21,6 +21,7 @@ outsystems-tools:
 coverage-type:
   - understand
   - apply
+  - unblock
 isautopublish: true
 ---
 

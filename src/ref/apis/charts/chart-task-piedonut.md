@@ -20,6 +20,7 @@ outsystems-tools:
   - service studio
 coverage-type:
   - remember
+  - apply
 topic:
   - chart-json-customization
   - configure-pie-chart

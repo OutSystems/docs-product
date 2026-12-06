@@ -10,7 +10,9 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma: https://www.figma.com/file/mDMvfanpcaW6fqmEKxjvMQ/Getting%20Started?node-id=2318:1868
 audience:
+  - Architect
   - Developer
+  - Tech lead
 outsystems-tools:
   - service studio
   - integration builder

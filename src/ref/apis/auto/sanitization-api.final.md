@@ -1,6 +1,9 @@
 ---
 summary: Explore OutSystems 11's Sanitization API, designed to prevent code injection by sanitizing HTML, JavaScript, and SQL content.
 tags:
+  - Extensions
+  - JavaScript
+  - NuGet
   - Security
   - SQL
 locale: en-us

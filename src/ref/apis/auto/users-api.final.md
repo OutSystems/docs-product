@@ -3,6 +3,7 @@ summary: Explore user and group management functionalities in OutSystems 11 (O11
 tags:
   - Active Directory
   - Authentication
+  - Blocks
   - End-user Authentication
   - Groups
   - LDAP

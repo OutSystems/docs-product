@@ -8,6 +8,10 @@ figma: https://www.figma.com/design/iBD5yo23NiW53L1zdPqGGM/Developing-an-Applica
 tags:
   - BPMN
   - Business Processes
+  - Events
+  - Taskbox
+  - Triggers
+  - Workflows
 audience:
   - Business analyst
   - Developer

@@ -1,10 +1,13 @@
 ---
 summary: "OutSystems 11 (O11) Data, Client, and Server Actions explained: when each runs (server vs. client), how to scope them, and when to reuse logic across screens."
 tags:
+  - Blocks
+  - Data
   - Front-End
   - Logic
   - Mobile app
   - Screens
+  - Web
 locale: en-us
 guid: ce518c93-363b-485e-91b3-b4a402ec4579
 helpids: 30110

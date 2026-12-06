@@ -1,7 +1,11 @@
 ---
 summary: Read-Only Data Optimized pattern in OutSystems 11 (O11) syncs only changed or deleted records to local storage using timestamps, reducing data transfer in offline mobile apps.
 tags:
+  - Data
+  - Data Model
   - Data Synchronization
+  - Entities
+  - Logic
   - Mobile app
   - Optimization
 locale: en-us

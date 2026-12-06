@@ -4,6 +4,7 @@ tags:
   - Authentication
   - Data
   - Extensions
+  - External Databases
   - Logging
   - Mobile app
   - Security

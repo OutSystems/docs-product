@@ -1,5 +1,5 @@
 ---
-summary: Explore how OutSystems 11 (O11) enhances mobile and reactive web apps through its comprehensive JavaScript API for custom user experiences.
+summary: OutSystems 11 (O11) JavaScript API modules let you handle app loading, device readiness, feedback messages, navigation, and widget validation.
 tags:
   - Front-End
   - JavaScript

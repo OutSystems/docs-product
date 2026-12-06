@@ -18,6 +18,7 @@ coverage-type:
   - understand
 topic:
   - adopt-visual-paradigm
+  - service-studio-overview
 isautopublish: true
 ---
 

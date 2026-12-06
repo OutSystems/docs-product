@@ -22,7 +22,7 @@ coverage-type:
   - apply
 topic:
   - first-app-setup
-  - outsystems-overview
+  - platform-capabilities-overview
   - use-templates-and-forge-components
 isautopublish: true
 ---

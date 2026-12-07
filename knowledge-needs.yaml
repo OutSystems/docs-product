@@ -13064,6 +13064,12 @@ knowledge-needs:
       description: Wants to roll an ODC app back to a previous revision in ODC
         Portal after a deployment causes dependency or compatibility issues, so
         that the app returns to a working state.
+    - name: Understand rollback revision constraints
+      id: rollback-revision-constraints
+      description: Wants to understand which revisions are available for rollback
+        (only those deployed to the previous stage), so that they know when a
+        revision isn't available and can apply the workaround of deploying it to
+        the previous stage first.
   - name: Manual deployment without an infrastructure management console
     id: manual-deploy-no-console
     subtopics:

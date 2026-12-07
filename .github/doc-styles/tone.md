@@ -16,7 +16,7 @@ Write in a friendly, direct, and precise voice, as a knowledgeable colleague exp
 Aim for the middle column. Drafts, especially AI-generated ones, drift toward either of the other two.
 
 | Too informal | Right | Too formal |
-|---|---|---|
+| --- | --- | --- |
 | Just wire up the connection and you're good to go! | Configure the connection. | The connection may be configured by utilizing the settings panel. |
 | This feature is super powerful and makes building apps a breeze. | This feature reduces the number of steps to build an app. | This feature facilitates the expedited construction of applications. |
 | Wondering how to reset your password? Here's how. | To reset your password, do the following. | The password reset procedure is described hereinafter. |
@@ -32,14 +32,14 @@ Readers scan to finish a task, so lead with what they need. Don't try to enterta
 
 ### Avoid both extremes
 
-* **Too informal:** hype, slang, exclamation marks, rhetorical questions, and words like "easy", "simple", "just", and "simply".
+* **Too informal:** hype, slang, exclamation marks, rhetorical questions, casual verb-and-preposition phrases such as "move apps off" and "onto", and words like "easy", "simple", "just", and "simply".
 * **Too formal:** passive voice, stacked nominalizations ("the facilitation of the creation of"), and words like "via", "utilize", and "enables the acquisition of".
 * **AI-generated text:** AI drafts tend toward promotional wording ("powerful", "seamless", "robust") or stiff, abstract wording. Replace both with plain statements of what the reader can accomplish and what the product does to support it.
 
 ### Keep writing natural and translatable
 
 * Use plain, consistent words.
-* Avoid idioms, clichés, pop-culture references, and culture-specific references.
+* Avoid idioms, clichés, pop-culture references, and culture-specific references. Examples of idioms to avoid include "lost in translation", "in control", and "under the hood".
 * Avoid starting several sentences in a row the same way.
 * Avoid strings of choppy sentences. Vary sentence structure while keeping sentences short.
 
@@ -50,6 +50,7 @@ State what the product does for the reader, not what it's like. Lead with the re
 * **Figurative comparisons:** Don't use "as if", "like having", "think of it as", or similar phrases to describe product behavior.
 * **Human traits:** Don't describe the product as if it were a person. Avoid verbs such as "remembers", "understands", "knows", "thinks", and "forgets" unless the UI uses them.
 * **Unclear references:** Don't use "this" or "that" as a pointing word ("that conversation", "this feature") before you've named the noun. Introduce the noun first. This rule doesn't apply to "that" in restrictive clauses.
+* **Abstract verbs:** Don't use verbs such as "govern", "control", "handle", "manage", "complete", or "finish" unless the sentence says who does what to what. Replace the verb with the concrete action.
 
 **No:** Mentor takes everything said since the beginning of that conversation into account, as if you never left the conversation.
 **Yes:** Mentor retains the history of a conversation. When you continue a conversation, you don't need to restate earlier constraints, naming conventions, or decisions.
@@ -60,12 +61,22 @@ State what the product does for the reader, not what it's like. Lead with the re
 **No:** Think of the portfolio as a folder for your assets.
 **Yes:** A portfolio groups assets and has its own set of stages.
 
+**No:** The process keeps people in control.
+**Yes:** Your team validates the extracted specifications and chooses the design.
+
+**No:** Your team completes the app for go-live.
+**Yes:** Your team closes the gaps that the Implementation Report lists before go-live.
+
+**No:** The tool moves apps off legacy platforms and onto ODC.
+**Yes:** The tool moves apps from legacy platforms to ODC.
+
 ### Self-check
 
 Before you finish a draft, confirm the following:
 
 * A busy developer can act on it quickly.
 * The text describes behavior literally, without figurative comparisons, human traits, or unverifiable absolutes.
+* Every verb says who does what to what.
 * It sounds like a colleague explaining the product, not a marketer or a legal document.
 * A non-native English reader can understand it.
 

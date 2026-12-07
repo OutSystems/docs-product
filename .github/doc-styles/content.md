@@ -51,6 +51,14 @@ Write short sentences and well-structured paragraphs. Don't repeat yourself.
 
 **No:** The Style Guide is a document with your brand theme colors and patterns ready to use to create a consistent user experience on your applications. It is an essential piece to ensure adherence to your brand rules, user interface consistency, and foster usability. It is designed to guide you through all delivery assets to optimize the development process and user experience.
 
+Don't repeat in the introduction what the body of the page already says. Specifically:
+
+* Don't list the stages, steps, or options in the introduction when the body lists them.
+* Don't add a sentence that describes the page contents, such as "This page describes the prerequisites and the process."
+
+**No:** To rebuild an app, you prepare, extract, validate, generate, and review. This page describes the prerequisites and the stages. The stages are as follows.
+**Yes:** To rebuild an app, you validate the extracted specifications, generate the app, and close the gaps in the report.
+
 ## Use American English
 
 Use American English. This applies to spelling, word use, and writing dates.
@@ -87,13 +95,17 @@ Contractions keep sentences natural and direct. Full forms read as stiff in tech
 
 ## Use the active voice
 
-The active voice makes the sentence dynamic and clear. It also makes it clear who (the user, the system, and so forth) is doing what.
+The active voice makes the sentence dynamic and clear. It also makes it clear who (the user, the system, and so forth) is doing what. Name the actor as the subject, and don't use a process noun, such as "generation" or "extraction", as the subject of an action verb.
 
 **Example**
 
 **Yes:** After you validate the new SQL element, delete or deactivate the original Aggregate.
 
 **No:** The original Aggregate is kept in the flow editor for your manual deletion after validating the new SQL element.
+
+**Yes:** Mentor generates the data model, screens, and logic.
+
+**No:** Generation produces the data model, screens, and logic.
 
 ## Lead with the condition or goal
 
@@ -207,6 +219,22 @@ The language in technical content must be clear and precise. Clarity and precisi
 
 **No:** By activating this option, it's possible that the debugger will feel slower. (Using the verb "feel" is claiming that the slower performance is a subjective observation. It's not subjective.)
 
+## Define terms the first time you use them
+
+Define a product-specific or ambiguous term where it first appears on the page, or link to the page that defines it. Don't assume that readers know the term, even when the page title uses it. This applies to terms such as "legacy app", "plugin", and "MCP host".
+
+**Yes:** In this context, a legacy app is an existing app that runs on an older technology stack, such as Lotus Notes or COBOL.
+
+**No:** Install the plugin in your host.
+
+## Don't count steps, stages, or options in prose
+
+Don't state how many steps, stages, or options a process has, or where the count falls ("the first three stages", "twice", "two levels"). The number goes out of date when the content changes, and it forces readers to count. Use the list itself to show the sequence.
+
+**Yes:** The generator builds only what the specifications describe, so you validate the specifications before generation starts.
+
+**No:** The process has six stages. The first three stages happen before generation starts.
+
 ## Use objective language
 
 Technical documentation describes how a product works. State facts and provide instructions rather than making subjective claims or value judgments.
@@ -249,7 +277,7 @@ Focus on what the product does and how to use it, not on how good it is.
 Use plain, literal verbs instead of figurative or trendy jargon. Figurative verbs are vague about what actually happens, and they're one of the more recognizable signs of unedited AI-generated text.
 
 | Words to avoid | Words to use instead |
-|---|---|
+| --- | --- |
 | leverage | use, apply |
 | unlock | enable, provide access to |
 | harness | use |

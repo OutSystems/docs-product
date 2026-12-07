@@ -24,6 +24,16 @@ Read the style files from `.github/doc-styles/` that apply. Don't work from memo
 | Diagrams or other visual assets | also `visual-assets.md` |
 | Reviewing | all of the above |
 
+## Source your facts
+
+Before you present a draft, check each factual claim against a primary source, such as the product, the repository README, or the specification. Planning documents and summaries aren't primary sources.
+
+1. Don't state a claim that no source confirms. Leave it out, or ask.
+1. Don't quote figures, dates, or release stages until the owner confirms them.
+1. Internal sources, such as Confluence pages, Jira tickets, and planning documents, aren't always public. Before you use information from an internal source, check whether it's cleared for public disclosure. When you can't confirm that it is, don't include it in the draft. Flag it in your reply and let the user decide.
+1. When a claim is your inference, say so in your reply.
+1. In your final reply, name the sources you checked, the claims you couldn't verify, and the information you flagged as possibly not public.
+
 ## After your edits
 
 1. Check the changed text against the key rules in `CLAUDE.md`.

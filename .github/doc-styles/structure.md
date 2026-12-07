@@ -6,7 +6,11 @@ Use these rules when writing or reviewing documentation in this repository.
 
 Use sentence case for headings and titles. Use descriptive headings and titles because they help a reader navigate their browser and the page. It's easier to jump between pages and sections of a page if the headings and titles are unique.
 
-Make headings self-contained. A heading must convey its topic without the reader needing to recall the page title or a prior heading, since readers can land directly on a heading from search results, a table of contents, or an anchor link. Avoid vague pronouns (*it*, *this*, *these*) and generic phrases that only make sense in context (for example, *what's in it*, *how it works*, *overview*).
+Make headings self-contained. A heading must convey its topic without the reader needing to recall the page title or a prior heading, since readers can land directly on a heading from search results, a table of contents, or an anchor link. Avoid vague pronouns (*it*, *this*, *these*) and generic phrases that only make sense in context (for example, *what's in it*, *how it works*, *overview*, *high-level process*).
+
+**Yes:** Stages from legacy source to ODC app
+
+**No:** High-level process
 
 **Yes:** Database execution plan structure
 
@@ -126,6 +130,8 @@ Similarly to putting the most important information first in a sentence, put the
 ## Types of lists
 
 Choose one of the following list styles. 
+
+Use a table to compare attributes across several items. Use a numbered list to explain a sequence in which each item needs a sentence or more, such as the stages of a process. Don't use a table to narrate a sequence.
 
 ### Numbered list
 

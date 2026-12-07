@@ -72,6 +72,16 @@ These are some of the concepts that are part of, or related to, OutSystems techn
 - TrueChange
 - UI Pattern
 
+### Agentic development terms
+
+Use these terms consistently on agentic development pages.
+
+- app. Use "app" in prose, not "application". Keep "application" only in product names, UI labels, and quoted text.
+- MCP host. The AI application that you connect to OutSystems MCP, such as Claude Code or Cursor.
+- Mentor
+- OutSystems MCP. Also known as OutSystems Agent Experience.
+- plugin. Lowercase.
+
 ### Word list resources
 
 Here are the resources we recommend you consult.

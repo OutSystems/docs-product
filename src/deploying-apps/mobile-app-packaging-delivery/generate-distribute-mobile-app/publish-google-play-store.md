@@ -2,7 +2,9 @@
 summary: This article provides a detailed guide on publishing your mobile Android application developed with OutSystems 11 (O11) to the Google Play Store.
 tags:
   - Android
+  - Deploy
   - Mobile app
+  - Native App
 locale: en-us
 guid: 49613761-0f66-4d87-b41a-bf600081e654
 app_type: mobile apps
@@ -10,6 +12,7 @@ platform-version: o11
 figma: https://www.figma.com/file/RizSdkiVSDYFb97Vqvc7oj/Delivering%20Mobile%20Apps?node-id=310:17
 audience:
   - Developer
+  - Platform administrator
 outsystems-tools:
   - service studio
   - service center
@@ -19,9 +22,10 @@ topic:
   - app-store-submission-android
   - google-play-data-safety
   - prepare-app-store-submission
+isautopublish: true
 ---
 
-# Publish Your Mobile Android Application to the Google Play Store
+# Publish your mobile Android application to the Google Play Store
 
 <div class="info" markdown="1">
 
@@ -55,7 +59,7 @@ To generate an Android build in the Service Studio, perform the following steps:
 
 1. Click on the **Generate Android App** button, or the Android cog icon button if you've already generated a previous Android app.
 
-    ![Screenshot of the Service Studio showing the Configure Android App Menu with the Generate Android App button highlighted](images/ss-native-platforms-tab-android2.png "Configure Android App Menu in Service Studio")
+    ![Screenshot of the Service Studio showing the Configure Android App Menu with the Generate Android App button highlighted](images/ss-native-platforms-tab-android-ss.png "Configure Android App Menu in Service Studio")
 
 1. In the **Build type** list, select the **Release** option.
 
@@ -67,7 +71,7 @@ To generate an Android build in the Service Studio, perform the following steps:
 
 1. Click **Generate Android app**.
 
-    ![Screenshot of the Service Studio interface for configuring Android app settings including Build type, App identifier, and Keystore information](images/ss-native_platforms-configure-android-app.png "Configure Android App Settings in Service Studio")
+    ![Screenshot of the Service Studio interface for configuring Android app settings including Build type, App identifier, and Keystore information](images/ss-native-platforms-configure-android-app-ss.png "Configure Android App Settings in Service Studio")
 
 #### Service Center
 
@@ -77,11 +81,11 @@ To generate an Android build in the Service Studio, perform the following steps:
 
 1. Go to **Factory**, click on the **Applications** tab, and open your application from the applications list.
 
-    ![Screenshot of the OutSystems Service Center showing the Factory Applications menu with the Applications tab selected](images/outsystems-service-center-factory-applications-menu.png "Service Center Factory Application Menu")
+    ![Screenshot of the OutSystems Service Center showing the Factory Applications menu with the Applications tab selected](images/outsystems-service-center-factory-applications-menu-sc.png "Service Center Factory Application Menu")
 
 1. Select the **Distribute** tab and click on the **Configure** link for the Android entry in the **Native Platforms** section.
 
-    ![Screenshot of the OutSystems Service Center's Native Platforms section with the Configure link for Android highlighted](images/outsystems-service-center-factory-native-platform-tab-android.png "Service Center Factory Application Configure Android")
+    ![Screenshot of the OutSystems Service Center's Native Platforms section with the Configure link for Android highlighted](images/outsystems-service-center-factory-native-platform-tab-android-sc.png "Service Center Factory Application Configure Android")
 
 1. In the **Build type** drop-down menu, select the **Release** option.
 
@@ -101,7 +105,7 @@ To generate an Android build in the Service Studio, perform the following steps:
 
 1. After the app is generated, click the **download** icon near the version information to download the Android build.
 
-    ![Screenshot of the Service Center with the download icon for the generated Android build near the version information](images/outsystems-service-center-factory-native-platform-download-android.png "Service Center Factory Application Download")
+    ![Screenshot of the Service Center with the download icon for the generated Android build near the version information](images/outsystems-service-center-factory-native-platform-download-android-sc.png "Service Center Factory Application Download")
 
 ## Distribute the Mobile App through the Google Play store
 
@@ -134,12 +138,12 @@ You have to provide the following information:
 
 | Category | Data Type | Description |
 | --- | --- | --- |
-| App info and performance | Crash logs | Crash logs are collected in Service Center for troubleshoot purposes |
+| App info and performance | Crash logs | Service Center collects unexpected shutdown records, without stack traces, for troubleshooting purposes. In apps built with MABS 12 and earlier, it collects crash logs with stack traces. |
 | Device or other IDs | Device or other IDs | We’re using the DeviceUUID which is solely respective to the current application installation and we're collecting it for troubleshoot purposes |
 
     * In this form, you must also add entries for any data that you are collecting. Include data leveraged by either custom or supported plugins.
 
-At the final steps, you need to release the app to Beta Testing or Production, according to your choice, confirm the version and the build (APK/AAB), and start the rollout.
+In the final steps, release the app to Beta Testing or Production, depending on your choice. Then confirm the version and the build (APK/AAB), and start the rollout.
 
 After completing this process your application is published and available for download at the Google Play Store.
 
@@ -163,7 +167,7 @@ We understand that OutSystems customers may not be fully aware on how OutSystems
 <td>Analytics<br/>
 Fraud prevention, security, and compliance
 </td>
-<td>Crash logs are collected for troubleshooting purposes</td>
+<td>Service Center collects unexpected shutdown records, without stack traces, for troubleshooting purposes. In apps built with MABS 12 and earlier, it collects crash logs with stack traces.</td>
 </tr>
 <tr>
 <td>Device or other IDs</td>
@@ -186,7 +190,7 @@ Every network request trigger by the OutSystems runtime is performed via HTTPS w
 
 This section may be updated overtime, so we recommend you check this section when uploading a new app version to the store.
 
-We highly recommend you to review the usage of user sensitive data in other parts of your application that do not belong to the OutSystems domain by following the [Google guidelines](https://developer.android.com/guide/topics/data/collect-share).
+Review how other parts of your application that don't belong to the OutSystems domain use sensitive user data. Follow the [Google guidelines](https://developer.android.com/guide/topics/data/collect-share).
 
 ## Google Play’s 16 KB page size compatibility requirement
 

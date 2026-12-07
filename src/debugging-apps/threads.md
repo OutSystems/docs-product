@@ -22,6 +22,7 @@ coverage-type:
 topic:
   - server-thread-control
   - thread-debug-behavior
+isautopublish: true
 ---
 
 # Threads
@@ -34,7 +35,7 @@ In OutSystems a **thread** may result from the following:
 * A Process instance execution.
 * An integration method (belonging to a SOAP web service or a REST service) exposed by a module.
 
-The execution of a thread follows its designed action flow, e.g. an action to be executed when a button is pressed or a Web Service method (Web Service method call).
+The execution of a thread follows its designed action flow. For example, an action runs when a button is pressed, or a Web Service method runs when it's called.
 
 You can suspend thread execution in your module where you want to examine module elements and runtime values by using [breakpoints](<breakpoints.md>).
 
@@ -46,25 +47,25 @@ The debugger behaves differently when suspending the execution flow at breakpoin
 
 <div class="info" markdown="1">
 
-In **mobile apps** there can only be one client-side thread being executed due to the [event loop](<https://developer.mozilla.org/en-US/docs/Web/JavaScript/EventLoop>) concurrency model of JavaScript. However, when the execution point is suspended in an action executed in the server (e.g. a server action or a data action), another client-side event might occur, e.g. an OnAfterFetch event of an aggregate.
+In **mobile apps** there can only be one client-side thread being executed due to the [event loop](<https://developer.mozilla.org/en-US/docs/Web/JavaScript/EventLoop>) concurrency model of JavaScript. When the execution point is suspended in an action that runs on the server, such as a server action or a data action, another client-side event can occur. An example is the OnAfterFetch event of an aggregate.
 
-In this case, the Threads Tab inside the [Debugger Tab](<debugger-ui-reference.md#debugging-context-area>) will display an additional thread. If a breakpoint is set in the event handler action and this breakpoint is hit, Service Studio will display that action flow in the canvas.
+In this case, the Threads Tab inside the [Debugger Tab](<debugger-ui-reference.md#debugging-context-area>) displays an additional thread. If a breakpoint is set in the event handler action and the execution hits it, Service Studio displays that action flow in the canvas.
 
 </div>
 
-## Abort an Executing Server Thread
+## Abort an executing server thread
 
 While debugging a server thread (corresponding to an action being performed in the server) you may abort its execution, terminating it.
 
-Use the ![Icon representing the Abort Running Server Threads button in the debugger toolbar.](images/toolbar-button-abort.png "Abort Running Server Threads Button") Abort Running Server Threads button available on the Debugger Toolbar or in the Debugger Menu.
+Use the ![Icon representing the Abort Running Server Threads button in the debugger toolbar.](images/toolbar-button-abort-ss.png "Abort Running Server Threads Button") Abort Running Server Threads button available on the Debugger Toolbar or in the Debugger Menu.
 
-## Suspend All Executing Server Threads
+## Suspend all axecuting server threads
 
 If you feel that one or more server threads are taking longer than expected and something might be wrong, you can suspend their execution.
 
-Select the ![Icon depicting the Suspend Running Server Threads button in the debugger menu.](images/toolbar-button-suspend.png "Suspend Running Server Threads Button") Suspend Running Server Threads option in the Debugger menu. An entry is created for each one of them in the Threads Tab.
+Select the ![Icon depicting the Suspend Running Server Threads button in the debugger menu.](images/toolbar-button-suspend-ss.png "Suspend Running Server Threads Button") Suspend Running Server Threads option in the Debugger menu. An entry is created for each one of them in the Threads Tab.
 
-When suspended, Service Studio will focus the element that was being executed by the server thread when the thread was suspended.
+When the thread is suspended, Service Studio focuses the element that was being executed by the server thread when the thread was suspended.
 
 <div class="info" markdown="1">
 

@@ -6,6 +6,7 @@ tags:
   - Monitoring
   - Native App
   - Platform Server
+  - Timers
   - Troubleshooting
 locale: en-us
 guid: 70ae67ba-01d3-4434-aa0c-c4dd0a18a337
@@ -19,27 +20,29 @@ outsystems-tools:
   - service center
   - lifetime
 coverage-type:
-  - understand
   - remember
+  - understand
+  - apply
 topic:
   - monitoring-area-screens
   - native-app-shell-logs
   - o11-platform-services
+isautopublish: true
 ---
 
-# View the Environment Logs and Status
+# View the environment logs and status
 
 You can view the logs and other useful information to monitor your OutSystems applications and the environment's status in the **Monitoring** area of the Service Center console.
 
 To access the environment's **Monitoring** area, do one of the following:
 
-* In the **Applications** section of your LifeTime console (`https://<lifetime_environment>/lifetime`), click the **View Logs** link for the environment you want to access. You will be redirected to the **Monitoring** area of the environment's Service Center console.
+* In the **Applications** section of your LifeTime console (`https://<lifetime_environment>/lifetime`), click the **View Logs** link for the environment you want to access. Service Center redirects you to the **Monitoring** area of the environment's Service Center console.
 
-    ![Screenshot showing the 'View Logs' link in the Applications section of the LifeTime console for accessing the Monitoring area.](images/monitoring-an-environment-1.png "Accessing the Monitoring Area via LifeTime Console")
+    ![Screenshot showing the 'View Logs' link in the Applications section of the LifeTime console for accessing the Monitoring area.](images/monitoring-an-environment-1-lt.png "Accessing the Monitoring Area via LifeTime Console")
 
 * Access directly to the environment's Service Center console (`https://<environment>/ServiceCenter`) and click **Monitoring**.
 
-    ![Screenshot depicting the Monitoring option in the Service Center console for direct access.](images/monitoring-an-environment-2.png "Direct Access to Service Center's Monitoring Area")
+    ![Screenshot depicting the Monitoring option in the Service Center console for direct access.](images/monitoring-an-environment-2-sc.png "Direct Access to Service Center's Monitoring Area")
 
 ## Monitoring Area
 
@@ -53,7 +56,7 @@ Errors
     By clicking the **Detail** link of the log, it is possible to analyze the execution stack trace.
 
 General
-:   This screen displays system and application activity, either implicitly like slow query warnings, or explicitly by invoking the System Action [LogMessage](../ref/apis/auto/system-actions.final.md#LogMessage) in the applications. This screen also lists the deployment steps when an application is being deployed, as well as [native app shell log](#native-app-shell-logging) entries with log type `General`.
+:   This screen displays system and application activity, either implicitly like slow query warnings, or explicitly by invoking the System Action [LogMessage](../ref/apis/auto/system-actions.final.md#LogMessage) in the applications. This screen also lists the deployment steps when an application is being deployed. It also lists [native app shell log](#native-app-shell-logging) entries with log type `General`.
 
     It allows you to understand the probable causes of slowness in your applications.
 
@@ -74,7 +77,7 @@ Service Actions
 
     The amount of information in each Service Actions log depends on the [Logging Level set for the Module where that Service Action lives](../monitor-and-troubleshoot/troubleshoot-service.md#how-to-change-the-logging-detail-level-for-service-action). The following image shows the details of an error log entry, available at `Troubleshoot` and `Full` Logging Levels.
 
-    ![Detailed view of an error log entry in the Service Actions screen showing the error specifics.](images/log-service-error.png "Service Actions Error Log Details")
+    ![Detailed view of an error log entry in the Service Actions screen showing the error specifics.](images/log-service-error-sc.png "Service Actions Error Log Details")
 
     Service Action logs contain a `Request Key` field that can be used to pinpoint the origin of a chain of requests by allowing you to relate all logs from the same top-level request.
 
@@ -87,7 +90,7 @@ Extensions
 :   This screen displays all extensions actions that run during a request, the caller module, and how long the extension action took to reply.
 
 Timers
-:   This screen displays each Timer that was executed, when the Timer was scheduled to run, how much time it took to execute, and when it's scheduled to run again.
+:   This screen displays each Timer that was executed. It shows when the Timer was scheduled to run, how long it took to execute, and when it's scheduled to run again.
 
     It allows troubleshooting asynchronous logic that relies on Timers for its execution.
 
@@ -110,11 +113,11 @@ Environment Health
 Security
 :   Displays the IP addresses that were [blocked by the Platform Server](../security/protection-against-brute-force-attacks.md) due to multiple failed login attempts. You can unblock these IP addresses.
 
-## Native App Shell Logging
+## Native app shell logging
 
 OutSystems allows you to have full visibility of all the errors that may be occurring in the devices of end users of your **mobile apps**. This capability allows you to understand and act fast on any problems detected in your mobile apps.
 
-The native app shell logs are displayed in the **Errors** and the **General** screens of the environment’s **Monitoring** section in Service Center console. Each log entry contains the [OutSystems native plugin](../integration-with-systems/mobile-plugins/intro.md) that triggered the log message in the "Module" field, while the "Stack" field displays the stack trace of all native components used until reaching the point that triggered the log message.
+Service Center shows the native app shell logs in the **Errors** and **General** screens of the environment's **Monitoring** section. In the Error Log, the **Module** field shows the module of your app. The **Source** field shows the name of the native module that sent the log message, such as an [OutSystems native plugin](../integration-with-systems/mobile-plugins/intro.md), or `UnexpectedStop` for unexpected shutdown records. When a log message includes a native stack trace, the **Stack** field shows it. Unexpected shutdown records have no stack trace.
 
 Native app shell logs contain the following device information:
 
@@ -139,7 +142,7 @@ NativeShell
 NetworkStatus
 :   The network connection status (e.g. `Online` or `Offline`).
 
-## OutSystems Services
+## OutSystems services
 
 In the **Environment Health** section of the Monitoring area, you can see the status of the following OutSystems Services:
 
@@ -150,7 +153,7 @@ Scheduler Service
 :   The Scheduler service is responsible for triggering asynchronous processes. It periodically checks for the need to execute Timers, send emails or execute Processes, and it's also responsible for triggering their execution. If you have an application that executes Timers, there should be at least one Scheduler service running in one of the front-end servers where the application is published. This service is a Windows Service.
 
 Deployment Service
-:   The Deployment service is responsible for ensuring that published application modules are deployed to the environment's front-end servers. This service should be running in every front-end server. Turning this service off in a front-end server will prevent modules from being published or deleted to that front-end server. This service is a Windows Service.
+:   The Deployment service is responsible for ensuring that published application modules are deployed to the environment's front-end servers. This service must run in every front-end server. Turning this service off in a front-end server prevents modules from being published to or deleted from that front-end server. This service is a Windows Service.
 
 Server.API
 :   The Server.API is responsible for exposing some of the platform's functionality through REST APIs. Server.API must be running in every front-end server where Service Center is published. This service is managed by Internet Information Services (IIS) and runs in its own application pool.

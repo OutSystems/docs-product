@@ -1,5 +1,5 @@
 ---
-summary: Explore mobile app generation and distribution features in OutSystems 11 (O11) for iOS and Android platforms.
+summary: Mobile app packages in OutSystems 11 (O11), configure Service Studio or Service Center, choose MABS versions, and distribute apps.
 tags:
   - Android
   - Deploy
@@ -24,6 +24,7 @@ coverage-type:
   - understand
 topic:
   - app-distribution
+isautopublish: true
 ---
 
 # Generate and distribute your mobile app
@@ -140,11 +141,11 @@ To choose a MABS version do the following:
 
 1. In the **Settings** column, click the **Configure** link for the iOS or Android entry.
 
-    ![Screenshot of the mobile app settings screen with options to configure MABS version in Service Center](images/open-mabs-version-selection-sc.png "Mobile app settings screen")
+    ![Screenshot of the mobile app settings screen with options to configure MABS version in Service Center](images/open-mabs-version-selection-sc.png "MABS Version Settings in Service Center")
 
 1. At the end of the configuration settings page, select the MABS version you wish to use for generating the mobile app package for the mobile platform you're configuring (iOS or Android) in the current environment, either the latest available version or a specific version (see below for details).
 
-    ![Screenshot of the MABS version selection options in Service Center for mobile app package generation](images/select-mabs-version-sc.png "Mobile Apps Build Service (MABS) version selection")
+    ![Screenshot of the MABS version selection options in Service Center for mobile app package generation](images/sc-select-mabs-version.png "Mobile Apps Build Service (MABS) version selection")
 
     **Note:** The MABS version selection is only available for apps whose native platform settings are already configured.
 

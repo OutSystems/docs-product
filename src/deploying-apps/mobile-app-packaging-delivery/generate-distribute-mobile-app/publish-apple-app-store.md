@@ -6,6 +6,7 @@ app_type: mobile apps
 platform-version: o11
 figma: https://www.figma.com/file/RizSdkiVSDYFb97Vqvc7oj/Delivering%20Mobile%20Apps?node-id=310:25
 tags:
+  - Deploy
   - iOS
   - Mobile app
   - Native App
@@ -18,6 +19,7 @@ coverage-type:
   - apply
 topic:
   - app-store-submission-ios
+isautopublish: true
 ---
 
 # Publish Your Mobile iOS Application to the Apple App Store
@@ -71,9 +73,9 @@ If you don’t have one, learn [how you can create a certificate](https://develo
 
 A provisioning profile allows your application to be launched on Apple devices and use app services. If you don't have one, learn how you can [create a provisioning profile](https://help.apple.com/xcode/mac/current/#/devaafd622d2). If you already have a provisioning profile **make sure it has a valid expiring date**. Don't forget to **rebuild and redistribute your app when the provisioning profile is renewed**. You can find more details about provisioning profiles and In-House distribution [here](https://support.apple.com/en-au/guide/deployment-reference-ios/apda0e3426d7/1/web/1.0). For more information about the different provisioning profiles, check out the Medium blog post "[Cruising through the Complexities of Signing Native Mobile Apps](<https://medium.com/outsystems-engineering/cruising-through-the-complexities-of-signing-native-mobile-apps-cc123eb2814b>)" by OutSystems.
 
-You can generate a release version of your app (without debug information) using an In-House provisioning profile, but you have to handle the app distribution on your own, outside the App Store to your company's end users by sending the installation link or the app package (IPA) itself, or by using an internal enterprise store or an MDM (Mobile Device Management) solution.
+You can generate a release version of your app, without debug information, using an In-House provisioning profile. You must handle the distribution on your own, outside the App Store. Send your company's end users the installation link or the app package (IPA), or use an internal enterprise store or a Mobile Device Management (MDM) solution.
 
-If the application requires users to sign in, you must [provide Apple with a test or demo account](https://developer.apple.com/help/app-store-connect/reference/app-review-information) to make sure that the review team can immediately sign in and use your application without the need to sign up for an account. You must also understand how the certificates work. You can find information about how to enroll as an Apple developer, create a certificate, and create a provisioning profile here. Read it carefully to make sure you have everything in place.
+If the application requires users to sign in, you must [provide Apple with a test or demo account](https://developer.apple.com/help/app-store-connect/reference/app-review-information). With this account, the review team can sign in and use your application without signing up. You must also understand how certificates work. You can find information about how to enroll as an Apple developer, create a certificate, and create a provisioning profile here. Read it carefully to make sure you have everything in place.
 
 Additionally, you need to run **Transporter**, an application only available for Mac, to submit the app to the App Store for distribution. This application is available for Mac running macOS 10.13.6 or later and can be obtained by downloading the [Transporter](https://apps.apple.com/us/app/transporter/id1450874784?mt=12) app from App Store.
 
@@ -89,7 +91,7 @@ To generate your mobile app in the Service Studio, perform the following steps:
 
 1. Click on the **Generate iOS App** button or the iOS cog icon if you've already generated a previous iOS app.
 
-   ![Screenshot of the Configure iOS App menu in Service Studio showing the Generate iOS App button](images/ss-native_platforms-tab-ios2.png "Configure iOS App Menu in Service Studio")
+   ![Screenshot of the Configure iOS App menu in Service Studio showing the Generate iOS App button](images/ss-native-platforms-tab-ios-ss.png "Configure iOS App Menu in Service Studio")
 
 1. In the **Build type** list, select one of the following options:
 
@@ -106,7 +108,7 @@ To generate your mobile app in the Service Studio, perform the following steps:
 
 1. Click the **Generate iOS app** button.
 
-    ![Screenshot of iOS app build configuration options in Service Studio](images/ss-native_platforms-configure-ios-app.png "iOS App Build Configuration")
+    ![Screenshot of iOS app build configuration options in Service Studio](images/ss-native-platforms-configure-ios-app-ss.png "iOS App Build Configuration")
 
 1. After the generation has been completed, scan the QR code or copy the created installation link using your device to install the generated iOS app. If you need to download the generated app package (IPA), follow the procedure below in Service Center.
 
@@ -118,15 +120,15 @@ To generate your mobile app in the Service Center, perform the following steps:
 
 1. Go to **Factory**, click on the **Applications** tab, and open your application from the applications list.
 
-    ![Screenshot of the Service Center Factory Applications menu with applications list](images/outsystems-service-center-factory-applications-menu.png "Service Center Factory Applications Menu")
+    ![Screenshot of the Service Center Factory Applications menu with applications list](images/outsystems-service-center-factory-applications-menu-sc.png "Service Center Factory Applications Menu")
 
 1. Select the **Distribute** tab and click on the **Configure** link for the iOS entry in the **Native Platforms** section.
 
-    ![Screenshot of the Service Center Native Platform tab showing the iOS configuration options](images/outsystems-service-center-factory-native-platform-tab-ios.png "Service Center Native Platform iOS Configuration")
+    ![Screenshot of the Service Center Native Platform tab showing the iOS configuration options](images/outsystems-service-center-factory-native-platform-tab-ios-sc.png "Service Center Native Platform iOS Configuration")
 
 1. In the Build type drop-down menu, select **App Store** (for Apple Developer Program) or **In-House** (for Apple Developer Enterprise Program). The remaining options don’t apply to publishing.
 
-    ![Screenshot of the iOS build type selection dropdown in Service Center](images/outsystems-service-center-factory-native-platform-build-type.png "Service Center iOS Build Type Selection")
+    ![Screenshot of the iOS build type selection dropdown in Service Center](images/outsystems-service-center-factory-native-platform-build-type-sc.png "Service Center iOS Build Type Selection")
 
 1. Keep the default app identifier assigned by OutSystems or write your own (matching reverse domain name notation, for example, **com.domain.appname**).
 
@@ -134,21 +136,21 @@ To generate your mobile app in the Service Center, perform the following steps:
 
     Provide a provisioning profile of the correct type (see the [Before You Start](#before-you-start) section). The provisioning profile should have a **.mobileprovision** extension.
 
-    ![Screenshot of the iOS app settings configuration fields in Service Center](images/sc-configure-ios-settings.png "Service Center iOS App Settings Configuration")
+    ![Screenshot of the iOS app settings configuration fields in Service Center](images/sc-configure-ios-settings-sc.png "Service Center iOS App Settings Configuration")
 
 1. Click **Save** to save your settings.
 
 1. Click **Save and Generate** and wait a few moments while the app is being generated.
 
-    ![Screenshot of the Service Center interface with the Save and Generate button for iOS app](images/sc-select-mabs-version.png "Service Center Generate iOS App")
+    ![Screenshot of the Service Center interface with the Save and Generate button for iOS app](images/sc-select-mabs-version.png "Service Center Save and Generate iOS App")
 
 1. After the app is generated, click the download icon near the version information to download the iOS app package (IPA).
 
-    ![Screenshot of the Service Center interface showing the download icon for the generated iOS app package (IPA)](images/outsystems-service-center-factory-native-platform-download-ios.png "Service Center Download Generated IPA")
+    ![Screenshot of the Service Center interface showing the download icon for the generated iOS app package (IPA)](images/outsystems-service-center-factory-native-platform-download-ios-sc.png "Service Center Download Generated IPA")
 
 <div class="info" markdown="1">
 
-The size of your IPA increases due to the addition of Apple's Swift libraries. This is an expected behavior in order to increase your application's compatibility across Apple devices and is not reflected in the final size of the application delivered to the end-user, who only retrieves the necessary libraries when downloading your application from the store.
+The size of your IPA increases due to the addition of Apple's Swift libraries. This behavior is expected. It increases your application's compatibility across Apple devices. The final size of the delivered application doesn't reflect the increase, because end users retrieve only the necessary libraries when they download your application from the store.
 
 </div>
 

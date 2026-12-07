@@ -2,7 +2,9 @@
 summary: Troubleshoot AppShield crashes for mobile apps on OutSystems 11 (O11) by analyzing crash logs for Android and configuring ExitOnURL for iOS.
 tags:
   - Android
+  - Debugging
   - iOS
+  - Logging
   - Mobile app
   - Security
   - Troubleshooting
@@ -30,6 +32,8 @@ Applies only to Mobile Apps.
 ## Crash logs
 
 When AppShield detects a security threat to the app, it either blocks it or, in some scenarios, immediately **crashes the app** to close all windows at malicious attempts.
+
+In apps built with MABS 13 or later, when AppShield closes the app while it's in use, Service Center gets an unexpected shutdown record at the next launch. The record doesn't include the reason code. On Android, the reason code stays in the device log and in the crash that Google Play records. For more information, refer to [Unexpected shutdown records](../../monitor-and-troubleshoot/troubleshoot-debugging-mobile/find-troubleshoot-crashes.md#unexpected-shutdown-records).
 
 ### Android
 

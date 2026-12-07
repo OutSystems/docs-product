@@ -941,6 +941,7 @@
         - href: monitor-and-troubleshoot/troubleshoot-debugging-mobile/standard-toolkit.md   
         - href: monitor-and-troubleshoot/troubleshoot-debugging-mobile/extended-toolkit.md   
         - href: monitor-and-troubleshoot/troubleshoot-debugging-mobile/debug-examples.md
+        - href: monitor-and-troubleshoot/troubleshoot-debugging-mobile/find-troubleshoot-crashes.md
     - href: monitor-and-troubleshoot/log-information-in-action-flows.md
     - href: monitor-and-troubleshoot/troubleshoot-service.md
     - href: monitor-and-troubleshoot/trace-executed-queries.md

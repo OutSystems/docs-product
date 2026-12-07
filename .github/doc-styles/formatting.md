@@ -70,7 +70,7 @@ Place each link where the reader decides what to do next:
 * In a procedure or a process, put links to the task that the reader does next in a **Next steps** section.
 * On any page, put links to background or external resources in a **Related resources** section.
 
-When you rename a page or a heading, update the link text of the links that point to it, so the link text keeps matching the title.
+When you rename a page or a heading, update the link text of the links that point to it, so the link text keeps matching the title. Keep the anchor of a heading when you change the heading text, so that links to the heading keep working. When you add an anchor to a heading that other pages already link to, search the repository for links to the old generated identifier and update them. Leave existing anchors as they are. For the anchor rules, refer to [Anchors](markdown.md#anchors).
 
 These rules follow [Cross-references and linking](https://developers.google.com/style/cross-references) in the Google developer documentation style guide and [Search and writing](https://learn.microsoft.com/en-us/style-guide/search-writing) in the Microsoft Writing Style Guide.
 

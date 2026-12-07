@@ -15,8 +15,9 @@ Read the style files from `.github/doc-styles/` that apply. Don't work from memo
 
 | When | Read |
 |---|---|
-| Always | `formatting.md`, `tone.md`, `word-lists.md` `content.md` |
+| Always | `formatting.md`, `tone.md`, `word-lists.md`, `content.md` |
 | Creating a page, adding a section, or rewriting more than a few sentences | also `structure.md`, `content.md`, `markdown.md` |
+| Adding a heading, or changing a heading's level | also `markdown.md` (the **Anchors** section) |
 | The page has numbered steps (procedure) | also `procedure-rules.md` |
 | The page covers a multi-task, end-to-end flow (process) | also `process-rules.md` |
 | Creating, renaming, or moving files or images, or touching `toc.yml` | also `working-with-files.md` |
@@ -26,5 +27,6 @@ Read the style files from `.github/doc-styles/` that apply. Don't work from memo
 ## After your edits
 
 1. Check the changed text against the key rules in `CLAUDE.md`.
-2. If `vale` or `markdownlint` is available, run it on the changed files and fix what it reports.
-3. In your final reply, name the style files you applied. If you skipped any that the table above requires, say so and why.
+2. Check the anchors only on headings you added or whose level you changed, not on every heading in the file. Apply the [Anchors section](../../.github/doc-styles/markdown.md#anchors) for the rules, and add missing anchors by following the `fix-heading-anchors` skill.
+3. If `vale` or `markdownlint` is available, run it on the changed files and fix what it reports.
+4. In your final reply, name the style files you applied. If you skipped any that the table above requires, say so and why.

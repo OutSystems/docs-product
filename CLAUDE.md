@@ -43,7 +43,7 @@ Whenever you create, edit, rewrite, summarize, or review a content page, however
 * `.github/doc-styles/tone.md`: voice, language, capitalization, product names
 * `.github/doc-styles/structure.md`: headings, paragraphs, lists, procedures, document types
 * `.github/doc-styles/content.md`: grammar, clarity, and general content-quality rules
-* `.github/doc-styles/markdown.md`: Markdown syntax mechanics (headings, emphasis, lists, tables, links, images)
+* `.github/doc-styles/markdown.md`: Markdown syntax mechanics (headings, heading anchors, emphasis, lists, tables, links, images)
 * `.github/doc-styles/procedure-rules.md`: rules specific to procedure (task-based) topics
 * `.github/doc-styles/process-rules.md`: rules specific to process (multi-task, end-to-end) topics
 * `.github/doc-styles/word-lists.md`: approved product names and terminology
@@ -58,6 +58,7 @@ Key rules:
 * Use `*` for bullet lists (not `-`), indent nested lists by 4 spaces
 * Ordered lists: prefix every item with `1.`
 * ATX-style headings (`#`), sentence case, no skipping levels
+* Anchors: add `{#anchor}` to the headings that lack one when you generate or edit a draft. The [Anchors section](.github/doc-styles/markdown.md#anchors) and the `fix-heading-anchors` skill define the rules
 * Bold for UI elements and property names; `inline code` for user-typed values
 * Do not use italic for emphasis (bold only); underscore `_` is the configured emphasis marker
 * Use "refer to" (not "see") for cross-references

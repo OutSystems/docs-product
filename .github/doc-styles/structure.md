@@ -89,6 +89,8 @@ General rules for headings:
   
 * Always leave an empty line before and after a heading line.
 
+* Add an explicit anchor to every heading from level 2 to level 6, and never to the Heading 1. For the anchor format, refer to [Anchors](markdown.md#anchors).
+
 *Example*
 
 A Markdown snippet with three headings:

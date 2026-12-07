@@ -139,7 +139,7 @@ Then ask:
   describes what the diagram shows in context (e.g., "The following diagram shows how
   the authentication service interacts with the identity provider during a login flow."),
   place it on the line immediately before the Mermaid code block, then move to the next
-  suggestion
+  suggestion. Don't change existing headings or their `{#anchor}`
 * **no** → skip and move to the next suggestion
 * **edit** → apply the requested change to the Mermaid code internally, then show
   **only the revised code block** in the conversation so the user can verify the change,

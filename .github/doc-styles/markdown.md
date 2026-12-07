@@ -89,18 +89,48 @@ Once the page is published, these are the URL and title:
 
 ### Anchors
 
-You can create anchors to headings to be used in links. Choose a short expression for you anchor, representative of the heading.
+An anchor is a short, stable identifier on a heading that links use as their target. Without an explicit anchor, the publishing tool builds the identifier from the heading text, so changing the heading text breaks every link that points to it. An explicit anchor keeps links working when you reword a heading.
 
-A Markdown snippet with an anchor on a heading:
+Add an anchor to every heading from level 2 to level 6, whether you write a new page, draft content with AI, or edit a page that doesn't have anchors yet. Follow these rules:
+
+* Never add an anchor to the Heading 1. The Heading 1 defines the page title and URL.
+* Use lowercase letters, numbers, and hyphens only. Separate words with a single hyphen. Don't use spaces, underscores, uppercase letters, or camelCase.
+* Use at most three words in a new anchor.
+* Use each anchor once in a file. Anchors are compared within a single file.
+* Make the anchor meaningful. A reader who sees only the anchor recognizes the heading it belongs to. The heading text and the anchor don't have to match word for word.
+* Keep the anchor when you change the heading text. The anchor is a stable identifier, so rewording, correcting, or re-casing a heading never changes it and links to the heading keep working.
+
+To choose an anchor for a heading, follow these steps:
+
+1. Identify the words that carry the meaning of the heading, usually the action and the object or product.
+1. Leave out the words that add no meaning, and keep the wording of the heading for the rest.
+1. Write at most three of those words in lowercase, joined by single hyphens.
+1. If the result is already an anchor in the file, replace one word with a word that distinguishes the heading, for example a word from the parent heading. Add a number only when no distinguishing word exists.
+
+A Markdown snippet with anchors on headings:
 
 ```markdown
+# AI models
 
 ## Overview {#overview}
 
-## AI models {#ai-models}
+## Supported AI models {#supported-ai-models}
 
-When the heading is more than one word, instead of a space use a hyphen.
+### Configure a model {#configure-model}
 ```
+
+The following table shows anchors to write and anchors to avoid when you add a new anchor:
+
+| Heading | Write | Avoid | Reason |
+|---|---|---|---|
+| Configure the proxy for OutSystems | `{#configure-proxy-outsystems}` | `{#configureProxy}` | Uppercase letters. |
+| Preview a build | `{#preview-build}` | `{#preview_build}` | Underscore. |
+| Select the model to use | `{#select-model-use}` | `{#select-the-model-to-use}` | Longer than three words. |
+| Configure the container to use in XYZ | `{#configure-container-xyz}` | `{#configure-the-container-to-use-in-xyz}` | Longer than three words. |
+
+When you add an anchor to an existing heading, search the repository for links to the file. Update the links that use the identifier the publishing tool generated from the heading text. Refer to the `fix-heading-anchors` skill for the search steps.
+
+Leave existing anchors as they are, even if they don't follow these rules. Don't rename or fix them when you write or edit a page. This applies to the case, the length, and any other part of an existing anchor, so that links to them keep working. When you review a page, report two kinds of existing anchors: anchors with uppercase letters (including camelCase) and anchors that appear more than once in the file. A duplicate anchor sends links to the wrong heading. Don't report any other existing anchor that breaks these rules, such as one longer than three words or one on the Heading 1. Don't edit the `translated/` folder, which the build generates from the English version. Auto-generated reference pages that define their own identifiers, such as pages that use `<a name="...">` tags, are an exception.
 
 Check the links section for examples on how to link to an anchor on a subtopic.
 
@@ -163,14 +193,14 @@ A markdown links demo.
 
 * This is an [external link](http://example.com/).
 * This is an internal link [pointing to a file in an upper directory](../../sample/sample.md).
-* This is an anchor to a [subtopic](#subtopic-2-with-a-really-long-name).
+* This is an anchor to a [subtopic](#subtopic-long-name).
 * This is an anchor to a [subtopic in another file](../../sample/sample.md#subtopic).
 
 ## Subtopic 1  {#subtopic-1}
 
 Some content.
 
-## Subtopic 2 with a really long name {#subtopic-2-with-a-really-long-name}
+## Subtopic 2 with a really long name {#subtopic-long-name}
 
 Some content.
 ```

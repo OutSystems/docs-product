@@ -129,6 +129,7 @@ If the user provides a file and heading:
 * Use Edit to insert a one-sentence intro (describing what the diagram shows in
   context) immediately followed by the Mermaid code block, placed after the
   specified heading
+* Don't change the heading text or its `{#anchor}`
 
 ### Step 7: Offer to iterate
 

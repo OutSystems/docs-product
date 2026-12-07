@@ -7,6 +7,7 @@ platform-version: o11
 figma:
 tags:
   - Extensions
+  - Templates
   - Troubleshooting
 audience:
   - Platform administrator

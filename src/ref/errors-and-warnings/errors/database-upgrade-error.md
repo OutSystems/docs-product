@@ -6,7 +6,8 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma:
 tags:
-  - Deploy
+  - Data Integrity
+  - Data Model
   - Entities
   - Multi-Tenant
   - Platform Server

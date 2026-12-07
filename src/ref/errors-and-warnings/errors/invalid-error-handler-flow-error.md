@@ -6,6 +6,8 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma:
 tags:
+  - Debugging
+  - Logic
   - Troubleshooting
 audience:
   - Developer

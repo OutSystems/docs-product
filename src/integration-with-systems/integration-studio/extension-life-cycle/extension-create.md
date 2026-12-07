@@ -6,7 +6,10 @@ platform-version: o11
 figma: https://www.figma.com/file/jSgZ0l0unYdVymLxKZasno/Extensibility-and-Integration?type=design&node-id=3387%3A2062&mode=design&t=187UAgmZTPxcY0ZG-1
 summary: OutSystems 11 (O11) enables the creation of extensions through Integration Studio, allowing integration with third-party technologies.
 tags:
+  - Deploy
+  - Development lifecycle
   - Extensions
+  - Lifecycle
   - Platform Server
 audience:
   - Developer

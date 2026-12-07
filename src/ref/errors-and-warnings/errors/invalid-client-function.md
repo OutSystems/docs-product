@@ -10,6 +10,7 @@ tags:
   - JavaScript
   - Logic
   - Programming Model
+  - Troubleshooting
 audience:
   - Developer
   - Front-end developer

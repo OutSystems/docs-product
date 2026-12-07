@@ -6,7 +6,11 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma:
 tags:
+  - Data
+  - Entities
+  - Front-End
   - Troubleshooting
+  - UI
   - Widgets
 audience:
   - Front-end developer

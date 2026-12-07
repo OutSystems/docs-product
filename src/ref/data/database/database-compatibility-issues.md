@@ -1,5 +1,5 @@
 ---
-summary: OutSystems 11 (O11) addresses database compatibility issues by standardizing SQL features and behaviors across different DBMS types.
+summary: OutSystems 11 (O11) database compatibility issues explain Dual tables, getdate(), Oracle empty strings, isolation levels, and CLOB comparisons.
 tags:
   - Aggregates
   - Data

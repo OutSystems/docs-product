@@ -1,5 +1,5 @@
 ---
-summary: Explore common expression errors and solutions in OutSystems 11 (O11) to ensure error-free application development.
+summary: OutSystems 11 (O11) invalid expression errors, fix syntax, literals, function arguments, operators, and nested calls in Service Studio.
 tags:
   - Debugging
   - Logic

@@ -1,0 +1,14 @@
+name: Reset PP Documentation Branch
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 0 * * 1'
+
+jobs:
+  reset-pp-branch:
+    name: Reset PP Branch
+    uses: OutSystems/tk-cicd/.github/workflows/reset-dev-branch.yml@main
+    secrets: inherit
+    with:
+      target-branch: ${{ vars.PP_BRANCH }}

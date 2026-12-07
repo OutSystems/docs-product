@@ -10,3 +10,5 @@ jobs:
     name: Reset Dev Branch
     uses: OutSystems/tk-cicd/.github/workflows/reset-dev-branch.yml@main
     secrets: inherit
+    with:
+      target-branch: ${{ vars.DEV_BRANCH }}

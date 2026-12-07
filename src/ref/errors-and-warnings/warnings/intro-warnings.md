@@ -14,6 +14,7 @@ audience:
 outsystems-tools:
   - service studio
 coverage-type:
+  - remember
   - unblock
 topic:
   - warnings-overview
@@ -78,6 +79,7 @@ For more information about the different warnings, see:
 * [Unexpected Link Warning](unexpected-link-warning.md)
 * [Unexpected SQL Warning](unexpected-sql-warning.md)
 * [Unexpected Widget Warning](unexpected-widget-warning.md)
+* [Unsafe client-side call warning](unsafe-client-side-call-warning.md)
 * [Unused Action Warning](unused-action-warning.md)
 * [Unused Attribute Warning](unused-attribute-warning.md)
 * [Unused Connector Warning](unused-connector-warning.md)
@@ -86,3 +88,4 @@ For more information about the different warnings, see:
 * [Upgrade Information Warning](upgrade-information-warning.md)
 * [Usability Suggestion Warning](usability-suggestion-warning.md)
 * [Incomplete Upgrade Warning](incomplete-upgrade-warning.md)
+* [XSLT injection warning](xslt-injection-warning.md)

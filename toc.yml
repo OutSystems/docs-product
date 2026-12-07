@@ -1926,6 +1926,7 @@
             - href: ref/errors-and-warnings/warnings/unexpected-link-warning.md
             - href: ref/errors-and-warnings/warnings/unexpected-sql-warning.md
             - href: ref/errors-and-warnings/warnings/unexpected-widget-warning.md
+            - href: ref/errors-and-warnings/warnings/unsafe-client-side-call-warning.md
             - href: ref/errors-and-warnings/warnings/unused-action-warning.md
             - href: ref/errors-and-warnings/warnings/unused-attribute-warning.md
             - href: ref/errors-and-warnings/warnings/unused-connector-warning.md
@@ -1934,6 +1935,7 @@
             - href: ref/errors-and-warnings/warnings/upgrade-information-warning.md
             - href: ref/errors-and-warnings/warnings/usability-suggestion-warning.md
             - href: ref/errors-and-warnings/warnings/incomplete-upgrade-warning.md
+            - href: ref/errors-and-warnings/warnings/xslt-injection-warning.md
         # Integration Studio Errors
         - href: ref/errors-and-warnings/errors-is/intro.md
         - topics:

@@ -13,6 +13,7 @@ outsystems-tools:
   - platform server
 coverage-type:
   - remember
+  - apply
 topic:
   - set-admin-password
 isautopublish: true

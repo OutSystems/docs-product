@@ -19,6 +19,8 @@ outsystems-tools:
   - service center
 coverage-type:
   - remember
+  - apply
+  - unblock
 topic:
   - configure-network-tab
 isautopublish: true

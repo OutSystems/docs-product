@@ -16,6 +16,7 @@ outsystems-tools:
   - platform server
 coverage-type:
   - remember
+  - apply
 topic:
   - create-platform-indexes
 ---

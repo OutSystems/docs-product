@@ -2,6 +2,7 @@
 summary: OutSystems 11 (O11) features a SOAP Extensibility API for customizing SOAP Web Services using .NET code.
 tags:
   - .NET
+  - Extensions
   - SOAP
   - Web services
 locale: en-us

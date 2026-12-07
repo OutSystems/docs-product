@@ -6,6 +6,7 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma: https://www.figma.com/design/eFWRZ0nZhm5J5ibmKMak49/Reference?node-id=3302-173&p=f&t=zjxh0YlCbYVw1W5S-0
 tags:
+  - External Databases
   - Platform Server
   - Settings
   - SQL

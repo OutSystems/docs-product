@@ -3,6 +3,7 @@ tags:
   - Authorization
   - Front-End
   - JavaScript
+  - Mobile app
   - Roles
   - UI
 summary: Explore client-side role checks in OutSystems 11 (O11) for UI element visibility control, not for security purposes.

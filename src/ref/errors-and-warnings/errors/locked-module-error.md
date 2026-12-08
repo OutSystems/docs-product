@@ -1,5 +1,5 @@
 ---
-summary: OutSystems 11 (O11) encounters a Locked Module Error during platform upgrades, preventing publishing or deleting modules until the upgrade completes.
+summary: OutSystems 11 (O11) Locked Module Error explains module locks during upgrades or concurrent operations and how to retry publishing or deletion.
 tags:
   - 1-Click Publish
   - Deploy

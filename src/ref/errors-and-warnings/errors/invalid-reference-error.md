@@ -7,6 +7,7 @@ platform-version: o11
 figma:
 tags:
   - Blocks
+  - Entities
   - Multi-Tenant
   - Screens
   - Troubleshooting

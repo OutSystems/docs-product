@@ -8,7 +8,7 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma:
 tags:
-  - Traditional Web
+  - Front-End
   - Troubleshooting
   - UI
   - Widgets

@@ -1,5 +1,5 @@
 ---
-summary: OutSystems 11 (O11) provides detailed error messages and recommendations for resolving widget and attribute property mismatches in application modules.
+summary: OutSystems 11 (O11) coherence warnings flag mismatched widget properties, list bindings, record limits, and lifecycle event timing.
 locale: en-us
 guid: b50e7c6e-1f6a-4ae5-bd3d-5c621d1bd899
 app_type: traditional web apps, mobile apps, reactive web apps

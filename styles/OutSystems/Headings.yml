@@ -245,6 +245,7 @@ exceptions:
   - Amazon Kendra
   - Amazon Nova Pro
   - Android
+  - Android Studio
   - APNs
   - App Store Connect
   - Apple Developer
@@ -320,6 +321,7 @@ exceptions:
   - Visual Studio
   - Visual Studio Code
   - Windows
+  - Xcode
 
 # Industry
   - A2A

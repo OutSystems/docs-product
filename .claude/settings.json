@@ -1,0 +1,16 @@
+{
+    "hooks": {
+        "Stop": [
+            {
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "command -v node >/dev/null 2>&1 || { echo '{\"systemMessage\":\"doc-style gate skipped: Node.js was not found on PATH. Install Node.js LTS to enable the docs-style-reviewer check.\"}'; exit 0; }; node \"$CLAUDE_PROJECT_DIR/.claude/hooks/doc-style-gate.js\"",
+                        "timeout": 20,
+                        "statusMessage": "Checking doc style review..."
+                    }
+                ]
+            }
+        ]
+    }
+}

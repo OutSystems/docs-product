@@ -16,6 +16,7 @@ audience:
   - Developer
   - Architect
   - Business analyst
+  - Tech lead
 outsystems-tools:
   - service studio
 coverage-type:

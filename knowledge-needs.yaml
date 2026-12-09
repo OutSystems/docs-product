@@ -14516,6 +14516,11 @@ knowledge-needs:
         settings, start iOS and Android native builds, monitor build status, and
         download build outputs and logs, so they can automate native mobile package
         generation in ODC.
+    - name: Upload to stores API
+      id: upload-to-stores-api
+      description: Wants to use the Native Mobile Build API to upload a signed mobile
+        app package to an app store and track the upload status, so they can
+        automate store delivery from a CI/CD pipeline in ODC.
     - name: Manage KB with API
       id: manage-kb-with-api
       description: Wants to manage the life cycle of knowledge bases and their files

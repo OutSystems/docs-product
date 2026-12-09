@@ -8,6 +8,7 @@ figma:
 tags:
   - Debugging
   - Screens
+  - Traditional Web
   - Troubleshooting
 audience:
   - Front-end developer

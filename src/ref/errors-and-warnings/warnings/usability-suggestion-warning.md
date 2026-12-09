@@ -7,6 +7,7 @@ platform-version: o11
 figma:
 tags:
   - Forms
+  - Table
   - Traditional Web
   - Troubleshooting
   - Widgets

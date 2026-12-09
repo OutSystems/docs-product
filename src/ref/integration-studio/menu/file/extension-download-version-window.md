@@ -8,6 +8,7 @@ figma:
 tags:
   - Extensions
   - Platform Server
+  - UI
 audience:
   - Developer
   - Platform administrator

@@ -7,6 +7,8 @@ platform-version: o11
 figma: https://www.figma.com/file/eFWRZ0nZhm5J5ibmKMak49/Reference?node-id=2333:4131
 tags:
   - Extensions
+  - Platform Server
+  - UI
 audience:
   - Front-end developer
   - Developer

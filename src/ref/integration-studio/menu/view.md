@@ -7,6 +7,8 @@ platform-version: o11
 figma:
 tags:
   - Extensions
+  - Settings
+  - UI
 audience:
   - Front-end developer
   - Developer

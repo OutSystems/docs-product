@@ -2,7 +2,9 @@
 summary: Explore the Combo Box Widget in OutSystems 11 (O11), designed for selecting values from a list in Traditional Web Apps.
 helpids: 4027
 tags:
+  - Front-End
   - Traditional Web
+  - UI
   - Widgets
 locale: en-us
 guid: 2ad09f6b-4508-4db2-b84a-3ce248492fc3

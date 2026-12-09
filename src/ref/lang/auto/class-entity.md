@@ -7,7 +7,13 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma:
 tags:
+  - Data Integrity
+  - Data Model
   - Entities
+  - External Databases
+  - Multi-Tenant
+  - SQL
+  - Table
 audience:
   - Developer
   - Platform administrator

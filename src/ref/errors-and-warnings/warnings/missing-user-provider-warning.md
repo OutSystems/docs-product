@@ -2,7 +2,6 @@
 summary: OutSystems 11 (O11) troubleshooting guide for resolving missing User Provider module errors during application runtime.
 tags:
   - Authentication
-  - External Authentication
   - Platform Server
   - Troubleshooting
 locale: en-us

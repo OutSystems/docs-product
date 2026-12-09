@@ -2,6 +2,7 @@
 summary: Explore error handling in OutSystems 11 (O11) by implementing error handlers in web flows or adjusting theme settings for improved application robustness.
 tags:
   - Themes
+  - Traditional Web
   - Troubleshooting
 locale: en-us
 guid: 1515b96c-fb4b-463c-836b-976a822b00fa

@@ -7,6 +7,8 @@ platform-version: o11
 figma:
 tags:
   - Entities
+  - Optimization
+  - Refactoring
   - SQL
 audience:
   - Developer

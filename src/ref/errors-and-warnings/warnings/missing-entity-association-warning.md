@@ -9,6 +9,7 @@ platform-version: o11
 figma:
 tags:
   - Entities
+  - Extensions
   - Modular Programming
   - Troubleshooting
 audience:

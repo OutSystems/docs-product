@@ -8,6 +8,7 @@ figma:
 tags:
   - Deploy
   - Entities
+  - Extensions
   - Platform Server
   - Troubleshooting
 audience:

@@ -15,6 +15,7 @@ outsystems-tools:
   - service studio
 coverage-type:
   - remember
+  - apply
 topic:
   - manage-multi-tab-editors
 ---

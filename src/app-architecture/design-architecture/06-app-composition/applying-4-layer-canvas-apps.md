@@ -1,5 +1,5 @@
 ---
-summary: Learn how to apply the Architecture Canvas principles to applications in OutSystems 11 (O11) for effective architecture analysis and management.
+summary: OutSystems 11 (O11) Architecture Canvas classifies applications, isolates shared core modules, and prevents cyclic dependencies.
 guid: f3394f79-117e-4550-9556-16b76d0d9269
 locale: en-us
 app_type: traditional web apps, mobile apps, reactive web apps

@@ -4,7 +4,7 @@ guid: 27ff9512-9516-45cd-9722-feb4690e5caa
 app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma: https://www.figma.com/design/eFWRZ0nZhm5J5ibmKMak49/Reference?node-id=3042-288&t=EDoWHHiECWnNFXux-1
-summary: Explore the management of extension resources in OutSystems 11 (O11) using Integration Studio's Resources tree.
+summary: Integration Studio resources in OutSystems 11 (O11) show statuses, file locations, and extension operations.
 tags:
   - Extensions
 audience:

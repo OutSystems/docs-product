@@ -1,5 +1,5 @@
 ---
-summary: Learn how OutSystems 11 (O11) simplifies integration with external systems in this detailed guide.
+summary: OutSystems 11 (O11) external system integration covers REST, SOAP, web services, and external databases.
 tags:
   - External Databases
   - REST

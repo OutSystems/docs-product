@@ -2,7 +2,10 @@
 summary: Explore the functionalities of the Image Widget in OutSystems 11 (O11), supporting various image sources and formats for Traditional Web Apps.
 helpids: 4044
 tags:
+  - Front-End
   - Traditional Web
+  - UI
+  - Web
   - Widgets
 locale: en-us
 guid: 4246f32d-ed38-4f0f-9585-653d7247cf8c

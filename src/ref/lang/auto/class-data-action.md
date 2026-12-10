@@ -7,7 +7,10 @@ figma:
 summary: OutSystems 11 (O11) enables efficient server-side data fetching with Data Actions after screen loads.
 tags:
   - Aggregates
+  - Data
+  - Events
   - External Databases
+  - Screens
 audience:
   - Developer
   - Front-end developer

@@ -7,7 +7,10 @@ platform-version: o11
 figma:
 tags:
   - Front-End
+  - Mobile app
+  - Traditional Web
   - UI
+  - Web
 audience:
   - Developer
   - Front-end developer

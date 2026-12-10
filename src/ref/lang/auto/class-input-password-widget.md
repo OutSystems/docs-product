@@ -9,7 +9,10 @@ app_type: traditional web apps
 platform-version: o11
 figma:
 tags:
+  - Forms
+  - Front-End
   - Traditional Web
+  - UI
   - Widgets
 audience:
   - Front-end developer

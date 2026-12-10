@@ -8,8 +8,12 @@ platform-version: o11
 figma: https://www.figma.com/file/eFWRZ0nZhm5J5ibmKMak49/Reference?node-id=1914:3490
 tags:
   - .NET
+  - Data
+  - Forge
   - JavaScript
   - Platform Server
+  - Settings
+  - Troubleshooting
 audience:
   - Developer
   - Front-end developer

@@ -1,5 +1,5 @@
 ---
-summary: Learn how to implement logic in OutSystems 11 (O11) with this detailed guide.
+summary: OutSystems 11 (O11) action types organize logic for app behavior.
 tags: Logic
 locale: en-us
 guid: 698848a0-8990-478b-ac0a-659be88ecc22

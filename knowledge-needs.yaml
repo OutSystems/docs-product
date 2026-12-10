@@ -15983,7 +15983,7 @@ knowledge-needs:
         requirements, and approving the session connection, so that the agent
         can read and change the open module.
     - name: Understand MCP data flow
-      id: understand-mcp-data-flow
+      id: understand-mcp-data-flow-o11
       description: Wants to understand how module content and prompts move
         between the MCP host, its model provider, and the Service Studio MCP
         server in O11, including what stays on the machine and what leaves it,
@@ -16788,6 +16788,72 @@ knowledge-needs:
     - name: Understand file search
       id: understand-file-search
       description: Wants to understand which file types semantic search indexes and how file uploads, replacements, deletions, and reindexing affect searchable File attributes, so they can account for file limits and indexing delays when building an app.
+  - name: ECG and context management
+    id: ecg-context-management
+    subtopics:
+    - name: Context for AI models
+      id: context-for-ai-models
+      description: Wants to know which inputs make up the context an AI model receives at each step of an agent's work, so they can tell what an agent's answer is based on.
+    - name: Context engineering
+      id: context-engineering
+      description: Wants to know how context engineering relates to prompt engineering, so they can see why clear instructions alone don't produce reliable agent answers.
+    - name: Context management
+      id: context-management
+      description: Wants to distinguish context management as runtime control of an agent's context window from context management as the governance of what agents read across an organization, so they can recognize which meaning a page or a conversation uses.
+    - name: Context window limits
+      id: context-window-limits
+      description: Wants to know why a larger context window doesn't replace retrieval, so they can judge claims that long context removes the need for retrieval.
+    - name: Context operations
+      id: context-operations
+      description: Wants to know the operations an agent uses to manage its context across steps, so they can judge whether an agent had the context it needed.
+    - name: Context failure modes
+      id: context-failure-modes
+      description: Wants to recognize how the content in an agent's context leads to wrong answers, so they can diagnose why an agent returned a wrong answer.
+    - name: ECG definition
+      id: ecg-definition
+      description: Wants to know what the Enterprise Context Graph is, so they can explain it consistently to customers and colleagues.
+    - name: ECG indexed content
+      id: ecg-indexed-content
+      description: Wants to know which kinds of objects the Enterprise Context Graph indexes, so they can predict what an agent finds when it queries the graph.
+    - name: Kinds of context
+      id: context-kinds
+      description: Wants to distinguish software context from business context in ODC, so they can tell which kind of context a task needs.
+    - name: Choose context capability
+      id: choose-context-capability
+      description: Wants to choose the ODC capability that supplies the context an AI agent needs, so they can connect the agent to the right source.
+    - name: Context per agent
+      id: context-per-agent
+      description: Wants to know which context each kind of agent in ODC reads, so they can predict what that agent knows when it answers.
+    - name: ECG and decision records
+      id: ecg-decision-records
+      description: Wants to distinguish the Enterprise Context Graph from other uses of the term context graph, including records of business decisions, so they can answer whether the graph stores decision history.
+    - name: Context boundaries
+      id: context-boundaries
+      description: Wants to know which boundaries limit what an agent can read in ODC, so they can predict what an agent can and can't find.
+    - name: Platform context layer
+      id: platform-context-layer
+      description: Wants to know what a platform context layer provides beyond an agent's own context window, so they can decide what to build into an agent and what to rely on the platform for.
+    - name: Enforced agent controls
+      id: enforced-agent-controls
+      description: Wants to distinguish the permissions ODC enforces on every Enterprise Context Graph query and MCP tool call from instructions in skill files that an agent can ignore, so they can place access rules where ODC enforces them.
+    - name: Govern agent context
+      id: govern-agent-context
+      description: Wants to control which context the agents in a tenant can read, so they can restrict that access by role.
+    - name: Asset key confirmation
+      id: asset-key-confirmation
+      description: Wants to confirm the object an agent found by its asset key, so they can act on the right object when object names change or collide.
+    - name: ECG result freshness
+      id: ecg-result-freshness
+      description: Wants to know how current Enterprise Context Graph results are after a publish, so they can decide whether to verify a result before acting on it.
+    - name: Context sent to provider
+      id: context-sent-to-provider-odc
+      description: Wants to know which context leaves ODC when an agent in an MCP host sends it to its model provider, so they can assess data residency before connecting a host.
+    - name: Index and source of truth
+      id: ecg-index-source-of-truth
+      description: Wants to distinguish what the Enterprise Context Graph index holds from the app model that remains the source of truth, so they can decide when an index result is enough to act on.
+    - name: Context in the lifecycle
+      id: context-in-lifecycle
+      description: Wants to match each phase of agentic development to the context it needs and the ODC capability that supplies it, so they can plan context from specification to operation.
   - name: Troubleshoot Context Service
     id: troubleshoot-context-service
     subtopics:
@@ -17396,9 +17462,9 @@ knowledge-needs:
   - name: Agentic dev concepts
     id: agentic-dev-concepts
     subtopics:
-    - name: Agentic terms
+    - name: AI terms in ODC
       id: agentic-terms
-      description: Wants to look up key terms used in agentic development, including terms whose meaning changes with context, so that they read the agentic development pages correctly.
+      description: Wants to look up the AI terms used across agentic development and AI-powered apps, including terms whose meaning changes with context, so they can read and write about them without ambiguity.
     - name: Mentor working loop
       id: mentor-working-loop
       description: Wants to know how Mentor gathers context from the open asset and the tenant, plans, applies changes to the OutSystems Model, and hands the result to the compiler and to their review, so that they know where their prompt and context influence the outcome.

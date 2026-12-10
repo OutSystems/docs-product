@@ -1014,16 +1014,17 @@
 - href: security/intro.md
 - topics:
     - href: security/owasp-top-10-coverage.md
-    - href: security/owasp-a01-broken-access-control.md
-    - href: security/owasp-a02-security-misconfiguration.md
-    - href: security/owasp-a03-software-supply-chain-failures.md
-    - href: security/owasp-a04-cryptographic-failures.md
-    - href: security/owasp-a05-injection.md
-    - href: security/owasp-a06-insecure-design.md
-    - href: security/owasp-a07-authentication-failures.md
-    - href: security/owasp-a08-software-data-integrity-failures.md
-    - href: security/owasp-a09-security-logging-alerting-failures.md
-    - href: security/owasp-a10-mishandling-exceptional-conditions.md
+    - topics:
+        - href: security/owasp-a01-broken-access-control.md
+        - href: security/owasp-a02-security-misconfiguration.md
+        - href: security/owasp-a03-software-supply-chain-failures.md
+        - href: security/owasp-a04-cryptographic-failures.md
+        - href: security/owasp-a05-injection.md
+        - href: security/owasp-a06-insecure-design.md
+        - href: security/owasp-a07-authentication-failures.md
+        - href: security/owasp-a08-software-data-integrity-failures.md
+        - href: security/owasp-a09-security-logging-alerting-failures.md
+        - href: security/owasp-a10-mishandling-exceptional-conditions.md
     - href: security/sentry.md
     - href: security/pci-compliance.md
     - href: security/hipaa/intro.md

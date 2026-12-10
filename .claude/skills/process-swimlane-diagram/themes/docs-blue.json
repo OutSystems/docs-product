@@ -1,0 +1,20 @@
+{
+    "description": "Blue cards, arrows, and badges, with text lane labels and a thin rule. Matches the diagram style of the ODC documentation in Figma.",
+    "font": "'DM Sans', Inter, Arial, sans-serif",
+    "ink": "#0A141E",
+    "muted": "#686E76",
+    "badge": "#1783EF",
+    "badge_text": "#FFFFFF",
+    "badge_weight": 700,
+    "heading_weight": 700,
+    "card_fill": "#DCECFD",
+    "card_stroke": "#66AAF7",
+    "card_stroke_width": 1.5,
+    "edge": "#1783EF",
+    "rule": "#D9D9D9",
+    "divider": "#C6C9CE",
+    "lane_style": "text",
+    "lane_fill": "#686E76",
+    "lane_text": "#0A141E",
+    "lane_tool_text": "#686E76"
+}

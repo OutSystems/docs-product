@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Render an SVG to a PNG at 2x with headless Chrome, using the Inter font.
+"""Render an SVG to a PNG at 2x with headless Chrome, using the theme's font.
 
 Usage: python3 render.py [--no-sandbox] INPUT.svg OUTPUT.png
 
 Works on macOS, Windows, and Linux. It looks for Google Chrome, Chromium, or
-Microsoft Edge. The page loads Inter from Google Fonts, so rendering needs a
-network connection. Without it, the browser falls back to Helvetica Neue or
-Arial.
+Microsoft Edge. The page loads Inter and DM Sans, the fonts of the shipped
+themes, from Google Fonts, so rendering needs a network connection. Without
+it, the browser falls back to Helvetica Neue or Arial.
 
 Add --no-sandbox when you run as root, in a container, or in CI on Linux, where
 Chrome refuses to start with its sandbox on.
@@ -36,7 +36,7 @@ BROWSER_TIMEOUT_SECONDS = 120
 BROWSER_OUTPUT_LINES = 10
 
 PAGE = """<!doctype html><html><head>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=block" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=DM+Sans:wght@400;500;600;700&display=block" rel="stylesheet">
 <style>html,body{{margin:0;background:#fff}}</style></head><body>
 {svg}
 </body></html>

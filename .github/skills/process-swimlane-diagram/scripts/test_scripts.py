@@ -28,6 +28,21 @@ import swimlane  # noqa: E402
 SVG_NS = "{http://www.w3.org/2000/svg}"
 EXAMPLE_SPEC = EXAMPLES / "semantic-search-process.json"
 MAX_DIAGRAM_WIDTH = 1650  # diagram limit in the validate-svgs skill
+THEMES = HERE.parent / "themes"
+
+
+def theme(name: str) -> dict:
+    return json.loads((THEMES / f"{name}.json").read_text(encoding="utf-8"))
+
+
+def edge_paths(root: ET.Element) -> list[tuple[ET.Element, ET.Element]]:
+    """Return (line, arrowhead) path pairs, one per edge group, in order."""
+    pairs = []
+    for g in root.iter(f"{SVG_NS}g"):
+        if (g.get("id") or "").startswith("edge-"):
+            line, head = list(g.iter(f"{SVG_NS}path"))
+            pairs.append((line, head))
+    return pairs
 
 
 def run(name, fn) -> bool:
@@ -78,11 +93,9 @@ def test_example_has_every_card_edge_and_label():
     spec = json.loads(EXAMPLE_SPEC.read_text(encoding="utf-8"))
     svg, root = generate(spec)
     card_rects = [r for r in root.iter(f"{SVG_NS}rect")
-                  if r.get("fill") == swimlane.LIGHT]
+                  if r.get("fill") == theme("classic")["card_fill"]]
     assert len(card_rects) == len(spec["cards"]), len(card_rects)
-    paths = list(root.iter(f"{SVG_NS}path"))
-    arrows = [p for p in paths if p.get("marker-end")]
-    assert len(arrows) == len(spec["edges"]), len(arrows)
+    assert len(edge_paths(root)) == len(spec["edges"]), len(edge_paths(root))
     for card in spec["cards"]:
         for line in card["lines"]:
             assert f">{line}</tspan>" in svg, f"missing label {line!r}"
@@ -109,8 +122,7 @@ def test_example_fits_diagram_width_limit():
 def test_only_approved_colors():
     spec = json.loads(EXAMPLE_SPEC.read_text(encoding="utf-8"))
     svg, _ = generate(spec)
-    allowed = {swimlane.INK, swimlane.GREY, swimlane.LIGHT, swimlane.RED,
-               swimlane.DIVIDER, swimlane.RULE, swimlane.CARD_STROKE, "#FFFFFF"}
+    allowed = {theme("classic")[k] for k in swimlane.COLOR_TOKENS}
     used = {c.upper() for c in re.findall(r"#[0-9A-Fa-f]{6}\b", svg)}
     assert used <= {c.upper() for c in allowed}, sorted(used - {c.upper() for c in allowed})
 
@@ -118,23 +130,24 @@ def test_only_approved_colors():
 def test_edge_starts_and_ends_on_card_sides():
     # Cards are 150x60 by default: a's right side is (350, 130), b's left is (400, 130).
     svg, root = generate(minimal_spec())
-    d = [p.get("d") for p in root.iter(f"{SVG_NS}path") if p.get("marker-end")]
-    assert d == ["M350,130.0 L400,130.0"], d
+    (line, head), = edge_paths(root)
+    assert line.get("d") == "M350,130 L390,130", line.get("d")
+    assert head.get("d") == "M400,130 L390,135 L390,125 Z", head.get("d")
 
 
 def test_via_points_are_followed_in_order():
     spec = minimal_spec(edges=[{"from": "a", "from_side": "bottom", "via": [[275, 200], [475, 200]],
                                 "to": "b", "to_side": "bottom"}])
     _, root = generate(spec)
-    d = [p.get("d") for p in root.iter(f"{SVG_NS}path") if p.get("marker-end")][0]
-    assert d == "M275.0,160 L275,200 L475,200 L475.0,160", d
+    d = edge_paths(root)[0][0].get("d")
+    assert d == "M275,160 L275,200 L475,200 L475,170", d
 
 
 def test_points_key_replaces_from_and_to():
     spec = minimal_spec(edges=[{"points": [[10, 10], [10, 50], [90, 50]]}])
     _, root = generate(spec)
-    d = [p.get("d") for p in root.iter(f"{SVG_NS}path") if p.get("marker-end")][0]
-    assert d == "M10,10 L10,50 L90,50", d
+    d = edge_paths(root)[0][0].get("d")
+    assert d == "M10,10 L10,50 L80,50", d
 
 
 def test_dashed_edge_only_when_requested():
@@ -143,7 +156,7 @@ def test_dashed_edge_only_when_requested():
         {"from": "b", "from_side": "left", "to": "a", "to_side": "right"},
     ])
     _, root = generate(spec)
-    arrows = [p for p in root.iter(f"{SVG_NS}path") if p.get("marker-end")]
+    arrows = [line for line, _ in edge_paths(root)]
     assert arrows[0].get("stroke-dasharray") == "5 5", arrows[0].attrib
     assert arrows[1].get("stroke-dasharray") is None, arrows[1].attrib
 
@@ -456,6 +469,107 @@ def test_render_missing_svg_file_is_explained():
     raise AssertionError("expected SystemExit")
 
 
+def test_default_theme_is_classic():
+    _, root = generate(minimal_spec())
+    badge = next(root.iter(f"{SVG_NS}circle"))
+    assert badge.get("fill") == theme("classic")["badge"], badge.attrib
+
+
+def test_named_theme_changes_colors_and_font():
+    svg, root = generate(minimal_spec(theme="docs-blue"))
+    blue = theme("docs-blue")
+    assert next(root.iter(f"{SVG_NS}circle")).get("fill") == blue["badge"]
+    line, head = edge_paths(root)[0]
+    assert line.get("stroke") == head.get("fill") == blue["edge"], (line.attrib, head.attrib)
+    assert "DM Sans" in svg
+
+
+def test_theme_override_replaces_one_token():
+    _, root = generate(minimal_spec(theme={"base": "docs-blue", "edge": "#686E76"}))
+    line, _ = edge_paths(root)[0]
+    assert line.get("stroke") == "#686E76", line.attrib
+    assert next(root.iter(f"{SVG_NS}circle")).get("fill") == theme("docs-blue")["badge"]
+
+
+def test_every_shipped_theme_uses_approved_colors():
+    palette = swimlane.approved_colors()
+    assert palette, "validate-svgs palette not found next to this skill"
+    for path in THEMES.glob("*.json"):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        for k in swimlane.COLOR_TOKENS:
+            assert data[k].lower() in palette, f"{path.name}: {k} {data[k]}"
+
+
+def test_unknown_theme_lists_the_shipped_ones():
+    assert_in_all(spec_error(minimal_spec(theme="neon")), "The theme 'neon' doesn't exist", "classic", "docs-blue")
+
+
+def test_unapproved_theme_color_is_reported():
+    msg = spec_error(minimal_spec(theme={"base": "classic", "edge": "#123456"}))
+    assert_in_all(msg, '"edge" is #123456', "approved palette")
+
+
+def test_unknown_theme_token_is_reported():
+    assert_in_all(spec_error(minimal_spec(theme={"arrow": "#1783EF"})), 'The theme token "arrow" doesn\'t exist')
+
+
+def test_svg_has_no_shadow_marker_or_central_baseline():
+    svg, _ = generate(minimal_spec())
+    for unwanted in ("<filter", "feDropShadow", "<marker", "marker-end", "dominant-baseline"):
+        assert unwanted not in svg, unwanted
+
+
+def test_border_is_drawn_only_when_asked():
+    with tempfile.TemporaryDirectory() as tmp:
+        spec_path, out_path = Path(tmp) / "spec.json", Path(tmp) / "out.svg"
+        spec_path.write_text(json.dumps(minimal_spec()), encoding="utf-8")
+        swimlane.main(str(spec_path), str(out_path), border=True)
+        root = ET.fromstring(out_path.read_text(encoding="utf-8"))
+    assert any(r.get("id") == "border" for r in root.iter(f"{SVG_NS}rect"))
+    _, plain = generate(minimal_spec())
+    assert not any(r.get("id") == "border" for r in plain.iter(f"{SVG_NS}rect"))
+
+
+def test_text_baseline_centers_the_line_on_the_card():
+    # Card a is 60 px high at y=100, so its single 15 px line is centered on y=130,
+    # and its baseline sits 0.35 em lower, which Figma and browsers both honor.
+    _, root = generate(minimal_spec())
+    card = next(g for g in root.iter(f"{SVG_NS}g") if g.get("id") == "card-a")
+    tspan = next(card.iter(f"{SVG_NS}tspan"))
+    assert tspan.get("y") == "135.25", tspan.get("y")
+
+
+def test_groups_carry_layer_names():
+    _, root = generate(minimal_spec())
+    ids = {g.get("id") for g in root.iter(f"{SVG_NS}g")}
+    for expected in ("grid", "lanes", "phases", "edges", "cards", "captions",
+                     "card-a", "card-b", "edge-1-a-to-b", "phase-1-Phase", "lane-1-Role"):
+        assert expected in ids, f"{expected} not in {sorted(i for i in ids if i)}"
+
+
+def test_text_lane_style_has_no_lane_block():
+    _, root = generate(minimal_spec(theme="docs-blue"))
+    lane = next(g for g in root.iter(f"{SVG_NS}g") if g.get("id") == "lane-1-Role")
+    assert not list(lane.iter(f"{SVG_NS}rect")), "text style drew a block"
+    assert list(lane.iter(f"{SVG_NS}line")), "text style drew no rule"
+
+
+def test_lane_label_can_span_two_lines():
+    svg, _ = generate(minimal_spec(lanes=[{"label": ["Enterprise", "Context Graph"], "top": 60, "bottom": 280}]))
+    assert ">Enterprise</tspan>" in svg and ">Context Graph</tspan>" in svg
+
+
+def test_bad_lane_label_is_reported():
+    msg = spec_error(minimal_spec(lanes=[{"label": [1, 2], "top": 60, "bottom": 280}]))
+    assert_in_all(msg, 'Lane 1: "label" must be a string')
+
+
+def test_phase_without_number_has_no_badge():
+    svg, root = generate(minimal_spec(phases=[{"title": "Build time", "x": 200}]))
+    assert not list(root.iter(f"{SVG_NS}circle")), "unnumbered phase drew a badge"
+    assert ">Build time</tspan>" in svg
+
+
 TESTS = [
     test_example_is_well_formed_svg,
     test_example_has_every_card_edge_and_label,
@@ -502,6 +616,21 @@ TESTS = [
     test_render_no_sandbox_flag_is_passed_only_when_asked,
     test_render_failure_with_no_sandbox_does_not_repeat_the_hint,
     test_render_missing_svg_file_is_explained,
+    test_default_theme_is_classic,
+    test_named_theme_changes_colors_and_font,
+    test_theme_override_replaces_one_token,
+    test_every_shipped_theme_uses_approved_colors,
+    test_unknown_theme_lists_the_shipped_ones,
+    test_unapproved_theme_color_is_reported,
+    test_unknown_theme_token_is_reported,
+    test_svg_has_no_shadow_marker_or_central_baseline,
+    test_border_is_drawn_only_when_asked,
+    test_text_baseline_centers_the_line_on_the_card,
+    test_groups_carry_layer_names,
+    test_text_lane_style_has_no_lane_block,
+    test_lane_label_can_span_two_lines,
+    test_bad_lane_label_is_reported,
+    test_phase_without_number_has_no_badge,
 ]
 
 if __name__ == "__main__":

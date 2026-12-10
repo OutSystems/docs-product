@@ -9,6 +9,7 @@ figma:
 tags:
   - Front-End
   - Traditional Web
+  - UI
   - Widgets
 audience:
   - Front-end developer

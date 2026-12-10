@@ -10,6 +10,7 @@ tags:
   - Authentication
   - Security
   - SOAP
+  - Settings
   - Web services
 audience:
   - Developer

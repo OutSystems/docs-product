@@ -7,6 +7,7 @@ app_type: mobile apps, reactive web apps
 platform-version: o11
 figma:
 tags:
+  - Front-End
   - Logic
   - Mobile app
   - Web

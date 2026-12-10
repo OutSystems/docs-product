@@ -17,6 +17,7 @@ outsystems-tools:
   - service center
 coverage-type:
   - remember
+  - apply
 topic:
   - end-process-activity
   - terminate-process-property

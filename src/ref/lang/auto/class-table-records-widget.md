@@ -21,6 +21,7 @@ outsystems-tools:
   - service studio
 coverage-type:
   - remember
+  - apply
 topic:
   - paginate-table-records
   - set-up-table-records

@@ -40,7 +40,7 @@ In MABS 13 or later, the app handles deeplinks differently, and the `DeepLinksHa
 
 Apps built with MABS 13 or later handle a deeplink only when its scheme is the app's URL scheme and its host is the app name. A deeplink with no path, for example `myscheme://MyApp`, opens the app's home screen.
 
-By default, the app navigates to the deeplink URL. To handle deeplinks in your own code, define a `window.handleOpenURL` function in a script that's loaded by the app module. When the function is defined, the app calls it with the deeplink URL as its argument and doesn't navigate.
+By default, the app navigates to the deeplink URL. To handle deeplinks in your own code, define a `window.handleOpenURL` function in a script that's loaded by the app module. When the function is defined, the app calls it with the deeplink URL as its argument and doesn't navigate. Make sure the script loads when the app starts, so that the function is defined when a deeplink opens the app from a cold start. The app calls the function once for each deeplink. To also navigate to the deeplink URL, navigate from the function, before any code that blocks.
 
 ```javascript
 window.handleOpenURL = function (url) {
@@ -48,7 +48,7 @@ window.handleOpenURL = function (url) {
 }
 ```
 
-The `DeepLinksHandlerType` and `DisableOSDeepLinks` preferences have no effect in apps built with MABS 13 or later.
+The `DeepLinksHandlerType` preference has no effect in apps built with MABS 13 or later.
 
 ### Migrate to MABS 13 {#migrate-mabs-13}
 
@@ -59,9 +59,7 @@ The following table describes how deeplink handling changes when you build an ap
 | `DeepLinksHandlerType` set to `event`, with a subscription to `OSDeepLinksHandlerChannel` | The subscription doesn't receive deeplinks, and no error occurs. The app navigates to the deeplink URL. | Move the logic of the subscription to a `window.handleOpenURL` function. |
 | `DeepLinksHandlerType` set to `function` | The app calls `window.handleOpenURL` with the deeplink URL. | No change needed. |
 | `DeepLinksHandlerType` set to `legacy` | The full WebView reload isn't available. The app navigates to the deeplink URL, or calls `window.handleOpenURL` if it's defined. | Check that your app handles deeplinks without a page reload. |
-| `DeepLinksHandlerType` set to `default` or not set, and the app defines `window.handleOpenURL` | The app calls `window.handleOpenURL` and doesn't navigate on its own. | To keep the navigation, remove the `window.handleOpenURL` function. |
-| `DisableOSDeepLinks` set to `true` | The preference has no effect. The app navigates to the deeplink URL. | To keep handling deeplinks in your own code, define a `window.handleOpenURL` function. |
-| A deeplink with a scheme other than the app's URL scheme and the app name as the host | The app doesn't handle the deeplink. | Use the app's URL scheme in your deeplinks. |
+| `DeepLinksHandlerType` set to `default` or not set, and the app defines `window.handleOpenURL` | The app calls `window.handleOpenURL` and doesn't navigate on its own. | To keep the navigation, remove the `window.handleOpenURL` function, or navigate from it. |
 
 ## Customizing the behavior in MABS 12 or earlier {#customizing-the-behavior}
 

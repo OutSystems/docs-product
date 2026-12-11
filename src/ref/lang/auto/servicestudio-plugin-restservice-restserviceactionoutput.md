@@ -8,6 +8,7 @@ platform-version: o11
 figma:
 tags:
   - REST
+  - Web services
 audience:
   - Developer
   - Front-end developer

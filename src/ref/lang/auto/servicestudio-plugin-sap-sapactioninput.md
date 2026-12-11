@@ -8,6 +8,7 @@ platform-version: o11
 figma:
 tags:
   - Plugins
+  - Web services
 audience:
   - Developer
   - Front-end developer

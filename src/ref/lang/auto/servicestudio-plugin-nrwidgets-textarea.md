@@ -1,6 +1,6 @@
 ---
 helpids: 30035
-summary: OutSystems 11 (O11) details configuration options for multi-line text fields in mobile and reactive web apps.
+summary: OutSystems 11 (O11) text area reference covers multiline input properties, events, validation, and WCAG 2.2 AA accessibility.
 locale: en-us
 guid: 52c47131-75d8-4e4b-92c7-00b226933bbb
 app_type: mobile apps, reactive web apps

@@ -1,6 +1,6 @@
 ---
 helpids: 30048
-summary: Explore custom HTML element configuration in OutSystems 11 (O11) for enhanced web and mobile app development.
+summary: OutSystems 11 (O11) HTML Element widget reference covers tags, attributes, JavaScript events, and runtime IDs in mobile and reactive web apps.
 locale: en-us
 guid: b9f2d2f5-39f6-4709-936c-7518ac9d960a
 topic:

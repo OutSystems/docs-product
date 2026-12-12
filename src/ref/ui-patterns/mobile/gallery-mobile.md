@@ -1,7 +1,11 @@
 ---
 tags:
   - CSS
+  - Front-End
+  - JavaScript
   - Mobile app
+  - OutSystems UI
+  - UI
   - UI Patterns
 summary: Explore the structure and API of the Gallery UI pattern in OutSystems 11 (O11) for enhancing mobile and reactive web apps.
 locale: en-us

@@ -1,7 +1,9 @@
 ---
 tags:
   - CSS
+  - Front-End
   - JavaScript
+  - Mobile app
   - OutSystems UI
   - UI Patterns
 summary: Explore the CSS class structure and API methods of the Progress Circle UI Pattern in OutSystems 11 (O11) for advanced customization and control.

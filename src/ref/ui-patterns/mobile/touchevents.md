@@ -2,6 +2,7 @@
 tags:
   - Events
   - Mobile app
+  - UI
   - UI Patterns
 summary: OutSystems 11 (O11) supports touch events for Mobile and Reactive Web Apps, including Start, Move, and End events.
 locale: en-us

@@ -1,10 +1,12 @@
 ---
 tags:
+  - Events
   - Front-End
   - Mobile app
   - OutSystems UI
   - UI
   - UI Patterns
+  - Web
 summary: Explore the notification features and API methods of OutSystems 11 (O11) for enhancing mobile and reactive web apps.
 locale: en-us
 guid: 7505a6aa-329a-4f60-a1a6-e7d3bd727943

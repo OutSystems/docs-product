@@ -1,8 +1,11 @@
 ---
 tags:
   - Blocks
+  - CSS
+  - Events
   - JavaScript
   - Mobile app
+  - OutSystems UI
   - UI Patterns
   - Widgets
 summary: Explore Carousel functionalities and API methods in OutSystems 11 (O11) for advanced customization and event handling.

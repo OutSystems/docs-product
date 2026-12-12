@@ -1,6 +1,8 @@
 ---
 tags:
+  - CSS
   - Front-End
+  - Layouts
   - Traditional Web
   - UI
   - UI Patterns

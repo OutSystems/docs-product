@@ -2,8 +2,10 @@
 tags:
   - CSS
   - Events
-  - Forms
+  - Front-End
+  - Layouts
   - Mobile app
+  - UI
   - UI Patterns
 summary: Explore the Date Picker reference for OutSystems 11 (O11), detailing events, layout, and CSS selectors for mobile and reactive web apps.
 locale: en-us

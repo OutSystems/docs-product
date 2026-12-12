@@ -7,8 +7,8 @@ platform-version: o11
 figma:
 tags:
   - Authentication
-  - SOAP
   - Security
+  - SOAP
   - Web services
 audience:
   - Developer

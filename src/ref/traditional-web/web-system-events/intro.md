@@ -1,7 +1,6 @@
 ---
 tags:
   - Events
-  - Front-End
   - Traditional Web
   - Web
 summary: Explore web system events exclusive to Traditional Web Apps in OutSystems 11 (O11).

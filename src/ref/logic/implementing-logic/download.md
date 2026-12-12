@@ -9,6 +9,7 @@ tags:
   - Front-End
   - Logic
   - Performance
+  - Widgets
 audience:
   - Front-end developer
   - Developer

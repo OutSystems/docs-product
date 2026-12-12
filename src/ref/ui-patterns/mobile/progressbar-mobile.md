@@ -3,7 +3,7 @@ tags:
   - CSS
   - OutSystems UI
   - UI Patterns
-summary: Explore the structured use and customization of the Progress Bar in OutSystems 11 (O11) for Mobile and Reactive Web Apps.
+summary: OutSystems 11 (O11) Progress Bar API and modifiers help you set values and customize colors, thickness, and shape in Mobile and Reactive Web Apps.
 locale: en-us
 guid: fdef91ac-b3e1-4e49-a652-7921c46c9b35
 app_type: mobile apps, reactive web apps

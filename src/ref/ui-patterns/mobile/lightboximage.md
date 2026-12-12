@@ -20,6 +20,7 @@ outsystems-tools:
   - service studio
 coverage-type:
   - remember
+  - apply
 topic:
   - lightbox-image-properties
   - lightbox-image-reference

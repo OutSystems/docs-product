@@ -17,6 +17,7 @@ outsystems-tools:
   - service studio
 coverage-type:
   - remember
+  - apply
 topic:
   - carousel-reference
 ---

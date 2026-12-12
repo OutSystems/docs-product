@@ -17,6 +17,7 @@ tags:
   - UI
   - Widgets
 audience:
+  - Developer
   - Front-end developer
 outsystems-tools:
   - none

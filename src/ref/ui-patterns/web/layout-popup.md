@@ -16,6 +16,7 @@ outsystems-tools:
   - service studio
 coverage-type:
   - remember
+  - apply
 topic:
   - use-layout-popup
 ---

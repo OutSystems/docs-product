@@ -1,8 +1,11 @@
 ---
 tags:
   - CSS
+  - Front-End
+  - Layouts
   - OutSystems UI
   - Traditional Web
+  - UI
   - UI Patterns
 summary: Explore the layout and classes for the Input with Icon UI Pattern in Traditional Web Apps using OutSystems 11 (O11).
 locale: en-us

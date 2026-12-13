@@ -2,7 +2,9 @@
 tags:
   - CSS
   - Front-End
+  - Layouts
   - Traditional Web
+  - UI
   - UI Patterns
 summary: Explore the layout and classes of the Icon Badge UI Pattern in OutSystems 11 (O11) for Traditional Web Apps.
 locale: en-us

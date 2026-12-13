@@ -1,5 +1,8 @@
 ---
 tags:
+  - Events
+  - Front-End
+  - Layouts
   - OutSystems UI
   - Traditional Web
   - UI Patterns

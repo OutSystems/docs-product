@@ -1,7 +1,9 @@
 ---
 summary: OutSystems 11 (O11) uses AppShield's ExitOnURL feature to redirect users when an app is blocked for security.
 tags:
+  - Android
   - Mobile app
+  - Plugins
   - Security
 locale: en-us
 guid: ff593156-92ef-4947-86f1-e3d2dfb58908

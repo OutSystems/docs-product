@@ -9,6 +9,8 @@ tags:
   - Android
   - iOS
   - Mobile app
+  - Native App
+  - Plugins
   - Security
 audience:
   - Developer

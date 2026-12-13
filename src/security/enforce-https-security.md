@@ -3,7 +3,10 @@ summary: OutSystems 11 (O11) ensures HTTPS security for Mobile, Reactive, and Tr
 tags:
   - Infrastructure
   - Mobile app
+  - REST
   - Security
+  - Settings
+  - SOAP
   - Traditional Web
 locale: en-us
 guid: a152ecbb-2419-489f-87c5-000918d502f0

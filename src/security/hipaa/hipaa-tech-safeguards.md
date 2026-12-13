@@ -2,9 +2,9 @@
 summary: Explore how OutSystems 11 (O11) supports HIPAA compliance through technical safeguards, access control, and encryption features.
 tags:
   - Authentication
+  - Authorization
   - Data Integrity
   - End-user Authentication
-  - External Authentication
   - IT Users
   - Logging
   - Security

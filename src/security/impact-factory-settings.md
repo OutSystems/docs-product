@@ -4,6 +4,7 @@ tags:
   - Front-End
   - JavaScript
   - Security
+  - Settings
   - Troubleshooting
   - UI
   - Widgets

@@ -1,5 +1,7 @@
 ---
 tags:
+  - Architecture
+  - Deploy
   - Infrastructure
 summary: Explore OutSystems 11 (O11) infrastructure setup on Microsoft Azure, featuring multi-environment deployment and horizontal scaling options.
 locale: en-us

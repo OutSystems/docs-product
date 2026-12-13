@@ -6,6 +6,8 @@ tags:
   - REST
   - Security
   - SOAP
+  - Traditional Web
+  - Web services
 locale: en-us
 guid: 110c2416-65b4-404d-8adc-e02219af4207
 app_type: traditional web apps, mobile apps, reactive web apps

@@ -1,8 +1,9 @@
 ---
 summary: Explore the architecture and WAF rules to integrate OutSystems 11 (O11) with a Web Application firewall.
 tags:
+  - Best Practices
+  - Data Integrity
   - Infrastructure
-  - IP Filters
   - Mobile app
   - Monitoring
   - OWASP

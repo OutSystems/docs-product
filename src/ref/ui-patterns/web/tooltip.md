@@ -2,8 +2,11 @@
 tags:
   - Events
   - Front-End
+  - Layouts
   - Traditional Web
   - UI Patterns
+  - Web
+  - Widgets
 summary: Explore tooltip functionality in Traditional Web Apps using OutSystems 11 (O11), including layout, events, and advanced customization options.
 locale: en-us
 guid: 421bf73a-44ad-44ee-ba61-b2d234472c54

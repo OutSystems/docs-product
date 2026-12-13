@@ -2,6 +2,11 @@
 summary: Explore troubleshooting techniques for the cache invalidation service in OutSystems 11 (O11) involving RabbitMQ and Erlang configurations.
 tags:
   - Caching
+  - Debugging
+  - Infrastructure
+  - Logging
+  - Monitoring
+  - Platform Server
   - Troubleshooting
 locale: en-us
 guid: 4b06ed06-572c-48c9-835c-f38db745052c

@@ -7,7 +7,7 @@ tags:
   - UI
   - UI Patterns
   - Widgets
-summary: Explore advanced search functionalities in Traditional Web Apps using OutSystems 11 (O11).
+summary: Add a reset button to the OutSystems 11 (O11) Search UI Pattern to clear search filters and restore default pagination.
 locale: en-us
 guid: cfd34720-b1a4-452c-ab75-0af83bed2963
 app_type: traditional web apps

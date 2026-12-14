@@ -7,6 +7,8 @@ platform-version: o11
 figma:
 tags:
   - Data
+  - Data Model
+  - Entities
 audience:
   - Developer
 coverage-type:

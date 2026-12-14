@@ -1,5 +1,6 @@
 ---
 tags:
+  - Business Processes
   - Case Management framework
   - Workflows
 summary: Case Management Framework and Workflow Builder in OutSystems 11 (O11) explained, with guidance on choosing the right tool based on app complexity.

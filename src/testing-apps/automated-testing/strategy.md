@@ -6,8 +6,12 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma: https://www.figma.com/design/S948ecVUtPW9JMmJUTPjcO/Testing-apps?node-id=2001-325&t=BqlADDc4tHlI4nzB-1
 tags:
+  - Architecture
   - Best Practices
+  - Data
   - Refactoring
+  - REST
+  - SOAP
   - Testing
 audience:
   - Developer

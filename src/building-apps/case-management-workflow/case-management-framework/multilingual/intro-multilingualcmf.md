@@ -1,7 +1,9 @@
 ---
 tags:
   - Case Management framework
+  - Entities
   - Multi-language
+  - Timers
   - Translation
 summary: "Multilingual Case Management framework in OutSystems 11 (O11): supported languages, static entities to translate, and Bootstrap_CaseConfiguration timer."
 guid: 2e31ca9c-b4b9-4e3a-9ed3-81172a775fd4

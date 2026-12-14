@@ -11,6 +11,7 @@ tags:
   - Data Synchronization
   - Mobile app
   - Optimization
+  - Performance
 topic:
   - complex-mobile-sync
 audience:

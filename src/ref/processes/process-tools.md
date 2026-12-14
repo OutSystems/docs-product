@@ -1,7 +1,5 @@
 ---
 tags:
-  - Asynchronous Processes
-  - BPMN
   - Business Processes
   - Workflows
 summary: Process tools in OutSystems 11 (O11) are the Service Studio toolbox elements for designing and modeling business process flows.

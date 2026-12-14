@@ -1,5 +1,6 @@
 ---
 tags:
+  - Deploy
   - Roles
   - Screens
   - Testing

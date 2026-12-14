@@ -1,5 +1,6 @@
 ---
 tags:
+  - Architecture
   - Authentication
   - Case Management framework
   - Development lifecycle

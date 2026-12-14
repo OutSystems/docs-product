@@ -3,6 +3,7 @@ tags:
   - Aggregates
   - Best Practices
   - Optimization
+  - Pagination
   - Performance
   - SQL
 summary: "OutSystems 11 (O11) SQL query row limits: use the maxrows parameter and Max. Records in Aggregates to reduce unnecessary database load."

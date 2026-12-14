@@ -1,6 +1,11 @@
 ---
 tags:
+  - 1-Click Publish
+  - Aggregates
   - Case Management framework
+  - Developer
+  - Entities
+  - Logic
   - Workflows
 summary: Learn how to define allowed case status transitions using a case state machine in OutSystems 11 (O11).
 guid: 9afd417a-9688-49f3-a968-06dd8c96bfd9

@@ -20,7 +20,6 @@ outsystems-tools:
   - service studio
 coverage-type:
   - understand
-  - evaluate
   - apply
 topic:
   - process-decision-patterns

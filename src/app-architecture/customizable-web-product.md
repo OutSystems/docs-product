@@ -15,6 +15,7 @@ audience:
 outsystems-tools:
   - service studio
 coverage-type:
+  - understand
   - evaluate
 topic:
   - custom-app-architecture

@@ -2,7 +2,7 @@
 tags:
   - Templates
   - Workflows
-summary: Explore app development with OutSystems 11 (O11) using the Workflow Builder for creating internal productivity applications.
+summary: Workflow Builder templates in OutSystems 11 (O11) help you choose app types such as approvals, onboarding, and issue reporting for case management.
 guid: e496117e-5c7f-43c8-9cf5-e728365bc531
 topic:
   - wfb-app-templates

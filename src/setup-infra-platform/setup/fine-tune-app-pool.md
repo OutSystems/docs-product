@@ -13,6 +13,8 @@ tags:
 audience:
   - Platform administrator
   - Developer
+  - Architect
+  - Tech lead
 outsystems-tools:
   - none
 coverage-type:

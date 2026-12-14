@@ -20,6 +20,7 @@ outsystems-tools:
   - none
 coverage-type:
   - understand
+  - evaluate
 topic:
   - app-availability-checks
   - load-balancer-strategy

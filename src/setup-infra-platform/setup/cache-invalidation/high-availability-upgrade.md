@@ -17,6 +17,8 @@ outsystems-tools:
   - none
 coverage-type:
   - understand
+  - apply
+  - evaluate
 topic:
   - choose-upgrade-strategy
   - full-stop-cluster-upgrade

@@ -20,6 +20,7 @@ outsystems-tools:
 coverage-type:
   - understand
   - apply
+  - unblock
 topic:
   - disable-role-error-logs
 ---

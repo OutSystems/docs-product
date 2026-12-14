@@ -18,6 +18,7 @@ outsystems-tools:
   - none
 coverage-type:
   - understand
+  - apply
 topic:
   - associate-azure-install
 ---

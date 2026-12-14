@@ -19,6 +19,7 @@ outsystems-tools:
 coverage-type:
   - remember
   - understand
+  - apply
 topic:
   - log-access-limits
   - platformlogs-migration

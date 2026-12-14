@@ -12,9 +12,8 @@ tags:
   - Web services
   - Workflows
 audience:
-  - Front-end developer
-  - Developer
   - Architect
+  - Developer
 outsystems-tools:
   - service studio
 coverage-type:

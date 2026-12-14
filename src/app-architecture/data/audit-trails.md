@@ -12,10 +12,9 @@ tags:
   - Security
   - Troubleshooting
 audience:
-  - Platform administrator
   - Architect
   - Developer
-  - Front-end developer
+  - Platform administrator
 outsystems-tools:
   - service studio
   - service center

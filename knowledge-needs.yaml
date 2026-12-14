@@ -398,6 +398,11 @@ knowledge-needs:
         so that startup logic runs once when the app loads, does not rerun on
         in-app navigation, and reruns on direct reloads or when opening
         another app.
+    - name: On Application Resume
+      id: on-application-resume
+      description: Wants to use the On Application Resume system event in a
+        mobile app, so they can run logic when the app returns from background
+        to foreground and validate its state.
     - name: On Session Start
       id: on-session-start
       description: Wants to understand when the On Session Start system event

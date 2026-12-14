@@ -5,6 +5,9 @@ tags:
   - End-user Authentication
   - End-users
   - Forge
+  - Mobile app
+  - Traditional Web
+  - Web
 locale: en-us
 guid: 36803dc8-3459-4e8b-957e-3b3519453e58
 app_type: traditional web apps, mobile apps, reactive web apps

@@ -1,6 +1,10 @@
 ---
 summary: Explore component testing in OutSystems 11 using BDDFramework tools for automated testing of Actions and Services.
 tags:
+  - Blocks
+  - Forge
+  - Logic
+  - Templates
   - Testing
 locale: en-us
 guid: b55c5578-ca69-4287-8431-445224d3165f

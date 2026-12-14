@@ -2,6 +2,7 @@
 tags:
   - Front-End
   - Mobile app
+  - Native App
   - OutSystems UI
   - UI
   - UI Patterns

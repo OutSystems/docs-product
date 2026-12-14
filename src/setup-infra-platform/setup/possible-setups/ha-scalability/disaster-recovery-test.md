@@ -1,6 +1,7 @@
 ---
 summary: Conduct cross-region disaster recovery tests to ensure business continuity with OutSystems 11 (O11), validating backup and recovery procedures without production risks.
 tags:
+  - Data Integrity
   - Infrastructure
   - Testing
 guid: 69a181f4-dd86-4314-8deb-7d5f7333d76f

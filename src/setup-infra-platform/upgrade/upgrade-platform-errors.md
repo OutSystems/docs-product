@@ -1,6 +1,10 @@
 ---
 summary: Explore common module preparation errors and solutions in OutSystems 11 (O11) during platform upgrades.
 tags:
+  - 1-Click Publish
+  - Deploy
+  - Infrastructure
+  - Logging
   - Platform Server
   - Troubleshooting
 locale: en-us

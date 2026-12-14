@@ -7,8 +7,10 @@ platform-version: o11
 figma: https://www.figma.com/design/ZDYZVg9kmMXl758XX7ytXc/Setup-and-maintain-your-OutSystems-Infrastructure?node-id=2977-497&t=4Nlh3ezICaWHuIQq-1
 tags:
   - Caching
+  - Infrastructure
   - Mobile app
   - Performance
+  - Platform Server
 audience:
   - Front-end developer
   - Developer

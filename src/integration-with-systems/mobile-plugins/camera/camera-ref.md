@@ -1,6 +1,12 @@
 ---
 summary: Explore the Camera Plugin functionalities in OutSystems 11 (O11), including client actions, web blocks, and error handling.
-tags: mobile app development, plugin integration, camera functionality, error handling, pwa compatibility
+tags:
+  - Android
+  - iOS
+  - Mobile app
+  - Native App
+  - Plugins
+  - Troubleshooting
 locale: en-us
 guid: ce70e86c-de5e-413e-988e-d0dca05b30f0
 app_type: mobile apps

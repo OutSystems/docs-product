@@ -8,7 +8,10 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma:
 helpids: 30539
-tags: bpt, workflow automation, conversion, outsystems 11, outsystems platform
+tags:
+  - Blocks
+  - Business Processes
+  - Workflows
 audience:
   - Developer
   - Architect

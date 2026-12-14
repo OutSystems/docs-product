@@ -2,8 +2,11 @@
 summary: OutSystems 11 (O11) list item updates using ListAppend, ListRemove, and Ajax Submit keep only affected rows refreshed in Reactive Web and Traditional Web.
 tags:
   - Logic
+  - Mobile app
   - Screens
   - Traditional Web
+  - UI
+  - Web
   - Widgets
 locale: en-us
 guid: 540f72cb-fa35-4bdb-8af4-c7637699eb3c

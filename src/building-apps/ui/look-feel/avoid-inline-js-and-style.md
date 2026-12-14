@@ -7,8 +7,11 @@ platform-version: o11
 figma:
 tags:
   - Best Practices
+  - Caching
   - CSS
+  - Front-End
   - JavaScript
+  - Optimization
   - Performance
 audience:
   - Developer

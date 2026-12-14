@@ -1,8 +1,10 @@
 ---
 tags:
   - Case Management framework
+  - Infrastructure
   - Platform Server
   - Troubleshooting
+  - Workflows
 summary: Workflow Builder troubleshooting for OutSystems 11 (O11) covers publishing failures, IIS configuration, LifeTime permissions, and Case Management framework version issues.
 guid: 33571f0b-996f-47e8-ac9d-e43cbc98c2e4
 locale: en-us

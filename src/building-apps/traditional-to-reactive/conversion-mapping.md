@@ -22,7 +22,7 @@ topic:
 outsystems-tools:
   - service studio
 figma: https://www.figma.com/design/iBD5yo23NiW53L1zdPqGGM/Developing-an-Application?node-id=6239-107
-summary: Detailed mapping of Traditional Web module elements to their Reactive Web counterparts during the Convert to Reactive process.
+summary: The OutSystems 11 (O11) conversion mapping explains changes from Traditional Web to Reactive Web for client variables, widgets, and server actions.
 isautopublish: true
 ---
 # Conversion mapping in Convert to Reactive

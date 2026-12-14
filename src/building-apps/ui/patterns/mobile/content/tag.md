@@ -7,7 +7,7 @@ tags:
   - UI
   - UI Patterns
   - Widgets
-summary: Tag UI Pattern in OutSystems 11 (O11) styles labels with custom colors and shapes while meeting WCAG 2.2 AA contrast accessibility requirements.
+summary: OutSystems 11 (O11) Tag UI Pattern configures colors, shapes, sizes, and WCAG 2.2 AA contrast for mobile and reactive web apps.
 locale: en-us
 guid: ad4f4ddf-d346-4347-b78d-8741dea7cb94
 app_type: mobile apps, reactive web apps

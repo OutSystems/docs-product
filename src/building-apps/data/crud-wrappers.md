@@ -1,5 +1,5 @@
 ---
-summary: OutSystems O11 accelerates CRUD operations with CRUD wrappers, enabling efficient data handling and faster development.
+summary: OutSystems 11 (O11) CRUD wrappers add validation, auditing, and custom logic while the Service Studio accelerator speeds setup.
 tags:
   - Best Practices
   - Data

@@ -1,5 +1,5 @@
 ---
-summary: Explore integration/API testing strategies and best practices using OutSystems 11 (O11) for enhanced software performance and reliability.
+summary: OutSystems 11 (O11) integration/API testing covers syntax tests, reusable test blocks, data-driven scenarios, and infrastructure checks.
 guid: c3feac47-4625-4632-a11f-6bbcba99482b
 locale: en-us
 app_type: traditional web apps, mobile apps, reactive web apps

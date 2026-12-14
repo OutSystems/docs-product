@@ -1,5 +1,5 @@
 ---
-summary: Explore UI testing for web applications using Selenium and its integration with OutSystems 11 (O11) in this detailed guide.
+summary: Selenium UI testing with OutSystems 11 (O11) covers stable CSS selectors, custom IDs, synchronization, and WebDriver practices.
 guid: d29ef610-f434-4411-ba63-14ef0463624e
 locale: en-us
 app_type: traditional web apps, mobile apps, reactive web apps

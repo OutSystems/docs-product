@@ -9694,6 +9694,11 @@ knowledge-needs:
         custom application templates, style guide, and applications) and how
         they relate to each other, so they can understand how OutSystems UI
         structures the user interfaces of their applications, in OutSystems 11.
+    - name: Reusable UI architecture
+      id: reusable-ui-architecture
+      description: Wants to compare micro frontends, libraries, and menu
+        architecture in ODC, so they can choose an approach for building
+        scalable, reusable front ends.
     - name: UI framework evolution
       id: ui-framework-evolution
       description: Wants to understand how Silk UI evolved into OutSystems UI
@@ -15937,6 +15942,12 @@ knowledge-needs:
       description: Wants to understand how to design an OutSystems app that uses an AI
         agent to automate a defined business workflow with low-code, so they can
         evaluate whether agentic development fits their organization.
+    - name: Invoice automation
+      id: invoice-automation
+      description: Wants to understand how an OutSystems app uses AI and an external
+        automation service to validate varied business documents and surface results
+        in dashboards, so they can evaluate a similar business-process automation
+        approach.
   - name: Agentic AI strategy
     id: agentic-ai-strategy
     description: Wants to assess an organization's readiness for adopting agentic AI
@@ -16002,6 +16013,17 @@ knowledge-needs:
         is structured by having the Service Studio MCP agent read its data
         model, logic, and screens, so they can take over the module or plan
         changes to it.
+    - name: Change module
+      id: change-module
+      description: Wants to change an open O11 module through Service Studio
+        MCP write capabilities, so they can apply supported edits according to
+        the configured write-review setting.
+    - name: Advanced module reads
+      id: advanced-module-reads
+      description: Wants to inspect an open O11 module with custom structural
+        queries, validation checks, or raw representations when standard reads
+        do not cover the request, so they can investigate cross-cutting or
+        edge-case details.
     - name: Map module dependencies
       id: map-module-dependencies
       description: Wants to map the dependencies of an open O11 module and
@@ -18889,6 +18911,11 @@ knowledge-needs:
       description: Wants to analyze native crash reports and device logs for a
         mobile app, so they can identify the cause of a crash that browser
         inspection cannot explain.
+    - name: Shutdown records
+      id: shutdown-records
+      description: Wants to interpret an unexpected shutdown record from a
+        mobile app, including its limitations and the location of related
+        crash details, when the app stops unexpectedly while in use.
     - name: Diagnose mobile plugin issues
       id: diagnose-mobile-plugin-issues
       description: Wants to inspect native runtime logs and plugin
@@ -22209,6 +22236,12 @@ knowledge-needs:
       description: Wants to review individual Code Quality findings in the
         Findings tab of the Code Quality dashboard, so they can understand each
         issue before fixing it in ODC Studio.
+    - name: Fix code findings
+      id: fix-code-findings
+      description: Wants to fix a Code Quality finding by locating its source
+        element, opening it in the development environment, publishing the app,
+        and waiting for the next analysis, so that the finding is removed from
+        the next report when resolved.
     - name: Change finding status
       id: change-finding-status
       description: Wants to change a Code Quality finding's status by selecting
@@ -22254,6 +22287,12 @@ knowledge-needs:
       description: Wants to choose the appropriate test type for validating a specific OutSystems application
         behavior, so they can verify that behavior at the right level of the delivery
         lifecycle.
+    - name: Testing team roles
+      id: testing-team-roles
+      description: Wants to identify the testing responsibilities of delivery team roles, so they can coordinate quality activities and acceptance testing.
+    - name: Testing tool options
+      id: testing-tool-options
+      description: Wants to identify external tools and reusable components that support different types of testing in OutSystems, so they can select testing support that fits an application.
   - name: Quality planning
     id: quality-planning
     subtopics:
@@ -27754,6 +27793,11 @@ knowledge-needs:
         architects, and developers on modeling data for OutSystems business
         processes, so they can support platform adoption as their organization
         expands OutSystems use.
+    - name: Continuous team learning
+      id: continuous-team-learning
+      description: Wants to build a continuous learning practice for OutSystems
+        teams, using structured learning and peer collaboration, so that teams
+        develop skills and improve performance.
     - name: 14-day learning challenge
       id: 14-day-learning-challenge
       description: Wants to understand how the 14 Days of OutSystems challenge

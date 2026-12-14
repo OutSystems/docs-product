@@ -16,6 +16,8 @@ audience:
 outsystems-tools:
   - service studio
   - service center
+topic:
+  - module-version-error
 coverage-type:
   - unblock
 ---

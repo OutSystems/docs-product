@@ -14,6 +14,8 @@ audience:
   - Developer
 outsystems-tools:
   - service studio
+topic:
+  - fix-grid-units-error
 coverage-type:
   - unblock
 ---

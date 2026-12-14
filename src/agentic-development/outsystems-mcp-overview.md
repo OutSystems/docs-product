@@ -10,7 +10,7 @@ content-type:
 topic:
   - connect-mcp-host
   - mcp-terminology
-  - understand-mcp-data-flow
+  - understand-mcp-data-flow-o11
 app_type: reactive web apps
 platform-version: o11
 audience:

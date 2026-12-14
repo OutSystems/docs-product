@@ -16,6 +16,8 @@ outsystems-tools:
   - platform server
 coverage-type:
   - unblock
+topic:
+  - resolve-licensing-error
 ---
 
 # Licensing Error

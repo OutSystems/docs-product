@@ -16,6 +16,8 @@ outsystems-tools:
   - service studio
 coverage-type:
   - unblock
+topic:
+  - mobile-debug-errors
 ---
 
 # Mobile Debugger Related Errors

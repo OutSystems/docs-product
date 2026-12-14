@@ -17,6 +17,9 @@ outsystems-tools:
   - service studio
 coverage-type:
   - unblock
+topic:
+  - fix-invalid-data-type
+  - fix-rest-param-type
 ---
 
 # Invalid Data Type Error

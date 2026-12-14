@@ -18,6 +18,8 @@ outsystems-tools:
   - service studio
 coverage-type:
   - unblock
+topic:
+  - fix-invalid-soap-static-entity-usage
 ---
 
 # Invalid SOAP Static Entity Usage Error

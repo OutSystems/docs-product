@@ -6562,6 +6562,11 @@ knowledge-needs:
         Workflow editor, configuring it to run a service action without manual
         intervention when the workflow reaches that node, so that the process
         continues automatically.
+    - name: Automatic activity role
+      id: automatic-activity-role-odc
+      description: Wants to know what an Automatic activity does in an ODC
+        workflow, including that it executes a service action without user
+        interaction, so that they can recognize its role in the workflow.
     - name: Call agent from workflow (ODC)
       id: call-agent-from-workflow-odc
       description: Wants to add and configure an Agent activity in an ODC
@@ -6629,7 +6634,7 @@ knowledge-needs:
         a role that closes on another event, in ODC's Workflow editor, so that
         a person can complete a required task before the workflow continues.
     - name: Add wait activity
-      id: add-wait-activity
+      id: add-wait-activity-odc
       description: Wants to add and configure a Wait activity in a workflow,
         including its close event, conditions, and timeout, so the workflow
         pauses until the wait ends.
@@ -8780,6 +8785,11 @@ knowledge-needs:
         Process activity in OutSystems 11, so that the runtime creates a
         sub-process instance, pauses the parent until the sub-process terminates,
         and then resumes the parent flow.
+    - name: Add BPT wait activity
+      id: add-wait-activity-o11
+      description: Wants to add and configure a Wait activity in an OutSystems 11
+        BPT process, including its close condition and timeout, so that the
+        process pauses until the condition is met or the timeout expires.
     - name: Design process patterns
       id: design-process-patterns
       description: Wants to apply process design patterns when designing an
@@ -8924,7 +8934,7 @@ knowledge-needs:
         they know when instances suspend and when type-only changes keep
         them running.
     - name: Automatic activity overview
-      id: automatic-activity-overview
+      id: automatic-activity-overview-o11
       description: Wants to understand what an Automatic Activity is in
         OutSystems 11 BPT processes, including how it runs logic without
         human intervention, can start immediately or at a specific date and
@@ -16140,6 +16150,17 @@ knowledge-needs:
       description: Wants to build a context-aware OutSystems assistant that
         retrieves relevant information from a knowledge source to answer user
         questions, so that it can provide grounded responses.
+    - name: Configure grounding data
+      id: configure-grounding-data
+      description: Wants to configure grounding data for an ODC AI agent by
+        supplying relevant application or external data through supported
+        grounding sources, so that the agent receives context for its
+        responses.
+    - name: Optimize grounding data
+      id: optimize-grounding-data
+      description: Wants to optimize grounding data for an ODC AI agent by
+        providing factual, concise, and current information, so that the agent
+        produces accurate and efficient responses.
     - name: Semantic text matching
       id: semantic-text-matching
       description: Wants to replace regex-based text matching with semantic
@@ -16231,6 +16252,11 @@ knowledge-needs:
       description: Wants to configure the Timeout in Seconds property on a
         synchronous Call Agent node in an ODC app, so the app gives a slow agent
         enough time to respond without exceeding the request's limits.
+    - name: Limit agent response
+      id: limit-agent-response
+      description: Wants to keep an AI agent's response within a consuming app's
+        text storage limit, so that the app avoids text-length failures when
+        saving the response.
     - name: Handle agent call results
       id: handle-agent-call-results
       description: Wants to choose and configure the Call Agent execution mode

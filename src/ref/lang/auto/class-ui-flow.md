@@ -3,6 +3,8 @@ summary: OutSystems 11 (O11) introduces UI Flows to logically group screens with
 helpids: 4034
 locale: en-us
 guid: c6a9d058-311b-4564-8685-cd992ed4563f
+topic:
+  - ui-flow-properties
 app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma:

@@ -16,6 +16,8 @@ outsystems-tools:
   - service studio
 coverage-type:
   - unblock
+topic:
+  - required-input-parameter
 ---
 
 # Required Input Parameter Error

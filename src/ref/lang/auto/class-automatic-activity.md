@@ -16,6 +16,10 @@ outsystems-tools:
   - service center
 coverage-type:
   - remember
+topic:
+  - automatic-activity-errors
+  - automatic-activity-overview-o11
+  - automatic-activity-scope
 ---
 
 # Automatic Activity

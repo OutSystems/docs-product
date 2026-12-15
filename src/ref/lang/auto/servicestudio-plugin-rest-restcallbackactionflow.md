@@ -12,6 +12,8 @@ audience:
   - Front-end developer
 outsystems-tools:
   - service studio
+topic:
+  - customize-rest-callbacks
 coverage-type:
   - remember
 ---

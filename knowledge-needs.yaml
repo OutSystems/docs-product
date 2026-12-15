@@ -19489,6 +19489,10 @@ knowledge-needs:
       description: Wants to determine when to use app extensibility configuration JSON instead
         of Mobile tab settings, so that mobile app options unavailable in the Mobile tab
         can be configured.
+    - name: Plugin config overview
+      id: plugin-config-overview
+      description: Wants to determine which extensibility configuration sections to use
+        when wrapping a mobile plugin, so that the plugin has the required configuration.
     - name: Accessible domains
       id: accessible-domains
       description: 'Wants to configure the `access` extensibility configuration entry for a

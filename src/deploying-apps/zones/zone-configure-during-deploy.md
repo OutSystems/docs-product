@@ -14,6 +14,7 @@ outsystems-tools:
   - lifetime
 coverage-type:
   - understand
+  - apply
 topic:
   - configure-deployment-zone
 ---

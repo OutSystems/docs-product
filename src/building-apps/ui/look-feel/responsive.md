@@ -19,6 +19,7 @@ outsystems-tools:
   - service studio
 coverage-type:
   - remember
+  - understand
   - apply
 topic:
   - adaptive-ui-patterns

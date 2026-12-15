@@ -68,14 +68,15 @@ The following table lists the minimum plugin versions for O11 apps.
 | [Analytics (Firebase)](https://www.outsystems.com/forge/component-versions/10704) | 2.4.3 |
 | [Barcode](https://www.outsystems.com/forge/component-versions/1403) | 6.1.3 |
 | [Camera](https://www.outsystems.com/forge/component-versions/1390) | 8.0.4 |
-| [Ciphered Local Storage](https://www.outsystems.com/forge/component-versions/1500) | 3.3.1 |
-| [Cloud Messaging (Firebase)](https://www.outsystems.com/forge/component-versions/12174) | 4.4.9 |
-| [Crash Reporting (Firebase)](https://www.outsystems.com/forge/component-versions/10705) | 2.2.4 |
-| [Health & Fitness](https://www.outsystems.com/forge/component-versions/11715) | 3.0.3 |
-| [Key Store](https://www.outsystems.com/forge/component-versions/1550) | 2.5.1 |
+| [Ciphered Local Storage](https://www.outsystems.com/forge/component-versions/1500) | 3.3.3 |
+| [Cloud Messaging (Firebase)](https://www.outsystems.com/forge/component-versions/12174) | 4.4.11 |
+| [Crash Reporting (Firebase)](https://www.outsystems.com/forge/component-versions/10705) | 2.2.5 |
+| [Health & Fitness](https://www.outsystems.com/forge/component-versions/11715) | 3.0.4 |
+| [InAppBrowser](https://www.outsystems.com/forge/component-versions/1558) | 4.1.1 |
+| [Key Store](https://www.outsystems.com/forge/component-versions/1550) | 2.5.3 |
 | [Location](https://www.outsystems.com/forge/component-overview/1395/location-plugin) | 6.2.3 |
 | [OneSignal](https://www.outsystems.com/forge/component-versions/2119) | 3.8.3 |
-| [Payments](https://www.outsystems.com/forge/component-versions/13678) | 1.2.9 |
+| [Payments](https://www.outsystems.com/forge/component-versions/13678) | 1.2.10 |
 | [Performance Monitoring (Firebase)](https://www.outsystems.com/forge/component-versions/10706) | 2.2.2 |
 | [Touch ID](https://www.outsystems.com/forge/component-versions/1431) | 3.5.1 |
 

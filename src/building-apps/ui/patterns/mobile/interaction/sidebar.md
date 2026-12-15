@@ -1,6 +1,7 @@
 ---
 tags:
   - Accessibility
+  - Front-End
   - Mobile app
   - OutSystems UI
   - UI

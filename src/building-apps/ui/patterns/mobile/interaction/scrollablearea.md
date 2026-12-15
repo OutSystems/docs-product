@@ -2,6 +2,8 @@
 tags:
   - Accessibility
   - Mobile app
+  - OutSystems UI
+  - UI
   - UI Patterns
   - Widgets
 summary: Scrollable Area pattern in OutSystems 11 (O11) lets you add a scrollable content block with orientation, size, and scrollbar type options.

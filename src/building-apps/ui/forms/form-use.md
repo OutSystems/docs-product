@@ -2,6 +2,11 @@
 summary: Form widget in OutSystems 11 (O11) groups input widgets for Reactive Web, Mobile, and Traditional Web apps to store data in database records.
 tags:
   - Forms
+  - Mobile app
+  - Screens
+  - Traditional Web
+  - UI
+  - Web
   - Widgets
 locale: en-us
 guid: f204ca02-f2d1-4783-bc88-90934bc968b9

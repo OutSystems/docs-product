@@ -7,7 +7,14 @@ platform-version: o11
 figma:
 coverage-type:
   - remember
-tags: keystore plugin, error handling, client actions, outsystems 11, mobile apps
+tags:
+  - Android
+  - Authentication
+  - iOS
+  - Mobile app
+  - Native App
+  - Plugins
+  - Security
 audience:
   - Developer
 outsystems-tools:

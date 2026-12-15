@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1372" height="640" viewBox="0 0 1372 640">
+<g id="grid">
+<line x1="30" y1="210" x2="1342" y2="210" stroke="#D9D9D9" stroke-width="1.5"/>
+<line x1="30" y1="412" x2="1342" y2="412" stroke="#D9D9D9" stroke-width="1.5"/>
+<line x1="748" y1="88" x2="748" y2="600" stroke="#979CA2" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="1154" y1="88" x2="1154" y2="600" stroke="#979CA2" stroke-width="1.5" stroke-dasharray="6 6"/>
+</g>
+<g id="lanes">
+<g id="lane-1-Administrator">
+<rect x="30" y="100" width="150" height="104" rx="6" fill="#686E76"/>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="105" y="146.6">Administrator</tspan></text>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="14" font-weight="400" fill="#FFFFFF" text-anchor="middle"><tspan x="105" y="168.4">ODC Portal</tspan></text>
+</g>
+<g id="lane-2-ODC-platform">
+<rect x="30" y="216" width="150" height="190" rx="6" fill="#686E76"/>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="105" y="316.6">ODC platform</tspan></text>
+</g>
+<g id="lane-3-Developer">
+<rect x="30" y="418" width="150" height="182" rx="6" fill="#686E76"/>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle"><tspan x="105" y="503.6">Developer</tspan></text>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="14" font-weight="400" fill="#FFFFFF" text-anchor="middle"><tspan x="105" y="525.4">ODC Studio</tspan></text>
+</g>
+</g>
+<g id="phases">
+<g id="phase-1-Make-content-searchable">
+<circle cx="220" cy="56" r="14" fill="#F22800"/>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="220" y="61.25">1</tspan></text>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="17" font-weight="600" fill="#0A141E" text-anchor="start"><tspan x="244" y="61.95">Make content searchable</tspan></text>
+</g>
+<g id="phase-2-Add-search-to-your-app">
+<circle cx="812" cy="56" r="14" fill="#F22800"/>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="812" y="61.25">2</tspan></text>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="17" font-weight="600" fill="#0A141E" text-anchor="start"><tspan x="836" y="61.95">Add search to your app</tspan></text>
+</g>
+<g id="phase-3-Test-the-search">
+<circle cx="1188" cy="56" r="14" fill="#F22800"/>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="1188" y="61.25">3</tspan></text>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="17" font-weight="600" fill="#0A141E" text-anchor="start"><tspan x="1212" y="61.95">Test the search</tspan></text>
+</g>
+</g>
+<g id="edges">
+<g id="edge-1-create_kb-to-upload"><path d="M356,160 L382,160" fill="none" stroke="#686E76" stroke-width="1.6" stroke-linejoin="round"/><path d="M392,160 L382,165 L382,155 Z" fill="#686E76"/></g>
+<g id="edge-2-create_kb-to-generate"><path d="M281,190 L281,222" fill="none" stroke="#686E76" stroke-width="1.6" stroke-linejoin="round"/><path d="M281,232 L276,222 L286,222 Z" fill="#686E76"/></g>
+<g id="edge-3-upload-to-index_files"><path d="M542,160 L653,160 L653,222" fill="none" stroke="#686E76" stroke-width="1.6" stroke-linejoin="round"/><path d="M653,232 L648,222 L658,222 Z" fill="#686E76"/></g>
+<g id="edge-4-generate-to-add_action"><path d="M281,292 L281,313 L773,313 L773,460 L788,460" fill="none" stroke="#686E76" stroke-width="1.6" stroke-linejoin="round"/><path d="M798,460 L788,465 L788,455 Z" fill="#686E76"/></g>
+<g id="edge-5-select-to-publish"><path d="M356,550 L382,550" fill="none" stroke="#686E76" stroke-width="1.6" stroke-linejoin="round"/><path d="M392,550 L382,555 L382,545 Z" fill="#686E76"/></g>
+<g id="edge-6-publish-to-index_records"><path d="M467,520 L467,366 L568,366" fill="none" stroke="#686E76" stroke-width="1.6" stroke-linejoin="round"/><path d="M578,366 L568,371 L568,361 Z" fill="#686E76"/></g>
+<g id="edge-7-publish-to-add_node"><path d="M542,550 L788,550" fill="none" stroke="#686E76" stroke-width="1.6" stroke-linejoin="round"/><path d="M798,550 L788,555 L788,545 Z" fill="#686E76"/></g>
+<g id="edge-8-add_node-to-use"><path d="M948,550 L966,550 L966,505 L974,505" fill="none" stroke="#686E76" stroke-width="1.6" stroke-linejoin="round"/><path d="M984,505 L974,510 L974,500 Z" fill="#686E76"/></g>
+<g id="edge-9-add_action-to-use"><path d="M948,460 L966,460 L966,505 L974,505" fill="none" stroke="#686E76" stroke-width="1.6" stroke-linejoin="round"/><path d="M984,505 L974,510 L974,500 Z" fill="#686E76"/></g>
+<g id="edge-10-use-to-run"><path d="M1134,505 L1164,505" fill="none" stroke="#686E76" stroke-width="1.6" stroke-linejoin="round"/><path d="M1174,505 L1164,510 L1164,500 Z" fill="#686E76"/></g>
+<g id="edge-11-run-to-results"><path d="M1249,475 L1249,353" fill="none" stroke="#686E76" stroke-width="1.6" stroke-linejoin="round"/><path d="M1249,343 L1254,353 L1244,353 Z" fill="#686E76"/></g>
+</g>
+<g id="cards">
+<g id="card-create_kb">
+<rect x="206" y="130" width="150" height="60" rx="8" fill="#F5F6FA" stroke="#D9D9D9" stroke-width="1"/>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="15" font-weight="400" fill="#0A141E" text-anchor="middle"><tspan x="281" y="155.75">Create a</tspan><tspan x="281" y="174.75">knowledge base</tspan></text>
+</g>
+<g id="card-upload">
+<rect x="392" y="130" width="150" height="60" rx="8" fill="#F5F6FA" stroke="#D9D9D9" stroke-width="1"/>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="15" font-weight="400" fill="#0A141E" text-anchor="middle"><tspan x="467" y="165.25">Upload files</tspan></text>
+</g>
+<g id="card-generate">
+<rect x="206" y="232" width="150" height="60" rx="8" fill="#F5F6FA" stroke="#D9D9D9" stroke-width="1"/>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="15" font-weight="400" fill="#0A141E" text-anchor="middle"><tspan x="281" y="257.75">Generate the</tspan><tspan x="281" y="276.75">search action</tspan></text>
+</g>
+<g id="card-index_files">
+<rect x="578" y="232" width="150" height="60" rx="8" fill="#F5F6FA" stroke="#D9D9D9" stroke-width="1"/>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="15" font-weight="400" fill="#0A141E" text-anchor="middle"><tspan x="653" y="257.75">Index the</tspan><tspan x="653" y="276.75">uploaded files</tspan></text>
+</g>
+<g id="card-index_records">
+<rect x="578" y="336" width="150" height="60" rx="8" fill="#F5F6FA" stroke="#D9D9D9" stroke-width="1"/>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="15" font-weight="400" fill="#0A141E" text-anchor="middle"><tspan x="653" y="361.75">Index the</tspan><tspan x="653" y="380.75">entity records</tspan></text>
+</g>
+<g id="card-add_action">
+<rect x="798" y="430" width="150" height="60" rx="8" fill="#F5F6FA" stroke="#D9D9D9" stroke-width="1"/>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="15" font-weight="400" fill="#0A141E" text-anchor="middle"><tspan x="873" y="455.75">Add the</tspan><tspan x="873" y="474.75">SearchKB action</tspan></text>
+</g>
+<g id="card-select">
+<rect x="206" y="520" width="150" height="60" rx="8" fill="#F5F6FA" stroke="#D9D9D9" stroke-width="1"/>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="15" font-weight="400" fill="#0A141E" text-anchor="middle"><tspan x="281" y="545.75">Select searchable</tspan><tspan x="281" y="564.75">attributes</tspan></text>
+</g>
+<g id="card-publish">
+<rect x="392" y="520" width="150" height="60" rx="8" fill="#F5F6FA" stroke="#D9D9D9" stroke-width="1"/>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="15" font-weight="400" fill="#0A141E" text-anchor="middle"><tspan x="467" y="555.25">Publish the app</tspan></text>
+</g>
+<g id="card-add_node">
+<rect x="798" y="520" width="150" height="60" rx="8" fill="#F5F6FA" stroke="#D9D9D9" stroke-width="1"/>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="15" font-weight="400" fill="#0A141E" text-anchor="middle"><tspan x="873" y="545.75">Add the Semantic</tspan><tspan x="873" y="564.75">Search node</tspan></text>
+</g>
+<g id="card-use">
+<rect x="984" y="475" width="150" height="60" rx="8" fill="#F5F6FA" stroke="#D9D9D9" stroke-width="1"/>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="15" font-weight="400" fill="#0A141E" text-anchor="middle"><tspan x="1059" y="510.25">Use the results</tspan></text>
+</g>
+<g id="card-run">
+<rect x="1174" y="475" width="150" height="60" rx="8" fill="#F5F6FA" stroke="#D9D9D9" stroke-width="1"/>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="15" font-weight="400" fill="#0A141E" text-anchor="middle"><tspan x="1249" y="500.75">Publish and</tspan><tspan x="1249" y="519.75">run a search</tspan></text>
+</g>
+<g id="card-results">
+<rect x="1174" y="283" width="150" height="60" rx="8" fill="#F5F6FA" stroke="#D9D9D9" stroke-width="1"/>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="15" font-weight="400" fill="#0A141E" text-anchor="middle"><tspan x="1249" y="308.75">Return ranked</tspan><tspan x="1249" y="327.75">results</tspan></text>
+</g>
+</g>
+<g id="captions">
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="13" font-weight="400" fill="#686E76" text-anchor="start"><tspan x="206" y="122.55">Knowledge base</tspan></text>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="13" font-weight="400" fill="#686E76" text-anchor="start"><tspan x="206" y="510.55">Text or File attributes</tspan></text>
+<text font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif" font-size="13" font-weight="400" fill="#686E76" text-anchor="middle"><tspan x="1249" y="560.55">After indexing finishes</tspan></text>
+</g>
+</svg>

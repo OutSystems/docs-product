@@ -6627,6 +6627,12 @@ knowledge-needs:
       id: human-activity-sla
       description: Wants to configure an SLA for a human activity in an ODC
         workflow so the task must complete within a defined timeframe.
+    - name: Handle activity timeout
+      id: handle-activity-timeout
+      description: Wants to route an ODC workflow based on whether a human or
+        wait activity closed because of a timeout, using its expiration status,
+        so the workflow handles timeout-specific outcomes without referencing
+        unavailable close-event inputs.
     - name: Pause for manual review
       id: pause-for-manual-review
       description: Wants to pause a workflow with a Wait activity until a
@@ -19160,6 +19166,64 @@ knowledge-needs:
       id: cloud-messaging-limitations
       description: Wants to identify the known Firebase Cloud Messaging plugin limitations,
         so they can avoid unsupported configurations.
+    - name: FCM registration error
+      id: fcm-registration-error
+      description: Wants to resolve the OS-PLUG-FCMS-0001 "Couldn't register your device." error caused by the Firebase Cloud Messaging plugin failing to register a device, by checking the Firebase configuration, platform setup, network connectivity, and iOS APNs credentials, so that the device can register to receive push notifications.
+    - name: FCM permission error
+      id: fcm-permission-error
+      description: Wants to resolve the OS-PLUG-FCMS-0002 "Couldn't register your device due to lack of permissions." error caused by the Firebase Cloud Messaging plugin failing to request notification permission on iOS, by retrying the registration and opening a support case if the problem persists, so that the device can register to receive push notifications.
+    - name: FCM permission denied
+      id: fcm-permission-denied
+      description: Wants to resolve the OS-PLUG-FCMS-0012 error caused by the user denying notification permission when RegisterDevice requests it on iOS or Android, by explaining why permission was denied and guiding the user to enable notifications in device settings, so that the device can register and receive notifications.
+    - name: Local notification error
+      id: local-notification-error
+      description: Wants to resolve the OS-PLUG-FCMS-0014 "Couldn't send notification." error caused by the Firebase Cloud Messaging plugin failing to send a local notification when SendLocalNotification runs, by validating the action inputs and notification permission, so that the local notification is displayed.
+    - name: FCM pending cleanup error
+      id: fcm-pending-cleanup-error
+      description: Wants to resolve the OS-PLUG-FCMS-0015 "Couldn't delete notification." error caused by GetPendingNotifications failing to remove pending silent notifications from the local database on iOS, by retrying the action with ClearFromDatabase set to False and opening a support case if the problem persists.
+    - name: FCM pending fetch error
+      id: fcm-pending-fetch-error
+      description: Wants to resolve the OS-PLUG-FCMS-0016 "Couldn't fetch silent notifications." error caused by the Firebase Cloud Messaging plugin failing to read pending silent notifications from the local database when GetPendingNotifications runs, by retrying the action and opening a support case if the problem persists.
+    - name: FCM iOS delivery metrics error
+      id: fcm-platform-action-ios-error
+      description: Wants to resolve the OS-PLUG-FCMS-0017 error when
+        SetDeliveryMetricsExportToBigQuery fails on iOS by setting its Enable
+        parameter to a Boolean value before calling the action, so that
+        delivery metrics export can be configured successfully.
+    - name: FCM Android clear notifications error
+      id: fcm-platform-action-android-error
+      description: Wants to resolve the OS-PLUG-FCMS-0017 error when
+        ClearNotifications fails on Android by retrying the action, so that
+        notifications are cleared from the device.
+    - name: FCM badge availability
+      id: fcm-badge-availability
+      description: Wants to resolve the OS-PLUG-FCMS-0019 "Couldn't get badge because it's not available on Android." error caused by GetBadgeNumber running on an unsupported platform, by checking the device platform and calling the action only on iOS, so the badge number is retrieved where supported.
+    - name: FCM badge availability
+      id: fcm-set-badge-android
+      description: Wants to resolve the OS-PLUG-FCMS-0018 error caused by
+        SetBadgeNumber being unavailable on Android, by calling SetBadgeNumber
+        only on iOS and using the BadgeNumber input of SendLocalNotification on
+        Android, so that the app sets badge numbers on supported platforms.
+    - name: Badge number error
+      id: fcm-set-badge-ios
+      description: Wants to resolve the OS-PLUG-FCMS-0009 error by setting
+        BadgeNumber to a valid integer before calling SetBadgeNumber on iOS, so
+        that the app icon badge number updates successfully.
+    - name: FCM unregister error
+      id: fcm-unregister-device-error
+      description: Wants to resolve the OS-PLUG-FCMS-0003 "Couldn't unregister your device." error caused by the Firebase Cloud Messaging plugin failing to unregister a device, by restoring network connectivity and retrying the UnregisterDevice action, so that the device is removed from Firebase Cloud Messaging and stops receiving push notifications.
+    - name: FCM token deletion error
+      id: fcm-token-deletion-error
+      description: Wants to resolve the OS-PLUG-FCMS-0004 "Couldn't unregister your device due to an error while deleting the token." error caused by the Firebase Cloud Messaging plugin failing to delete the device's registration token during unregistration, by restoring network connectivity and retrying the UnregisterDevice action, so that the device is unregistered.
+    - name: FCM obtain token error
+      id: fcm-obtain-token-error
+      description: Wants to resolve the OS-PLUG-FCMS-0007 "Couldn't obtain token." error caused by the Firebase Cloud Messaging plugin failing to obtain a device registration token when GetToken or GetAPNsToken runs, by checking Firebase configuration, platform setup, network connectivity, and iOS APNs credentials, so that the app can obtain the token needed for push notifications.
+    - name: FCM topic subscription error
+      id: fcm-subscribe-topic-error
+      description: Wants to resolve the OS-PLUG-FCMS-0005 "Couldn't subscribe to topic." error caused by the Firebase Cloud Messaging plugin failing to subscribe a device to a topic, by validating the topic name and restoring network connectivity, so that the device can subscribe and receive notifications.
+    - name: FCM unsubscribe error
+      id: fcm-unsubscribe-topic-error
+      description: Wants to resolve the OS-PLUG-FCMS-0006 "Couldn't unsubscribe from topic." error caused by the Firebase Cloud Messaging plugin failing to unsubscribe a device from a topic, by validating the topic name and restoring network connectivity, so that the device stops receiving notifications from the topic.
   - name: App distribution
     id: app-distribution
     subtopics:

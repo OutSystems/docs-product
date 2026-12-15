@@ -3,7 +3,7 @@ tags:
   - Mobile app
   - UI
   - UI Patterns
-summary: Explore mobile and reactive UI patterns in OutSystems 11 (O11) for enhanced app development.
+summary: OutSystems 11 (O11) mobile and reactive UI patterns provide reusable components for common app use cases.
 locale: en-us
 guid: c186083b-0936-47cb-804d-3e5fcad431a0
 app_type: mobile apps, reactive web apps

@@ -1,5 +1,5 @@
 ---
-summary: Explore the KeyStore Plugin functionalities in OutSystems 11 (O11), including client actions, and error handling.
+summary: OutSystems 11 (O11) KeyStore plugin reference covers CheckKeyStorePlugin, secure key-value storage actions, and platform-specific error codes.
 locale: en-us
 guid: 962724cd-01a8-4655-b8bf-9a0147387e77
 app_type: mobile apps

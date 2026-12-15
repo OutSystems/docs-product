@@ -5,7 +5,7 @@ tags:
   - REST
   - Traditional Web
   - UI Patterns
-summary: "OutSystems Data Grid Web setup for O11: build REST endpoints, enable cell editing, and implement server-side validation with JSONResponse in traditional web apps."
+summary: OutSystems Data Grid Web in OutSystems 11 (O11) lets you build REST-backed grids with editing, saving, and server-side validation.
 guid: 80b3e393-53fa-40e3-b457-4cd8cc78fd71
 locale: en-us
 app_type: traditional web apps

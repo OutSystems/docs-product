@@ -1,5 +1,5 @@
 ---
-summary: Explore how modifying parameters in OutSystems 11 (O11) impacts the execution of process instances.
+summary: OutSystems 11 (O11) process parameter changes suspend instances when automatic conversion isn't supported for output or input/output types.
 locale: en-us
 guid: b41e47d0-4d8d-4c37-84fb-b49af5783548
 app_type: traditional web apps, mobile apps, reactive web apps

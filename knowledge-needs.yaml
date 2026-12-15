@@ -3817,6 +3817,12 @@ knowledge-needs:
       AbortTransaction, and how exceptions affect rollback, so they can control
       transaction outcome correctly.
     subtopics:
+    - name: Request transaction scope
+      id: request-transaction-scope
+      description: Wants to know which server-side operations share a request transaction and which run in separate transactions, so they can predict which database changes are affected by a commit or rollback.
+    - name: Abort transaction behavior
+      id: abort-transaction-behavior
+      description: Wants to know how AbortTransaction and the Abort Transaction property affect uncommitted database changes, so they can control which changes remain after an exception or an explicit rollback.
     - name: Write a record in a parallel transaction
       id: write-record-parallel-transaction
       description: Wants to write a record in a parallel transaction when an app needs an
@@ -4289,6 +4295,9 @@ knowledge-needs:
     - name: Access external data
       id: access-external-data
       description: Wants to understand the main ways to get external data into an OutSystems 11 app, including external databases, systems of record, Excel imports, and custom integrations, so they can choose the right approach and use the data in the app.
+    - name: Graph data integration
+      id: graph-data-integration
+      description: Wants to integrate a graph database with an OutSystems application, so they can use connected data and graph-based analytics when building applications that need relationship-focused analysis.
     - name: MongoDB collection formats
       id: mongodb-collection-formats
       description: Wants to work with MongoDB documents stored in Structure Format or JSON Format by adding, fetching, and listing records, and by serializing or deserializing JSON when the collection stores JSON documents, so they can use the right workflow for each collection format.
@@ -4638,6 +4647,11 @@ knowledge-needs:
         environment or a Platform Server version requirement error in
         LifeTime, so they can fix the connection or version issue and
         continue exposing O11 entities to ODC.
+    - name: Cloud analytics
+      id: cloud-analytics
+      description: Wants to understand how OutSystems applications combine
+        data from cloud services and external analytics platforms, so they can
+        plan an enterprise analytics solution.
     - name: Add SMS communication
       id: add-sms-communication
       description: Wants to integrate an external SMS service into a remote
@@ -5938,6 +5952,12 @@ knowledge-needs:
         REST API based on whether callers are applications, users via an app,
         or users directly, so that authentication matches the caller identity
         model.
+    - name: OAuth on-behalf-of flow
+      id: oauth-on-behalf-of-flow
+      description: Wants to configure delegated OAuth authentication that
+        forwards a signed-in user's identity to downstream APIs through layered
+        services, so each API receives the user's delegated access rather than
+        only the calling service's identity.
     - name: Validate JWT in OnAuthentication
       id: validate-jwt-onauthentication
       description: Wants to implement token validation in an ODC exposed REST
@@ -7758,6 +7778,11 @@ knowledge-needs:
         inherit common CSS, override base styles when needed, and reuse the same
         visual foundation across apps, so that related apps share a consistent
         look and feel.
+    - name: Recursive theme hierarchy
+      id: recursive-theme-hierarchy
+      description: Wants to resolve a recursive theme hierarchy error by removing
+        circular dependencies between themes, so the module's themes no longer
+        reference each other as base themes.
     - name: Theme libraries
       id: theme-libraries
       description: Wants to use a theme library to centralize and reuse themes,
@@ -8368,6 +8393,9 @@ knowledge-needs:
         the method to a different HTTP method or removing the body input
         parameter, so that the REST API method compiles and publishes
         successfully.'
+    - name: Required input parameter
+      id: required-input-parameter
+      description: Wants to fix the Required Input Parameter error in a REST API method by setting a single input parameter with Send In set to Body or changing the request format, so the method configuration validates.
     - name: Fix multipart invalid HTTP method
       id: fix-multipart-invalid-http-method
       description: 'Wants to fix the "Invalid HTTP Method" error for a
@@ -16817,6 +16845,9 @@ knowledge-needs:
     - name: Implement semantic search
       id: implement-semantic-search
       description: Wants to implement semantic search in ODC by marking entity attributes as searchable and adding a Semantic Search element to a server action flow, so that the app can retrieve results ranked by meaning rather than exact keywords.
+    - name: Native vector storage
+      id: native-vector-storage
+      description: Wants to build a vector store with native application data entities by storing embeddings and implementing similarity search, so they can support semantic retrieval without relying on an external vector database.
     - name: Configure text attributes
       id: configure-text-attributes
       description: Wants to configure entity text attributes for semantic search in ODC by selecting searchable attributes and chunk methods, so the app retrieves relevant passages from entity records.
@@ -19178,6 +19209,9 @@ knowledge-needs:
     - name: Local notification error
       id: local-notification-error
       description: Wants to resolve the OS-PLUG-FCMS-0014 "Couldn't send notification." error caused by the Firebase Cloud Messaging plugin failing to send a local notification when SendLocalNotification runs, by validating the action inputs and notification permission, so that the local notification is displayed.
+    - name: FCM empty title error
+      id: fcm-empty-title-error
+      description: Wants to resolve the OS-PLUG-FCMS-0022 error caused by SendLocalNotification receiving an empty NotificationTitle on Android, by passing a non-empty title, so that the local notification is displayed.
     - name: FCM pending cleanup error
       id: fcm-pending-cleanup-error
       description: Wants to resolve the OS-PLUG-FCMS-0015 "Couldn't delete notification." error caused by GetPendingNotifications failing to remove pending silent notifications from the local database on iOS, by retrying the action with ClearFromDatabase set to False and opening a support case if the problem persists.
@@ -19198,12 +19232,21 @@ knowledge-needs:
     - name: FCM badge availability
       id: fcm-badge-availability
       description: Wants to resolve the OS-PLUG-FCMS-0019 "Couldn't get badge because it's not available on Android." error caused by GetBadgeNumber running on an unsupported platform, by checking the device platform and calling the action only on iOS, so the badge number is retrieved where supported.
+    - name: FCM badge read error
+      id: fcm-badge-read-error
+      description: Wants to resolve the OS-PLUG-FCMS-0023 "Couldn't get badge number." error caused by GetBadgeNumber failing to read the current app icon badge number on iOS, by retrying the action and opening a support case if the problem persists, so that the app can retrieve the badge number.
+    - name: APNs token availability
+      id: apns-token-availability
+      description: Wants to resolve the OS-PLUG-FCMS-0021 "This method is only available on iOS." error caused by GetAPNsToken running on Android, by checking the device platform and calling the action only on iOS, so that the app obtains an APNs token where supported.
     - name: FCM badge availability
       id: fcm-set-badge-android
       description: Wants to resolve the OS-PLUG-FCMS-0018 error caused by
         SetBadgeNumber being unavailable on Android, by calling SetBadgeNumber
         only on iOS and using the BadgeNumber input of SendLocalNotification on
         Android, so that the app sets badge numbers on supported platforms.
+    - name: FCM negative badge error
+      id: fcm-negative-badge-number
+      description: Wants to resolve the OS-PLUG-FCMS-0020 "Couldn't send notification because the badge number can't be negative." error caused by passing a negative BadgeNumber to SendLocalNotification on Android, by passing a BadgeNumber of 0 or greater, so that the local notification is displayed.
     - name: Badge number error
       id: fcm-set-badge-ios
       description: Wants to resolve the OS-PLUG-FCMS-0009 error by setting

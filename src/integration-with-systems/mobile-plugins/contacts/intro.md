@@ -1,9 +1,12 @@
 ---
-summary: 'Contacts Plugin for OutSystems 11 (O11) mobile apps: add, find, pick, and remove device contacts using Service Studio client actions.'
+summary: 'Contacts plugin for OutSystems 11 (O11) mobile apps: add, find, pick, and remove device contacts using Service Studio client actions.'
 tags:
+  - Android
   - iOS
   - Mobile app
+  - Native App
   - Plugins
+  - Settings
 locale: en-us
 guid: 777b0874-e06c-4ff3-8d62-a973e1866f9f
 app_type: mobile apps
@@ -25,119 +28,182 @@ topic:
 
 # Contacts plugin
 
-Use the contacts plugin to enable an app to access the contact list of a user's device.
+Use the Contacts plugin to enable an app to access the contact list of a user's device.
 
 <div class="info" markdown="1">
 
-Refer to [Use mobile plugins](../intro.md#adding-plugins) to learn how to install and reference a plugin in your OutSystems apps.
+To install and reference a plugin in your OutSystems apps, refer to [Adding plugins](../intro.md#adding-plugins).
 
 </div>
 
-## Add necessary permission (property list keys) for contact access (iOS only)
+## Android permissions and Google Play requirements {#android-permissions}
 
-To use the contacts plugin on iOS, provide the description for the property list key: **NSContactsUsageDescription**.
+By default, the plugin declares the `READ_CONTACTS` and `WRITE_CONTACTS` permissions in the manifest of your Android app.
 
-Set the iOS permission in your app's extensibility configurations file, as follows:
+Google Play restricts the `READ_CONTACTS` permission for apps that target Android 17 (API level 37) or higher, such as apps built with Mobile Apps Build Service (MABS) 13. An app that requests the permission must submit a Play Console declaration that explains why the Android Contact Picker isn't enough. For more information, refer to [Permissions and APIs that Access Sensitive Information](https://support.google.com/googleplay/android-developer/answer/16909972#contacts-permissions) in the Play Console Help.
 
-(Recommended) Using the universal extensibility configurations schema:
+If your app only needs the user to pick a phone number, email address, or postal address, use the **PickContactField** action and remove the permissions from your app. If your app needs other contact data, keep the permissions and submit the declaration. For more information about the action, refer to [Pick a contact field](#pick-contact-field).
 
-```json
-{
-  "appConfigurations": {
-    "permissions": {
-      "ios": {
-        "NSContactsUsageDescription": "We access your contacts to create or search them."
-      }
+### Configure the Android permissions {#configure-permissions}
+
+From plugin version 5.1.0, use the `CONTACTS_PERMISSION_TYPE` Android preference to choose the contacts permissions that your app declares in its Android manifest.
+
+The following table shows the values of the preference and their effect:
+
+| Value                 | `READ_CONTACTS` | `WRITE_CONTACTS` | Actions that work                                                                                                                                         |
+| :-------------------- | :-------------- | :--------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `ReadWrite` (default) | Declared        | Declared         | All actions.                                                                                                                                              |
+| `Read`                | Declared        | Not declared     | All actions except **AddToContacts** and **RemoveFromContacts**, which return an error.                                                                   |
+| `None`                | Not declared    | Not declared     | **PickContactField** works. **AddToContacts**, **FindContact**, **PickContact**, and **RemoveFromContacts** return an error.                              |
+
+The values are case-sensitive. If you don't set `CONTACTS_PERMISSION_TYPE`, or you set an unrecognized value, the app declares both permissions.
+
+To remove the contacts permissions from your Android app, do the following:
+
+1. Update the Contacts plugin in your app to version 5.1.0 or later.
+1. Make sure that the app doesn't use the **AddToContacts**, **FindContact**, **PickContact**, and **RemoveFromContacts** actions.
+1. Add the `CONTACTS_PERMISSION_TYPE` Android preference to your app's extensibility configurations file, as follows:
+
+    ```json
+    {
+        "preferences": {
+            "android": [
+                {
+                    "name": "CONTACTS_PERMISSION_TYPE",
+                    "value": "None"
+                }
+            ]
+        }
     }
-  }
-}
-```
+    ```
 
-Using the Cordova-based extensibility configurations schema (for MABS versions lower than 12):
+1. Rebuild the native app.
+
+## Add the iOS permission for contact access {#ios-permission}
+
+To use the Contacts plugin on iOS, provide a description for the `NSContactsUsageDescription` property list key.
+
+Set the iOS permission in your app's extensibility configurations file. OutSystems recommends the universal extensibility configurations schema:
 
 ```json
 {
-  "preferences": {
-    "ios": [
-      {
-        "name": "NSContactsUsageDescription",
-        "value": "We access your contacts to create or search them."
-      }
-    ]
-  }
+    "appConfigurations": {
+        "permissions": {
+            "ios": {
+                "NSContactsUsageDescription": "We access your contacts to create or search them."
+            }
+        }
+    }
 }
 ```
 
-If you don't explicitly set these descriptions, default values are used (the same shown in the example).
+For MABS versions earlier than 12, use the Cordova-based extensibility configurations schema:
 
-## Using the plugin
+```json
+{
+    "preferences": {
+        "ios": [
+            {
+                "name": "NSContactsUsageDescription",
+                "value": "We access your contacts to create or search them."
+            }
+        ]
+    }
+}
+```
 
-To use the contacts plugin actions:
+If you don't set these descriptions, the plugin uses the default value shown in the examples.
+
+## Use the plugin actions {#use-plugin}
+
+To use the Contacts plugin actions, do the following:
 
 1. In **Service Studio**, go to **Logic** > **Client Actions** > **ContactsPlugin**.
-1. Drag the desired action to your logic flow.
-1. Handle the **Success** output to verify the action completed. If **False**, use the **Error** output to handle the failure.
+1. Drag an action to your logic flow.
+1. Check the **Success** output. If it's **False**, use the **Error** output to handle the failure.
 
 <div class="info" markdown="1">
 
-To prevent errors, check if the plugin is available with the action **CheckContactsPlugin** before calling any other client action.
+To prevent errors, call the **CheckContactsPlugin** action to check whether the plugin is available before you call any other client action.
 
 </div>
 
-## Add a contact
+## Add a contact {#add-contact}
 
 To add a contact to the device's contact list, use the **AddToContacts** action. Set the **FirstName**, **LastName**, **Phone**, and **Email** input parameters.
 
-## Find a contact
+## Find a contact {#find-contact}
 
-To search for a contact in the device's contact list, use the **FindContact** action:
+To search for a contact in the device's contact list, use the **FindContact** action. Set **SearchParameter** to the text to search for, and set **MultipleContacts** to return one or all matches. The action returns the matching contacts in the **Contacts** output list.
 
-1. Set the **SearchParameter** (the text to search for) and **MultipleContacts** (to return one or all matches).
-1. The matching contacts are returned in the **Contacts** output list.
+## Pick a contact {#pick-contact}
 
-## Pick a contact
+To let the user select a contact using the device's native contact picker, use the **PickContact** action. The action returns the selected contact in the **Contact** output parameter.
 
-To let the user select a contact using the device's native contact picker, use the **PickContact** action. The selected contact is returned in the **Contact** output parameter.
+On Android, **PickContact** requires the `READ_CONTACTS` permission. To pick a value without the permission, refer to [Pick a contact field](#pick-contact-field).
 
-## Remove a contact
+## Pick a contact field {#pick-contact-field}
+
+To let the user pick a phone number, email address, or postal address without the contacts permission, use the **PickContactField** action. The action works on Android and iOS, and needs no contacts permission on either platform.
+
+Set the **FieldToSelect** input parameter to the kind of information to pick: `ContactFieldToSelect.PhoneNumber`, `ContactFieldToSelect.Email`, or `ContactFieldToSelect.Address`. The device's contact picker shows only that kind of information, and the user selects one value.
+
+The action returns only the value that the user picked, not a full contact. The **PickedContactField** output parameter contains the value.
+
+Compared to **PickContact**, **PickContactField** has the following limitations:
+
+* The user picks one kind of information for each call.
+* The result has no contact ID, so you can't pass it to **RemoveFromContacts**.
+
+## Remove a contact {#remove-contact}
 
 To remove a contact from the device's contact list, use the **RemoveFromContacts** action.
 
-Starting on version 5.0.0 of the plugin, you can simply provide the **ContactId** input parameter. For older verisions, you must provide the **Contact** input parameter. Typically, you first retrieve this contact by calling **FindContact** or **PickContact**.
+From version 5.0.0 of the plugin, you can provide the **ContactId** input parameter. For older versions, you must provide the **Contact** input parameter. Typically, you first retrieve this contact by calling **FindContact** or **PickContact**.
 
-If you are using version 5.0.0 or later but still wish to remove the contact by providing the full Contact object, you can use the **DEPRECATED_RemoveFromContacts** client action.
+If you use version 5.0.0 or later but want to remove the contact by providing the full **Contact** object, use the **DEPRECATED_RemoveFromContacts** client action.
 
-## Handling errors
+## Handle errors {#handle-errors}
 
-Apps with the Contacts Plugin run on many Android or iOS devices, with different hardware and configurations. To ensure a good user experience and prevent the app from crashing, handle the errors within the app.
+Apps with the Contacts plugin run on many Android and iOS devices, with different hardware and configurations. To prevent the app from crashing, handle the errors in your logic.
 
-The following actions help you handle errors. Use these actions with **If** nodes to check for errors and control how the app works.
+The following output parameters tell you whether an action succeeded. Use them with **If** nodes to branch your logic.
 
-| Variable    | Action              | Description                                                                    |
-| :---------- | :------------------ | :----------------------------------------------------------------------------- |
-| IsAvailable | CheckContactsPlugin | True if the Contacts Plugin is available in the app.                           |
-| Success     | AddToContacts       | True if adding a contact was successful.                                       |
-| Success     | FindContact         | True if finding contacts was successful.                                       |
-| Success     | PickContact         | True if picking a contact was successful.                                      |
-| Success     | RemoveFromContacts  | True if removing a contact was successful.                                     |
+| Variable    | Action              | Description                                          |
+| :---------- | :------------------ | :--------------------------------------------------- |
+| IsAvailable | CheckContactsPlugin | True if the Contacts plugin is available in the app. |
+| Success     | AddToContacts       | True if adding a contact was successful.             |
+| Success     | FindContact         | True if finding contacts was successful.             |
+| Success     | PickContact         | True if picking a contact was successful.            |
+| Success     | PickContactField    | True if picking a contact field was successful.      |
+| Success     | RemoveFromContacts  | True if removing a contact was successful.           |
 
-## Actions
+On Android, an action that needs a contacts permission that the app doesn't declare returns the error code `OS-PLUG-CONT-0021`. For more information, refer to [Configure the Android permissions](#configure-permissions).
 
-The following actions are available in the plugin. For more information, see [[cordova-outsystems-contacts](https://github.com/ionic-team/cordova-outsystems-contacts).
+## Contacts plugin actions {#plugin-actions}
 
-| Action              | Description                                                                                 |
-| :------------------ | :------------------------------------------------------------------------------------------ |
-| CheckContactsPlugin | Checks if the Contacts Plugin is available in the app.                                      |
-| AddToContacts       | Use this action to add a contact to the device's address book.                              |
-| FindContact         | Use this action to search for a contact from the device's address book.                     |
-| PickContact         | Opens the device specific contact picker to pick a contact from the device's address book.  |
-| RemoveFromContacts  | Use this action to remove a contact from the device's address book.                         |
+The plugin provides the following actions.
 
-## MABS compatibility
+| Action              | Description                                                                                                                                                                                 |
+| :------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| CheckContactsPlugin | Checks if the Contacts plugin is available in the app.                                                                                                                                      |
+| AddToContacts       | Adds a contact to the device's contact list.                                                                                                                                                |
+| FindContact         | Searches for a contact in the device's contact list.                                                                                                                                        |
+| PickContact         | Opens the device-specific contact picker to pick a contact from the device's contact list.                                                                                                  |
+| PickContactField    | Opens the device-specific contact picker to pick a specific contact field from the device's contact list. On Android, this action doesn't require contacts permissions, unlike PickContact. |
+| RemoveFromContacts  | Removes a contact from the device's contact list.                                                                                                                                           |
 
-The table shows the compatibility of the Contacts Plugin with the Mobile Apps Builds Service (MABS).
+## MABS compatibility {#mabs-compatibility}
 
-| Plugin version  | Compatible with MABS version | Notes |
-| :-------------- | :--------------------------- | :---- |
-| 5.0.0 and later | MABS 11.2 and later.         |       |
-| 4.0.7 and later | MABS 11.0 and later.         |       |
+The following table lists the MABS versions that each Contacts plugin version supports.
+
+| Plugin version  | Compatible with MABS version |
+| :-------------- | :--------------------------- |
+| 5.0.0 and later | MABS 11.2 and later.         |
+| 4.0.7 and later | MABS 11.0 and later.         |
+
+## Related resources {#related-resources}
+
+The following resource describes the plugin source code:
+
+* [Contacts plugin repository on GitHub](https://github.com/ionic-team/cordova-outsystems-contacts)

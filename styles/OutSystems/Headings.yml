@@ -276,6 +276,7 @@ exceptions:
   - Firebase Cloud Messaging
   - Firebase Crashlytics
   - Firebase Performance
+  - Fluent Bit
   - Font Awesome
   - Git
   - GitHub
@@ -361,6 +362,7 @@ exceptions:
   - FAQ
   - FedRAMP
   - First Notice of Loss
+  - Flat Format
   - HIPAA
   - HMAC
   - HTML
@@ -383,6 +385,7 @@ exceptions:
   - Markdown
   - MCP
   - OpenID Connect
+  - OTLP
   - OWASP
   - OAuth
   - PC

@@ -4,6 +4,7 @@ tags:
   - Authentication
   - External Authentication
   - IdP
+  - Native App
   - OIDC
   - Security
 locale: en-us

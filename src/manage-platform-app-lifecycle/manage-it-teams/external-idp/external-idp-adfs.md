@@ -5,6 +5,7 @@ tags:
   - Authentication
   - External Authentication
   - IdP
+  - Native App
   - OIDC
   - SSO
 locale: en-us

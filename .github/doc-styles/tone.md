@@ -101,6 +101,7 @@ Use only the modal verbs can, must, and will. Use "can" for a real choice, "must
 * Use contractions (it’s, don’t, there’s) unless the contraction would attach to a product name.
 * Use the active voice.
 * Use second person ("you") to address the reader. Do not use "we" to refer to OutSystems.
+* Don't use "see", "seen", "look", or "watch" to mean viewing a screen, tab, list, or data. Use "view" instead. Use "refer to" for cross-references.
 * Be clear and precise. Avoid vague language.
 
 ## Capitalization

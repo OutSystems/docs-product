@@ -1,9 +1,9 @@
 ---
 tags:
+  - 1-Click Publish
   - Aggregates
   - Case Management framework
   - Data Model
-  - Developer
   - Entities
   - Logic
   - Workflows

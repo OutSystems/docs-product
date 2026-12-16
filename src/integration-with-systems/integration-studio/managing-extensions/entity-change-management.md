@@ -15,6 +15,7 @@ audience:
 outsystems-tools:
   - integration studio
 coverage-type:
+  - understand
   - apply
 topic:
   - refresh-entity-definition

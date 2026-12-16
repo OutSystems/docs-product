@@ -12963,14 +12963,32 @@ knowledge-needs:
   - name: Securing UI
     id: securing-ui
     subtopics:
-    - name: Prevent content copying
-      id: prevent-content-copying
-      description: Wants to prevent users from copying or capturing page text
-        and images, by adding CSS to disable text selection and hide content
-        when printing, and JavaScript to block the right-click context menu
-        and the print screen key, in OutSystems 11 traditional web apps,
-        mobile apps, and reactive web apps, so that page content is harder
-        to copy, print, or screenshot.
+    - name: Prevent page-text selection
+      id: prevent-text-selection
+      description: Wants to prevent users from selecting page text by adding
+        CSS to disable text selection across OutSystems apps, so that page
+        content is harder to copy.
+    - name: Hide page content when printing
+      id: hide-page-content-when-printing
+      description: Wants to hide page content from printouts by adding CSS
+        print rules across OutSystems apps, so that content intended only for
+        on-screen viewing is not printed.
+    - name: Prevent context menu
+      id: prevent-context-menu
+      description: Wants to prevent users from opening the right-click context
+        menu by adding JavaScript in OutSystems apps, so that page content is
+        harder to copy.
+    - name: Prevent screenshot capture in web apps
+      id: prevent-screenshot-capture-web
+      description: Wants to deter users from capturing page content in
+        OutSystems web apps by handling the Print Screen key with client-side
+        JavaScript, so that page content is harder to screenshot in a browser.
+    - name: Prevent screenshot capture in Mobile
+      id: prevent-screenshot-capture-mobile
+      description: Wants to restrict screenshot capture in OutSystems 11
+        Mobile apps by using native platform controls where supported and
+        handling platform-specific limitations, so that sensitive content is
+        less exposed in screenshots.
     - name: Context menu lifecycle
       id: context-menu-lifecycle
       description: Wants to disable a screen's right-click context menu on

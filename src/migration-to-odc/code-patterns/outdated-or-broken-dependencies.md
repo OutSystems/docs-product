@@ -8,6 +8,9 @@ tags: dependency management, code conversion, o11 to odc, application lifecycle
 audience:
   - Developer
   - Architect
+coverage-type:
+  - apply
+  - unblock
 outsystems-tools:
   - app conversion kit
   - service studio

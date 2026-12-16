@@ -1,5 +1,5 @@
 ---
-summary: A comprehensive guide of the process for converting your apps from O11 to OutSystems Developer Cloud (ODC).
+summary: OutSystems 11 (O11) to OutSystems Developer Cloud (ODC) conversion covers readiness assessment, refactoring, code conversion, and data migration.
 locale: en-us
 guid: 0a6f2684-c594-4eca-9cbf-0780c9b3c5ae
 app_type: traditional web apps, mobile apps, reactive web apps

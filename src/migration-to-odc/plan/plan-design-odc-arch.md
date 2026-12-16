@@ -1,7 +1,7 @@
 ---
 guid: bc076bb6-418e-4d3e-9f6d-3fcbcb2e19b9
 locale: en-us
-summary: Learn how to design your future ODC architecture.
+summary: OutSystems Developer Cloud (ODC) architecture design maps O11 apps, modules, Forge components, and extensions into apps and libraries.
 figma: https://www.figma.com/design/daglmSUESdKw9J3HdT87a8/O11-to-ODC-migration?node-id=2047-1571
 coverage-type:
   - understand

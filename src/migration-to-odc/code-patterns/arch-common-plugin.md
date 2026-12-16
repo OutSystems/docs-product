@@ -7,6 +7,8 @@ tags:
   - Mobile app
   - Plugins
 guid: fda33fd0-371e-4252-b822-578aee484673
+topic:
+  - common-plugin-library
 locale: en-us
 app_type: mobile apps, reactive web apps, traditional web apps
 platform-version: o11

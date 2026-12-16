@@ -20,6 +20,8 @@ outsystems-tools:
 coverage-type:
   - evaluate
   - understand
+topic:
+  - infrastructure-design
 ---
 
 # OutSystems Platform Server Roles

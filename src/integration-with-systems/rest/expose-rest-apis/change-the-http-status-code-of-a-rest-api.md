@@ -18,7 +18,7 @@ outsystems-tools:
 coverage-type:
   - apply
 topic:
-  - error-codes
+  - http-status-codes
 ---
 
 # Change the HTTP Status Code of a REST API

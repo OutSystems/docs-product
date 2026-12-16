@@ -23,7 +23,7 @@ outsystems-tools:
 coverage-type:
   - apply
 topic:
-  - external-auth-mechanisms
+  - auth-methods-overview
 ---
 
 # Configure Active Directory authentication

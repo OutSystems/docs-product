@@ -16,6 +16,8 @@ outsystems-tools:
   - none
 coverage-type:
   - evaluate
+topic:
+  - reverse-proxy-benefits
 ---
 
 # Exposing your applications

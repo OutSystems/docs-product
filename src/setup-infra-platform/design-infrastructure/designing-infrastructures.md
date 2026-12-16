@@ -18,6 +18,8 @@ outsystems-tools:
   - none
 coverage-type:
   - evaluate
+topic:
+  - infrastructure-design
 ---
 
 # Designing OutSystems Infrastructures

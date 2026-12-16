@@ -16,6 +16,8 @@ outsystems-tools:
   - service studio
 coverage-type:
   - remember
+topic:
+  - consumed-rest-output
 ---
 
 # Output Parameter - REST API Method

@@ -16,6 +16,9 @@ outsystems-tools:
   - platform server
 coverage-type:
   - remember
+topic:
+  - configuration-tool-cli
+  - unattended-platform-setup
 ---
 
 # Configuration Tool Command Line Reference

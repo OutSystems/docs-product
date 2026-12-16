@@ -16,7 +16,7 @@ outsystems-tools:
 coverage-type:
   - remember
 topic:
-  - add-wait-activity
+  - add-wait-activity-o11
 ---
 
 # Wait

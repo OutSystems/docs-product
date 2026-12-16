@@ -19,6 +19,8 @@ outsystems-tools:
   - platform server
 coverage-type:
   - evaluate
+topic:
+  - infrastructure-design
 ---
 
 # Infrastructure design examples

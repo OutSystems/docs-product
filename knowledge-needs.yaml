@@ -4028,6 +4028,16 @@ knowledge-needs:
       description: Wants to understand how to consume REST APIs in OutSystems 11 using
         reference information about consumed REST API elements, so they can integrate
         an app with external systems.
+    - name: Consume SOAP services through managed API endpoints
+      id: consume-soap-services-through-managed-api-endpoints-odc
+      description: Wants to use an API management platform with ODC to consume SOAP
+        web services through managed API endpoints, so they can integrate external
+        SOAP services with an ODC app.
+    - name: Expose SOAP services through managed API endpoints
+      id: expose-soap-services-through-managed-api-endpoints-odc
+      description: Wants to use an API management platform with ODC to expose SOAP
+        web services through managed API endpoints, so external systems can
+        integrate with an ODC app.
     - name: Choose AWS services
       id: choose-aws-services
       description: Wants to choose AWS services for an OutSystems app when no suitable
@@ -4447,6 +4457,11 @@ knowledge-needs:
       id: integrate-azure-ai-bot-services
       description: Wants to integrate Azure AI Bot Services with ODC applications,
         so they can add conversational AI capabilities.
+    - name: Integrate cloud services
+      id: integrate-cloud-services
+      description: Wants to connect an OutSystems application to a specific external
+        cloud service through its supported API, so they can use that service's
+        capabilities in the app.
     - name: Integrate Microsoft 365 web add-ins
       id: integrate-microsoft-365-web-add-ins
       description: Wants to build web add-ins for Microsoft 365 with ODC, so they
@@ -8293,7 +8308,7 @@ knowledge-needs:
         internal or external systems can consume application data and
         functionality through the published endpoints.
     - name: Expose SOAP web service
-      id: expose-soap-web-service
+      id: expose-soap-web-service-o11
       description: Wants to expose a SOAP web service in OutSystems 11 by creating the service, adding methods, setting the module namespace, and checking the generated WSDL endpoint and bindings, so that clients can call the published service.
     - name: Document SOAP service
       id: document-soap-service
@@ -8468,7 +8483,7 @@ knowledge-needs:
         structure, and available methods, so that the service imports
         successfully.
     - name: Consume SOAP web service
-      id: consume-soap-web-service
+      id: consume-soap-web-service-o11
       description: Wants to import a SOAP web service in Service Studio by providing the WSDL, choosing SOAP 1.1 or 1.2 bindings, selecting methods, and using the generated actions and structures, so that the app can call the external service.
     - name: Refresh SOAP web service
       id: refresh-soap-web-service

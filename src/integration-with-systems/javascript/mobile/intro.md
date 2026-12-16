@@ -8,7 +8,7 @@ guid: 191c6d17-5089-4d2e-9848-19e81f69476a
 app_type: mobile apps, reactive web apps
 platform-version: o11
 figma: https://www.figma.com/file/jSgZ0l0unYdVymLxKZasno/Extensibility-and-Integration?type=design&node-id=410%3A38&mode=design&t=187UAgmZTPxcY0ZG-1
-summary: Explore how OutSystems 11 (O11) enhances mobile and reactive apps by integrating JavaScript for extended functionality.
+summary: OutSystems 11 (O11) JavaScript elements let you call client actions and public APIs and exchange parameters in Mobile Apps and Reactive Web Apps.
 audience:
   - Developer
   - Front-end developer

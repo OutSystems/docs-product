@@ -7,6 +7,7 @@ figma: https://www.figma.com/design/jSgZ0l0unYdVymLxKZasno/Extensibility-and-Int
 summary: OutSystems 11 (O11) enables direct editing of extension source code in the .NET IDE via Integration Studio.
 tags:
   - .NET
+  - Development lifecycle
   - Extensions
 audience:
   - Developer

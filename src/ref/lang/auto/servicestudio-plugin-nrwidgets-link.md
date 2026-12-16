@@ -10,6 +10,7 @@ platform-version: o11
 figma:
 tags:
   - Accessibility
+  - Events
   - Front-End
   - Screens
   - UI

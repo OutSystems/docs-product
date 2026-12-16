@@ -11,8 +11,8 @@ tags:
   - Events
   - Front-End
   - JavaScript
-  - OutSystems UI
   - UI
+  - UI Patterns
   - Widgets
 audience:
   - Developer

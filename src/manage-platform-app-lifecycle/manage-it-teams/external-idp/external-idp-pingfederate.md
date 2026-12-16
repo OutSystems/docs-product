@@ -2,6 +2,7 @@
 summary: Learn to configure PingFederate as an external identity provider for OutSystems 11 (O11), covering LDAP setups and token management.
 tags:
   - Active Directory
+  - Authentication
   - External Authentication
   - IdP
   - LDAP

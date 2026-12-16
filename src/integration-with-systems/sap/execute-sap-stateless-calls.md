@@ -1,5 +1,9 @@
 ---
-tags: performance optimization, sap integration, extensions development, state management, transaction handling
+tags:
+  - Extensions
+  - Forge
+  - Optimization
+  - Performance
 locale: en-us
 guid: 24e5b7ad-48f0-4656-b5d7-c834488bef98
 app_type: traditional web apps, mobile apps, reactive web apps

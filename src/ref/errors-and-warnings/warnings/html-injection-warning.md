@@ -5,7 +5,14 @@ guid: 5f57c113-47fb-4a99-b6f6-377b71ff2227
 app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma:
-tags: security, html injection, sanitization, encoding, cross-site scripting
+tags:
+  - Developer
+  - Extensions
+  - Front-End
+  - JavaScript
+  - OWASP
+  - Security
+  - Troubleshooting
 audience:
   - Front-end developer
   - Developer

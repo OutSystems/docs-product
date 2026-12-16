@@ -7,6 +7,7 @@ app_type: mobile apps, reactive web apps
 platform-version: o11
 figma:
 tags:
+  - Accessibility
   - Mobile app
   - OutSystems UI
   - UI

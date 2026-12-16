@@ -5,7 +5,14 @@ guid: 788a3d99-a2fe-4fa2-b868-d2851cd2ffb8
 app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma:
-tags: app conversion, o11 to odc conversion, application portfolio management, conversion strategies, conversion planning
+tags:
+  - Architecture
+  - Data
+  - Data Integrity
+  - Data Model
+  - Development lifecycle
+  - Entities
+  - Testing
 audience:
   - Developer
   - Architect

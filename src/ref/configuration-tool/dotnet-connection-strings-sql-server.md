@@ -5,7 +5,11 @@ guid: 40be4abc-c505-4c98-a897-40a87c1cd2a0
 app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma:
-tags: .net, sql server, connection strings, configuration, system.data.sqlclient
+tags:
+  - .NET
+  - Platform Server
+  - SQL
+  - Settings
 audience:
   - Platform administrator
   - Developer

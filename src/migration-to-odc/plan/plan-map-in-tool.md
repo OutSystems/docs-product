@@ -12,7 +12,13 @@ platform-version: o11
 audience:
   - Developer
   - Architect
-tags: app conversion, architecture, o11 conversion, app conversion kit, business apps
+tags:
+  - Architecture
+  - Extensions
+  - Forge
+  - Libraries
+  - Mobile app
+  - Traditional Web
 outsystems-tools:
   - conversion assessement tool
   - architecture canvas

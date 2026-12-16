@@ -6,7 +6,10 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma: https://www.figma.com/design/daglmSUESdKw9J3HdT87a8/O11-to-ODC-migration?node-id=3180-656
 helpids: 30544
-tags: app conversion, architecture, o11 conversion, app conversion kit, business apps
+tags:
+  - Architecture
+  - Best Practices
+  - Development lifecycle
 audience:
   - Developer
   - Architect

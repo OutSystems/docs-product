@@ -5,7 +5,12 @@ locale: en-us
 app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma: https://www.figma.com/design/rdSCF3WV51agwVCcEFkx2I/App-architecture?node-id=1-865&t=WkNS4cBkPZHvTban-1
-tags: application architecture, dependency management, software design principles
+tags:
+  - Architecture
+  - Best Practices
+  - Libraries
+  - Modular Programming
+  - Refactoring
 audience:
   - Developer
   - Architect

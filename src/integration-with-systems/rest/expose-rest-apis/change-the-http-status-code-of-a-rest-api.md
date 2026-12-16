@@ -1,6 +1,9 @@
 ---
 summary: OutSystems 11 (O11) allows customization of HTTP Status Codes in REST API responses by using the SetStatusCode action.
-tags: rest apis, http status codes, api development, web development, outsystems platform
+tags:
+  - Extensions
+  - REST
+  - Web services
 locale: en-us
 guid: c0c56e61-281f-410c-8fb2-a07561bbca46
 app_type: traditional web apps, mobile apps, reactive web apps

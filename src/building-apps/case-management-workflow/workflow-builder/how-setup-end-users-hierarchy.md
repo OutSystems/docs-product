@@ -1,5 +1,12 @@
 ---
-tags: user management, role-based access control, workflow configuration, user roles, access management
+tags:
+  - Authorization
+  - Case Management framework
+  - End-users
+  - Groups
+  - IT Users
+  - Roles
+  - Workflows
 summary: Explore how to configure end user hierarchies in Workflow Builder with OutSystems 11 (O11).
 guid: 75bc63f9-8584-481e-8497-6775aa11b23e
 locale: en-us

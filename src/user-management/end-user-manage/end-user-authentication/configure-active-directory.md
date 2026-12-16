@@ -5,7 +5,14 @@ guid: b4a590a6-d9e2-4f0a-80c4-d3ac9f3bd14b
 app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma: https://www.figma.com/file/iBD5yo23NiW53L1zdPqGGM/Developing%20an%20Application?node-id=280:62
-tags: active directory, authentication, security, configuration, it administration
+tags:
+  - Active Directory
+  - Authentication
+  - Domains
+  - End-user Authentication
+  - End-users
+  - External Authentication
+  - Security
 audience:
   - Platform administrator
   - Developer

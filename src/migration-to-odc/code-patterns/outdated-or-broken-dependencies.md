@@ -4,7 +4,12 @@ locale: en-us
 guid: 567da663-34d7-4078-8975-0064fcf42019
 app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
-tags: dependency management, code conversion, o11 to odc, application lifecycle
+tags:
+  - Best Practices
+  - Development lifecycle
+  - Lifecycle
+  - Refactoring
+  - Troubleshooting
 audience:
   - Developer
   - Architect

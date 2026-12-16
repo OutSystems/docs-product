@@ -1,6 +1,13 @@
 ---
 summary: OutSystems 11 (O11) enables separate log storage for cloud customers, enhancing system performance and stability.
-tags: cloud performance, database optimization, log management, observability, platform server
+tags:
+  - Architecture
+  - Extensions
+  - Infrastructure
+  - Logging
+  - Monitoring
+  - Performance
+  - Platform Server
 locale: en-us
 guid: 0E0E7403-39D9-4A4A-9CF1-9B506B665F9E
 app_type: traditional web apps, mobile apps, reactive web apps

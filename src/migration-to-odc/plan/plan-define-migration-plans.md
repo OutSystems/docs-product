@@ -13,7 +13,10 @@ audience:
   - Architect
   - Platform administrator
   - Tech lead
-tags: app conversion, conversion process, conversion plans
+tags:
+  - Architecture
+  - Development lifecycle
+  - Domains
 outsystems-tools:
   - conversion assessment tool
   - app conversion kit

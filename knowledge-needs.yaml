@@ -8600,6 +8600,11 @@ knowledge-needs:
       description: Wants to look up the properties of a consumed REST API method in
         Service Studio, including its configuration properties, so they can
         configure the method correctly.
+    - name: Consumed REST output
+      id: consumed-rest-output
+      description: Wants to configure a consumed REST API method's output parameter
+        properties in Service Studio for OutSystems 11, so they can interpret and
+        use the returned data correctly.
     - name: Update consumed REST URLs
       id: update-consumed-rest-urls
       description: Wants to update a consumed REST API Base URL and each method URL
@@ -10159,6 +10164,12 @@ knowledge-needs:
       description: Wants to use a Container widget on a screen to group related
         elements and control the layout and visibility of UI sections, so that
         they can organize screen content in Service Studio for OutSystems 11.
+    - name: Container widget ref
+      id: container-widget-ref
+      description: Wants to look up the properties, attributes, events, and
+        runtime properties of the Container widget in Service Studio, so they
+        can correctly configure screen layout, visibility, and HTML attributes
+        in OutSystems 11 apps.
     - name: Configure flexbox layout
       id: configure-flexbox-layout
       description: Wants to configure a Container, Placeholder, or Form widget
@@ -13109,8 +13120,8 @@ knowledge-needs:
     - name: Screen properties reference
       id: screen-properties-reference
       description: Wants to look up the configuration properties available for a
-        screen in OutSystems 11 Service Studio, including which are mandatory
-        and their default values, so they can correctly configure and
+        screen in OutSystems 11 Service Studio, including which properties are
+        mandatory and their default values, so they can correctly configure and
         understand the screen's behavior.
     - name: Entry point URL
       id: entry-point-url

@@ -8,8 +8,6 @@ figma: https://www.figma.com/file/jSgZ0l0unYdVymLxKZasno/Extensibility%20and%20I
 summary: Learn how to enhance performance in OutSystems 11 (O11) by managing stateless SAP calls using an extension module.
 audience:
   - Developer
-  - Front-end developer
-  - Platform administrator
 outsystems-tools:
   - service studio
   - forge

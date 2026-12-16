@@ -10,6 +10,7 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma: https://www.figma.com/file/jSgZ0l0unYdVymLxKZasno/Extensibility%20and%20Integration?node-id=407:148
 audience:
+  - Architect
   - Developer
   - Front-end developer
 outsystems-tools:

@@ -9,7 +9,6 @@ tags: security, html injection, sanitization, encoding, cross-site scripting
 audience:
   - Front-end developer
   - Developer
-  - Platform administrator
 outsystems-tools:
   - service studio
   - sanitization extension

@@ -16,6 +16,7 @@ outsystems-tools:
   - lifetime
 coverage-type:
   - remember
+  - apply
 topic:
   - audit-log-retention
   - view-lifetime-audit-logs

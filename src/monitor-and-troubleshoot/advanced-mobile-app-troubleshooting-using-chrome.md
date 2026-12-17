@@ -17,9 +17,9 @@ audience:
 outsystems-tools:
   - service studio
 coverage-type:
-  - remember
   - understand
   - apply
+  - unblock
 topic:
   - browser-first-debugging
   - inspect-js-architecture

@@ -15,6 +15,7 @@ outsystems-tools:
   - integration studio
 coverage-type:
   - remember
+  - apply
 topic:
   - configure-sap-callback
   - integrate-with-sap

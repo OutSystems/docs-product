@@ -16,7 +16,8 @@ outsystems-tools:
 coverage-type:
   - understand
 topic:
-  - consume-soap-web-service
+  - consume-soap-web-service-o11
+  - legacy-soap-implementation
 ---
 
 # Consuming SOAP Web Services

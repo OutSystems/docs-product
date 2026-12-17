@@ -17,8 +17,8 @@ outsystems-tools:
 coverage-type:
   - apply
 topic:
-  - creating-users
-  - deleting-users
+  - creating-users-o11
+  - delete-users-o11
 ---
 
 # Add and Delete End Users

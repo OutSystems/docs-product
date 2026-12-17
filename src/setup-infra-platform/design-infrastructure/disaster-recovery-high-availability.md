@@ -19,6 +19,9 @@ outsystems-tools:
 coverage-type:
   - evaluate
   - understand
+topic:
+  - disaster-recovery-plan
+  - high-availability-design
 ---
 
 # Disaster Recovery and High Availability for OutSystems Platform servers

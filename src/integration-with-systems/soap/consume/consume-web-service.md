@@ -15,7 +15,7 @@ outsystems-tools:
 coverage-type:
   - apply
 topic:
-  - consume-soap-web-service
+  - consume-soap-web-service-o11
 ---
 
 # Consume a SOAP Web Service

@@ -16,6 +16,8 @@ outsystems-tools:
   - forge
 coverage-type:
   - apply
+topic:
+  - appshield-obfuscation-rules
 isautopublish: true
 ---
 

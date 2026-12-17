@@ -19,6 +19,8 @@ outsystems-tools:
   - lifetime
 coverage-type:
   - remember
+topic:
+  - screen-properties-reference
 ---
 
 # Web Screen

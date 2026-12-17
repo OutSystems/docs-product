@@ -12,6 +12,9 @@ tags:
   - Front-End
   - Layouts
   - Themes
+topic:
+  - portal-style-guide
+  - theme-inheritance
 audience:
   - Front-end developer
   - Developer

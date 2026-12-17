@@ -18,6 +18,10 @@ outsystems-tools:
   - service center
 coverage-type:
   - evaluate
+topic:
+  - avoid-preparation-data-in-screen-actions
+  - optimize-entity-data
+  - schedule-index-statistics-maintenance
 ---
 
 # Performance Top 10 Rules

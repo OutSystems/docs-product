@@ -18,6 +18,10 @@ outsystems-tools:
 coverage-type:
   - understand
   - apply
+topic:
+  - factory-configuration-overview
+  - factory-configuration-platform-configs
+  - factory-configuration-shared-configs
 ---
 
 # Factory Configuration

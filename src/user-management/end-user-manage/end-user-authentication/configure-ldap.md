@@ -23,7 +23,7 @@ coverage-type:
   - understand
   - apply
 topic:
-  - external-auth-mechanisms
+  - ldap-authentication
 ---
 
 # Configure LDAP Authentication

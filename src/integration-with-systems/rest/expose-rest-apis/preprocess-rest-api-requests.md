@@ -1,7 +1,9 @@
 ---
 summary: OutSystems 11 (O11) enables preprocessing of REST API requests through customizable logic in the "OnRequest" callback.
 tags:
+  - Logic
   - REST
+  - Web services
 locale: en-us
 guid: cf6e96ff-7ea9-4b0b-ace5-c98818996b7b
 app_type: traditional web apps, mobile apps, reactive web apps

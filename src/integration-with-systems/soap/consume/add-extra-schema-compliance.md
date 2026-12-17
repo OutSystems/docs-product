@@ -1,6 +1,7 @@
 ---
 summary: Enable extra schema compliance validations in OutSystems 11 (O11) for SOAP web services to ensure XML message compliance.
 tags:
+  - Platform Server
   - SOAP
   - Troubleshooting
   - Web services

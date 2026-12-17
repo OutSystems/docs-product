@@ -7,6 +7,9 @@ platform-version: o11
 figma:
 tags:
   - Best Practices
+  - Data Integrity
+  - Indexes
+  - Infrastructure
   - Performance
   - Platform Server
   - SQL

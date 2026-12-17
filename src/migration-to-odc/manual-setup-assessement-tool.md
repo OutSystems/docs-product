@@ -11,8 +11,9 @@ topic:
 app_type: mobile apps,reactive web apps
 platform-version: o11
 audience:
-  - Tech lead
   - Architect
+  - Platform administrator
+  - Tech lead
 tags:
   - Deploy
   - Platform Server

@@ -18,8 +18,9 @@ audience:
 outsystems-tools:
   - service studio
 coverage-type:
-  - unblock
   - understand
+  - apply
+  - unblock
 topic:
   - weak-screen-dependency
 ---

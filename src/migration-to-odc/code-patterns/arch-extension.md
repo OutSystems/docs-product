@@ -19,8 +19,9 @@ outsystems-tools:
   - integration studio
   - service studio
 coverage-type:
-  - unblock
   - understand
+  - apply
+  - unblock
 topic:
   - asset-consuming-extension
 ---

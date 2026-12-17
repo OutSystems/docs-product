@@ -13141,8 +13141,9 @@ knowledge-needs:
       id: screen-properties-reference
       description: Wants to look up the configuration properties available for a
         screen in OutSystems 11 Service Studio, including which properties are
-        mandatory and their default values, so they can correctly configure and
-        understand the screen's behavior.
+        mandatory and their default values, and (in Traditional Web Apps) the
+        screen's identity, behavior, security, roles, and HTML attributes, so
+        they can correctly configure and understand the screen's behavior.
     - name: Entry point URL
       id: entry-point-url
       description: 'Wants to understand what an Entry element is in a Traditional
@@ -23317,6 +23318,11 @@ knowledge-needs:
         OutSystems 11 and select one via the Configure Authentication dropdown
         in the Users application, so that they can choose and set up the
         appropriate identity source for their end users.
+    - name: LDAP authentication
+      id: ldap-authentication
+      description: Wants to configure end-user authentication against an LDAP
+        directory, including directory connection details and user lookup
+        settings, so that applications authenticate users through the directory.
     - name: Internal auth storage
       id: internal-auth-storage
       description: Wants to know where Internal authentication stores end-user usernames
@@ -23509,6 +23515,11 @@ knowledge-needs:
         programmatically via the Users module's actions, so that new
         employees, customers, or partners can be provisioned with app
         access without going through public self-registration.
+    - name: Delete O11 users
+      id: delete-users-o11
+      description: Wants to permanently delete an end-user account from the
+        OutSystems 11 Users application, so that access is removed when the
+        account is no longer needed.
     - name: Create an O11 end-user group
       id: create-end-user-group-o11
       description: Wants to create an end-user group in the OutSystems 11
@@ -23612,7 +23623,7 @@ knowledge-needs:
       description: Wants to delete an end-user group in ODC when it is no
         longer needed, so obsolete group access can be removed.
     - name: Delete users
-      id: delete-users
+      id: delete-users-odc
       description: Wants to delete users from ODC Portal and understand that
         deletion permanently removes access and anonymizes the user record,
         so they can retire accounts when access must end.
@@ -25994,6 +26005,18 @@ knowledge-needs:
       description: Wants to choose the appropriate Platform Server roles and
         infrastructure topology for an on-premises or private cloud deployment,
         so that they can install a supported configuration.
+    - name: High availability design
+      id: high-availability-design
+      description: Wants to evaluate high-availability designs for an OutSystems
+        11 on-premises or private cloud infrastructure, including redundancy
+        across servers, datacenters, or geographic areas, so that they can
+        select an architecture that meets business continuity needs.
+    - name: Disaster recovery plan
+      id: disaster-recovery-plan
+      description: Wants to create a disaster recovery plan for an OutSystems
+        11 on-premises or private cloud infrastructure, including recovery
+        objectives, backups, contacts, systems, and recovery procedures, so
+        that they can restore services after a disaster.
     - name: Install prerequisites
       id: platform-install-prerequisites
       description: Wants to understand the default hardware, software, and

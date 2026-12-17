@@ -25044,6 +25044,29 @@ knowledge-needs:
         issuance, and digital signature verification, so that they can
         distinguish certificate validation from browser address-bar spoofing
         checks.
+    - name: Custom certificate scope
+      id: custom-certificate-scope
+      description: Wants to identify which ODC app connections use custom
+        certificates and how certificate changes apply across a stage, so
+        they can predict which integrations trust a certificate and when
+        updates take effect.
+    - name: Custom certificate files
+      id: custom-certificate-files
+      description: Wants to prepare a certificate file for ODC custom
+        certificate trust by selecting the appropriate CA or self-signed
+        certificate and meeting the required public-certificate and PEM
+        constraints, so the file is accepted and establishes the intended
+        trust chain.
+    - name: Custom certificate admin
+      id: custom-certificate-admin
+      description: Wants to manage the lifecycle of custom certificates for an
+        ODC app stage in ODC Portal, so apps trust external systems and obsolete
+        certificates are removed.
+    - name: Certificate expiry status
+      id: certificate-expiry-status
+      description: Wants to monitor custom certificate status and expiry
+        reminders for an ODC app stage, so they can renew certificates before
+        they expire and avoid failed connections.
     - name: App Server Certificates
       id: app-server-certificates
       description: Wants to understand how application server SSL

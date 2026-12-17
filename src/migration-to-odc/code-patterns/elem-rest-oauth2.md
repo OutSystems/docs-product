@@ -13,7 +13,7 @@ tags:
   - OAuth
   - REST
   - Security
-  - service studio
+  - Web services
 audience:
   - Developer
 outsystems-tools:

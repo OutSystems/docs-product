@@ -1478,6 +1478,11 @@ knowledge-needs:
         Mobile app or adding a module to an existing one and choosing Mobile
         as the module type, so they have a working mobile module ready to
         build screens and logic.
+    - name: Calculation modules
+      id: calculation-modules
+      description: Wants to identify when to create a module for complex calculations,
+        so they can separate calculation logic from other business logic in
+        an OutSystems 11 architecture.
     - name: Module properties reference
       id: module-properties-reference
       description: Wants to look up the configuration properties available for
@@ -17138,9 +17143,8 @@ knowledge-needs:
     - name: Logic prompts
       id: mentor-studio-logic-prompts
       description: Wants to write prompts for Mentor Studio to create or
-        modify server actions, client actions, service actions, and
-        aggregates, using a basic-to-detailed prompt progression, so that
-        ODC Studio artifacts are generated or modified correctly.
+        modify logic artifacts, using a basic-to-detailed prompt progression,
+        so that ODC Studio artifacts are generated or modified correctly.
     - name: UI prompts
       id: mentor-studio-ui-prompts
       description: Wants to write prompts for Mentor Studio to create or
@@ -24119,6 +24123,11 @@ knowledge-needs:
       description: Wants to align user needs with business goals for an OutSystems
         project, so they can prioritize solutions that create value for both users
         and the business.
+    - name: Business metrics
+      id: business-metrics
+      description: Wants to connect application performance and monitoring data to
+        business goals, so they can use metrics to evaluate whether an application
+        delivers business value.
     - name: Identify user roles
       id: identify-user-roles
       description: Wants to identify the user roles that matter when creating personas

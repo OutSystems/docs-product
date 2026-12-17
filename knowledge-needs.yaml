@@ -4711,6 +4711,9 @@ knowledge-needs:
     - name: ODC extension options
       id: odc-extension-options
       description: Wants to understand how traditional code extensions expand ODC application capabilities, so that they can decide when to use extensions alongside integrations.
+    - name: Create external code
+      id: create-external-code
+      description: Wants to create an external code project for an ODC extension by generating the required C# project structure and defining its exposed extensions, actions, and structures, so they can implement custom logic without manual project setup.
     - name: Choose connector option
       id: choose-connector-option
       description: Wants to choose an approach for migrating from the third-party
@@ -16052,6 +16055,12 @@ knowledge-needs:
     description: Wants to assess an organization's readiness for adopting agentic AI
       by evaluating orchestration, data foundations, and change management, so
       leaders can prioritize a resilient implementation plan.
+    subtopics:
+    - name: Enterprise AI adoption
+      id: enterprise-ai-adoption
+      description: Wants to evaluate governance and lifecycle practices for using
+        generative and agentic AI in OutSystems software development and delivery,
+        so they can plan a controlled adoption approach.
   - name: Contact center AI
     id: contact-center-ai
     description: Wants to understand how generative AI combines with OutSystems
@@ -21526,7 +21535,7 @@ knowledge-needs:
         environments, so that they can assess how the platform is
         isolated and operated.
     - name: HA and compliance
-      id: cloud-ha-compliance
+      id: high-availability-design-cloud
       description: Wants to understand the high-availability and compliance options for
         OutSystems Cloud environments, so that they can assess resilience and
         compliance posture.
@@ -24758,6 +24767,11 @@ knowledge-needs:
   - name: Data Migration
     id: data-migration
     subtopics:
+    - name: Data migration planning
+      id: data-migration-planning
+      description: Wants to plan data migration by scheduling migration activities,
+        accounting for data quality, and preparing for failure scenarios, so they
+        can reduce risks across systems or environments.
     - name: Data migration scope
       id: data-migration-scope
       description: Wants to understand what is included in an O11 to ODC data migration,
@@ -26029,7 +26043,7 @@ knowledge-needs:
         infrastructure topology for an on-premises or private cloud deployment,
         so that they can install a supported configuration.
     - name: High availability design
-      id: high-availability-design
+      id: high-availability-design-o11
       description: Wants to evaluate high-availability designs for an OutSystems
         11 on-premises or private cloud infrastructure, including redundancy
         across servers, datacenters, or geographic areas, so that they can

@@ -1,5 +1,5 @@
 ---
-summary: This article provides guidance on refactoring dependencies to Server Actions in O11 apps to ensure compatibility with ODC.
+summary: Server action dependencies in OutSystems 11 (O11) require Service Actions or library modules before migration to ODC.
 locale: en-us
 guid: bf0d4524-95c4-477b-9254-1e369a3f1f80
 app_type: traditional web apps, mobile apps, reactive web apps

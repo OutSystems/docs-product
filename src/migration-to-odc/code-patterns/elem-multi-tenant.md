@@ -1,7 +1,7 @@
 ---
 guid: ec55e3f4-fe42-4e01-b70c-964f2400813c
 locale: en-us
-summary: The conversion of assets with multi-tenant modules isn't supported.
+summary: ODC multi-tenant conversion excludes modules with entities, site properties, or timers configured for tenant isolation.
 figma:
 coverage-type:
   - unblock

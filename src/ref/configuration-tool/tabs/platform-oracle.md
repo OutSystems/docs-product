@@ -6,8 +6,13 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma:
 tags:
+  - 1-Click Publish
+  - External Databases
+  - Indexes
   - Platform Server
+  - SQL
   - Settings
+  - Sorting
 audience:
   - Platform administrator
   - Tech lead

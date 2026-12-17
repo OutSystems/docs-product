@@ -1,5 +1,5 @@
 ---
-summary: Learn how to distribute your mobile app as a progressive web app (PWA) using OutSystems 11 (O11) for a seamless, native-like experience across platforms.
+summary: Learn how to distribute your mobile app as a progressive web app (PWA) using OutSystems 11 (O11) for a native-like experience across platforms.
 tags:
   - Android
   - Debugging
@@ -25,6 +25,7 @@ topic:
   - debug-pwa
   - distribute-as-pwa
   - edit-pwa-manifest
+isautopublish: true
 ---
 
 # Distribute as a progressive web app
@@ -82,7 +83,7 @@ Create a mobile app and turn on the toggle **Distribute as PWA** in the app deta
 
 1. In the app details, under the **Distribute** tab, turn on the toggle **Distribute as PWA**. To locate the **Distribute** tab, go back to the home screen of Service Studio and click your app icon.
 
-    ![Toggle switch in OutSystems Service Studio to enable Distribute as PWA option](images/pwa-toggle.png "PWA Distribution Toggle")
+    ![Toggle switch in OutSystems Service Studio to enable Distribute as PWA option](images/pwa-toggle-ss.png "PWA Distribution Toggle")
 
 **Notes**
 
@@ -163,10 +164,15 @@ Android (Chrome) offers a native experience for the install prompt, so you don't
 
 These are the officially supported plugins for PWAs:
 
-* [Camera Plugin](https://www.outsystems.com/forge/component-overview/1390/camera-plugin), from version 6.0
-* [Location Plugin](https://www.outsystems.com/forge/component-versions/1395), from version 5.1
+* [Barcode plugin](../../../integration-with-systems/mobile-plugins/barcode/intro.md), from version 5.1.0
+* [Camera plugin](https://www.outsystems.com/forge/component-overview/1390/camera-plugin), from version 6.0.0
+* [File Transfer plugin](../../../integration-with-systems/mobile-plugins/file-transfer-plugin/intro.md), from version 2.1.5
+* [File Viewer plugin](../../../integration-with-systems/mobile-plugins/file-viewer-plugin/intro.md), from version 2.0.8
+* [Location plugin](https://www.outsystems.com/forge/component-versions/1395), from version 5.1.0
 
-More plugins are coming soon, and you can contribute with your own on the Forge.
+For the full list of OutSystems-supported plugins and their PWA support, refer to [Mobile plugins](../../../integration-with-systems/mobile-plugins/intro.md#the-list-of-supported-mobile-plugins).
+
+To extend PWA support, contribute your own plugins on the Forge.
 
 ## Debugging your PWA
 

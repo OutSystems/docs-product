@@ -16,6 +16,9 @@ outsystems-tools:
   - workflow builder
 coverage-type:
   - apply
+topic:
+  - wfb-app-templates
+  - wfb-form-workflow-creation
 ---
 
 # Using the Approval Request template

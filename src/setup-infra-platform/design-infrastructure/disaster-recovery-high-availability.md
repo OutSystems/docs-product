@@ -21,7 +21,7 @@ coverage-type:
   - understand
 topic:
   - disaster-recovery-plan
-  - high-availability-design
+  - high-availability-design-o11
 ---
 
 # Disaster Recovery and High Availability for OutSystems Platform servers

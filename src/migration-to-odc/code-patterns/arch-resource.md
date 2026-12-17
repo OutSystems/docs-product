@@ -17,6 +17,8 @@ outsystems-tools:
 coverage-type:
   - unblock
   - understand
+topic:
+  - weak-resource-dependency
 ---
 
 # Asset consuming a Resource

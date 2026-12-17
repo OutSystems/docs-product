@@ -17,6 +17,8 @@ outsystems-tools:
   - case management framework
 coverage-type:
   - remember
+topic:
+  - case-configurations-api
 ---
 
 # Case Configurations API

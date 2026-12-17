@@ -16,7 +16,7 @@ outsystems-tools:
 coverage-type:
   - remember
 topic:
-  - expose-soap-web-service
+  - expose-soap-web-service-o11
 ---
 
 # Exposed SOAP Web Service

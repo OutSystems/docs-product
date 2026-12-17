@@ -14,6 +14,9 @@ audience:
 outsystems-tools:
   - service studio
   - case management framework
+topic:
+  - track-subcase-completion
+  - understand-subcases
 coverage-type:
   - apply
   - understand

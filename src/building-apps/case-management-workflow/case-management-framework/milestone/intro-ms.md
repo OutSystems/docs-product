@@ -17,6 +17,8 @@ outsystems-tools:
   - case management framework
 coverage-type:
   - understand
+topic:
+  - understand-cmf-milestones
 ---
 
 # Defining intermediate goals with milestones

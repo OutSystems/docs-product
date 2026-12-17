@@ -17,6 +17,8 @@ outsystems-tools:
   - workflow builder
 coverage-type:
   - apply
+topic:
+  - wfb-app-management
 ---
 
 # Converting a Workflow Builder app to Service Studio

@@ -17,6 +17,8 @@ outsystems-tools:
   - case management framework
 coverage-type:
   - apply
+topic:
+  - define-case-calendars
 ---
 
 # Defining working schedules with calendars

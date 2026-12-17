@@ -23,9 +23,9 @@ outsystems-tools:
 coverage-type:
   - understand
 topic:
-  - cloud-ha-compliance
   - cloud-maintenance-schedule
   - cloud-network-architecture
+  - high-availability-design-cloud
 isautopublish: true
 ---
 

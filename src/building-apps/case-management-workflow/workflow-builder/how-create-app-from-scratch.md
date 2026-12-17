@@ -20,6 +20,8 @@ outsystems-tools:
 coverage-type:
   - understand
   - apply
+topic:
+  - wfb-form-workflow-creation
 ---
 
 # Creating a Workflow Builder app from scratch

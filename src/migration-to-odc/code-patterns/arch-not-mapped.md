@@ -8,6 +8,7 @@ figma:
 helpids: 30535
 tags:
   - Architecture
+  - Troubleshooting
 audience:
   - Developer
   - Architect

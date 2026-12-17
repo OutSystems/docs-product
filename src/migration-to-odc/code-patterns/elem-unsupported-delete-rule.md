@@ -16,8 +16,13 @@ audience:
   - Tech lead
   - Architect
 tags:
+  - Architecture
   - Data Integrity
+  - Data Model
   - Entities
+  - Logic
+  - Refactoring
+  - Testing
 outsystems-tools:
   - service studio
   - conversion assessment tool

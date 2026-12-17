@@ -5,6 +5,8 @@ tags:
   - Debugging
   - Mobile app
   - Monitoring
+  - Performance
+  - Testing
   - Troubleshooting
 guid: 15d56444-9c84-48f9-813b-c662a0e152e1
 locale: en-us

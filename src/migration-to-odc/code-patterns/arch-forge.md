@@ -14,6 +14,7 @@ audience:
   - Architect
   - Developer
 tags:
+  - Architecture
   - Forge
 outsystems-tools:
   - forge

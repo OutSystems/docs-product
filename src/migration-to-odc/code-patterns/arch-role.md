@@ -9,6 +9,7 @@ platform-version: o11
 figma:
 helpids: 30528
 tags:
+  - Architecture
   - Roles
 audience:
   - Developer

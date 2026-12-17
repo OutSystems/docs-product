@@ -8,8 +8,12 @@ figma:
 helpids: 30631
 tags:
   - Authentication
+  - Authorization
+  - Developer
   - OAuth
   - REST
+  - Security
+  - service studio
 audience:
   - Developer
 outsystems-tools:

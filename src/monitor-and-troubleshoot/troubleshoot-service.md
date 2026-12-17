@@ -3,6 +3,7 @@ summary: OutSystems 11 (O11) provides detailed logging for Service Actions to ai
 tags:
   - Logging
   - Monitoring
+  - Security
   - Troubleshooting
 locale: en-us
 guid: e37fa5b3-0517-4c62-a0f6-ab2262e44a09

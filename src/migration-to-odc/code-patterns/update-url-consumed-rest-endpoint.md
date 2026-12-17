@@ -14,7 +14,11 @@ audience:
   - Developer
   - Tech lead
 tags:
+  - Best Practices
+  - Libraries
   - REST
+  - Refactoring
+  - Web services
 outsystems-tools:
   - service studio
   - odc studio

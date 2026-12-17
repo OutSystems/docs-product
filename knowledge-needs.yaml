@@ -23056,28 +23056,6 @@ knowledge-needs:
         Secret, or Apple's Key ID and private key) before configuring that
         provider as a social accelerator in ODC, so that the accelerator
         configuration screen can be completed without missing information.
-    - name: Social login flow
-      id: social-login-flow
-      description: Wants to start a social login flow in a mobile app by
-        checking whether the Social Login plugin is available at runtime,
-        configuring the environment address and redirect URI, and calling
-        StartLogin from a button action, so that end users can sign in with a
-        supported social provider without the app failing when the plugin is
-        unavailable.
-    - name: Social login response
-      id: social-login-response
-      description: Wants to handle the Authenticate block response after a
-        social login, check Success, read the returned login-scope values,
-        and map the social account to an OutSystems end user, so that a
-        successful login continues to the right screen and the user profile
-        stays linked.
-    - name: Social login setup
-      id: social-login-setup
-      description: Wants to configure Social Login providers in the Social
-        Login Configurator, including provider credentials, app type
-        combinations, redirect URI values, and provider-specific setup for the
-        selected external provider, so that the plugin can authenticate users
-        through that provider.
     - name: Social login pages
       id: social-login-pages
       description: Wants to update signup and login pages in an OutSystems 11

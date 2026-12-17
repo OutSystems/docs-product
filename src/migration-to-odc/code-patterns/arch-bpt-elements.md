@@ -11,8 +11,8 @@ topic:
 app_type: reactive web apps,mobile apps
 platform-version: o11
 audience:
+  - Architect
   - Developer
-  - Front-end developer
 tags:
   - Business Processes
   - Entities

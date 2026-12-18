@@ -18,6 +18,8 @@ outsystems-tools:
 coverage-type:
   - understand
   - apply
+topic:
+  - patch-rest-data
 ---
 
 # PATCH method on exposed REST services

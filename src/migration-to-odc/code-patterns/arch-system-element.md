@@ -23,6 +23,8 @@ coverage-type:
   - understand
   - apply
   - unblock
+topic:
+  - system-element-compatibility
 ---
 
 # Asset consuming O11 platform system elements

@@ -7,6 +7,7 @@ coverage-type:
   - apply
   - unblock
 topic:
+  - internal-service-action
 app_type: mobile apps,reactive web apps
 platform-version: o11
 audience:

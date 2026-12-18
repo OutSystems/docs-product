@@ -21,6 +21,10 @@ outsystems-tools:
 coverage-type:
   - understand
   - apply
+topic:
+  - close-inappbrowser-sessions
+  - handle-inappbrowser-events
+  - open-inappbrowser-urls
 isautopublish: true
 ---
 

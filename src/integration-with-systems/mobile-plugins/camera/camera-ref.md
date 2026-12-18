@@ -19,6 +19,8 @@ outsystems-tools:
   - service studio
 coverage-type:
   - remember
+topic:
+  - camera-plugin-reference
 isautopublish: true
 ---
 

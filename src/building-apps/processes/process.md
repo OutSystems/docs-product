@@ -20,6 +20,10 @@ outsystems-tools:
 coverage-type:
   - apply
   - understand
+topic:
+  - configure-process-properties
+  - create-bpt-process
+  - process-upgrade-overview
 ---
 
 # Processes

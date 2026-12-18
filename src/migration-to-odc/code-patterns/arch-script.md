@@ -19,6 +19,8 @@ coverage-type:
   - understand
   - apply
   - unblock
+topic:
+  - asset-consuming-script
 ---
 
 # Asset consuming a Script

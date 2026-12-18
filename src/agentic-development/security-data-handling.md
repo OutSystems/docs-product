@@ -8,6 +8,7 @@ coverage-type:
 content-type:
   - conceptual
 topic:
+  - understand-mcp-data-flow-o11
 app_type: reactive web apps
 platform-version: o11
 audience:

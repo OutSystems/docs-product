@@ -15,6 +15,10 @@ outsystems-tools:
   - service studio
 coverage-type:
   - remember
+topic:
+  - merge-modules-from-command-line
+  - open-module-from-command-line
+  - refresh-local-apps-or-modules-from-command-line
 isautopublish: true
 ---
 

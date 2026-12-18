@@ -1,7 +1,12 @@
 ---
 summary: OutSystems 11 (O11) application navigation covers Service Studio menus and screens for building reactive web and mobile apps.
 tags:
+  - Front-End
+  - Mobile app
   - Screens
+  - Traditional Web
+  - UI
+  - Web
 topic:
   - service-studio-overview
 locale: en-us

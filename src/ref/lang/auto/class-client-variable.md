@@ -7,9 +7,13 @@ platform-version: o11
 figma: https://www.figma.com/file/eFWRZ0nZhm5J5ibmKMak49/Reference?node-id=1379:1794
 summary: OutSystems 11 (O11) supports Client Variables in Mobile and Reactive Web apps for client-side data storage in a key-value format.
 tags:
+  - Aggregates
   - Client Variables
+  - Data
+  - Front-End
   - Mobile app
   - Web
+  - Widgets
 audience:
   - Developer
   - Front-end developer

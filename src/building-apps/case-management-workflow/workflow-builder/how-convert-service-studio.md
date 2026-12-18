@@ -23,7 +23,7 @@ topic:
 
 # Converting a Workflow Builder app to Service Studio
 
-<div class="warning" markdown="1">
+<div class="info" markdown="1">
 
 Workflow Builder is scheduled for shutdown on February 1, 2027. Convert your apps before then so you can keep making changes to them.
 

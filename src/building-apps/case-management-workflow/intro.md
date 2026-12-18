@@ -25,7 +25,7 @@ topic:
 
 # Create case management and workflow apps
 
-<div class="warning" markdown="1">
+<div class="info" markdown="1">
 
 Workflow Builder is scheduled for shutdown on February 1, 2027. Convert your apps to edit in Service Studio before then so you can keep making changes to them. For the steps, refer to [Converting a Workflow Builder app to Service Studio](workflow-builder/how-convert-service-studio.md).
 

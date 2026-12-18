@@ -28,6 +28,12 @@ isautopublish: true
 
 # Using Workflow Builder
 
+<div class="warning" markdown="1">
+
+Workflow Builder is scheduled for shutdown on February 1, 2027. Convert your apps to edit in Service Studio before then so you can keep making changes to them. Refer to [Converting a Workflow Builder app to Service Studio](how-convert-service-studio.md) for the steps.
+
+</div>
+
 [Workflow Builder](http://workflowbuilder.outsystems.com/) is a web-based tool that runs on the OutSystems cloud. To use Workflow Builder, your infrastructure must comply with [a list of prerequisites](how-setup.md#prerequisites). Contact your IT team to ensure these.
 To access Workflow Builder, [follow this link](http://workflowbuilder.outsystems.com/).
 

@@ -22,6 +22,12 @@ coverage-type:
 
 # Creating a Workflow Builder app
 
+<div class="warning" markdown="1">
+
+Workflow Builder is scheduled for shutdown on February 1, 2027. Convert your apps to edit in Service Studio before then so you can keep making changes to them. Refer to [Converting a Workflow Builder app to Service Studio](how-convert-service-studio.md) for the steps.
+
+</div>
+
 Your [Workflow Builder](http://workflowbuilder.outsystems.com/) design journey starts on the **My Apps** screen. Here, you can start creating internal productivity apps, such as expenses approval, employee onboarding, employee performance, vacation approval, timesheet management, and other kinds of case management apps.
 
 As a Workflow Builder app developer, the first step to do is to click **Create app** to enter the initial screen.

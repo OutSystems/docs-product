@@ -30,6 +30,12 @@ topic:
 
 # How Workflow Builder works
 
+<div class="warning" markdown="1">
+
+Workflow Builder is scheduled for shutdown on February 1, 2027. Convert your apps to edit in Service Studio before then so you can keep making changes to them. Refer to [Converting a Workflow Builder app to Service Studio](how-convert-service-studio.md) for the steps.
+
+</div>
+
 [Workflow Builder](http://workflowbuilder.outsystems.com/) is a Software as a Service (SaaS) tool that connects to your development environment and allows non technical users to develop case management apps very fast by building simple workflows.
 
 If you meet the [prerequisites](how-setup.md#prerequisites), you can use Workflow Builder with infrastructures on the OutSystems Cloud, on other public or private clouds, or on-premises.

@@ -26,6 +26,12 @@ topic:
 
 # Creating a Workflow Builder app from scratch
 
+<div class="warning" markdown="1">
+
+Workflow Builder is scheduled for shutdown on February 1, 2027. Convert your apps to edit in Service Studio before then so you can keep making changes to them. Refer to [Converting a Workflow Builder app to Service Studio](how-convert-service-studio.md) for the steps.
+
+</div>
+
 <div class="info" markdown="1">
 
 The instructions that follow use the example of creating an expenses approval app.

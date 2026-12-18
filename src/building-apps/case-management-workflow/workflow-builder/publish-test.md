@@ -25,6 +25,12 @@ topic:
 
 # Publishing and testing your app
 
+<div class="warning" markdown="1">
+
+Workflow Builder is scheduled for shutdown on February 1, 2027. Convert your apps to edit in Service Studio before then so you can keep making changes to them. Refer to [Converting a Workflow Builder app to Service Studio](how-convert-service-studio.md) for the steps.
+
+</div>
+
 Once you are comfortable with the workflow you developed, you can test your app by publishing it into your development environment, directly from the [Workflow Builder](http://workflowbuilder.outsystems.com/). This means that in the background, OutSystems creates the app that follows all the steps you defined in the Workflow Builder. Once you publish your app, you can test it and change it. Each change requires publishing before you test the new changes.
 
 To publish your app, open it in Workflow Builder, and click on the **1 Publish** button on top of the screen.

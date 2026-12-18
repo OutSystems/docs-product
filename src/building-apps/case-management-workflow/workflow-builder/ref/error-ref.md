@@ -24,6 +24,12 @@ topic:
 
 # Workflow Builder error reference
 
+<div class="warning" markdown="1">
+
+Workflow Builder is scheduled for shutdown on February 1, 2027. Convert your apps to edit in Service Studio before then so you can keep making changes to them. Refer to [Converting a Workflow Builder app to Service Studio](../how-convert-service-studio.md) for the steps.
+
+</div>
+
 This document contains a reference to errors that users may face in [Workflow Builder](http://workflowbuilder.outsystems.com/).
 
 ## Personal environment error

@@ -25,6 +25,12 @@ topic:
 
 # Using the Project Request template
 
+<div class="warning" markdown="1">
+
+Workflow Builder is scheduled for shutdown on February 1, 2027. Convert your apps to edit in Service Studio before then so you can keep making changes to them. Refer to [Converting a Workflow Builder app to Service Studio](how-convert-service-studio.md) for the steps.
+
+</div>
+
 To start creating your app using the New Initiative Request template, follow the steps below.
 
 1. On the initial screen, select the **Project Request** option. Workflow Builder then displays a preview about creating apps with the selected template.

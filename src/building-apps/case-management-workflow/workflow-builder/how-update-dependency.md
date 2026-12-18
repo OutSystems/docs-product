@@ -25,6 +25,12 @@ coverage-type:
 
 # How to install or update dependencies
 
+<div class="warning" markdown="1">
+
+Workflow Builder is scheduled for shutdown on February 1, 2027. Convert your apps to edit in Service Studio before then so you can keep making changes to them. Refer to [Converting a Workflow Builder app to Service Studio](how-convert-service-studio.md) for the steps.
+
+</div>
+
 [Workflow Builder](http://workflowbuilder.outsystems.com/) has one dependency, the Case Management framework.
 To publish Workflow Builder apps, the environment must have the latest version of the Case Management framework.
 

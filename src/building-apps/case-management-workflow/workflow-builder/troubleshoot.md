@@ -28,6 +28,12 @@ topic:
 
 # Troubleshooting Workflow Builder
 
+<div class="warning" markdown="1">
+
+Workflow Builder is scheduled for shutdown on February 1, 2027. Convert your apps to edit in Service Studio before then so you can keep making changes to them. Refer to [Converting a Workflow Builder app to Service Studio](how-convert-service-studio.md) for the steps.
+
+</div>
+
 This page describes the troubleshooting procedures for the [Workflow Builder](http://workflowbuilder.outsystems.com/) app developers and the IT administrators.
 
 ## Troubleshooting for workflow app developers

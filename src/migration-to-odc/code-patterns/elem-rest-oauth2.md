@@ -9,10 +9,10 @@ helpids: 30631
 tags:
   - Authentication
   - Authorization
-  - Developer
   - OAuth
   - REST
   - Security
+  - Troubleshooting
   - Web services
 audience:
   - Developer

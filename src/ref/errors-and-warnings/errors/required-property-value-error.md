@@ -2,6 +2,7 @@
 summary: Required Property Value Error in OutSystems 11 (O11) lists TrueChange fixes for missing widget properties like Value, Source, and On Click.
 tags:
   - Troubleshooting
+  - UI
   - Widgets
 locale: en-us
 guid: 104aade7-8bf2-4e15-9871-f05e91e008f6

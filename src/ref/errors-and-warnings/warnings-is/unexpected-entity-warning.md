@@ -8,6 +8,7 @@ figma:
 tags:
   - Data Model
   - Entities
+  - Table
   - Troubleshooting
 audience:
   - Developer

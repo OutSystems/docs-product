@@ -7,7 +7,10 @@ figma: https://www.figma.com/design/eFWRZ0nZhm5J5ibmKMak49/Reference?node-id=306
 summary: Explore how OutSystems 11 (O11) manages resource properties and deployment actions in its Resource Editor.
 tags:
   - .NET
+  - Deploy
   - Extensions
+  - Platform Server
+  - Templates
 audience:
   - Developer
   - Platform administrator

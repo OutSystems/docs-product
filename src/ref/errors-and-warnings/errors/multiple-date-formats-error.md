@@ -8,6 +8,7 @@ figma:
 tags:
   - REST
   - Troubleshooting
+  - Web services
 audience:
   - Developer
 outsystems-tools:

@@ -16898,6 +16898,10 @@ knowledge-needs:
     - name: OutSystems MCP
       id: outsystems-mcp
       description: Wants to know what OutSystems MCP is in ODC, how it works, and what it enables, so that they decide whether to build apps from their MCP host.
+    - name: Send MCP feedback
+      id: send-mcp-feedback
+      description: Wants to send feedback about OutSystems MCP from an MCP host using the
+        feedback tool, so the OutSystems team can act on product feedback.
   - name: Semantic Search
     id: semantic-search
     subtopics:

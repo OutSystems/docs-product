@@ -17080,7 +17080,7 @@ knowledge-needs:
     id: mentor-web-prompts
     subtopics:
     - name: UI pattern prompts
-      id: ui-pattern-prompts
+      id: mentor-web-ui-pattern-prompts
       description: Wants to select and phrase prompts for Mentor Web to generate the right
         UI pattern for a given dataset shape, using prompt progressions from
         basic to detailed and respecting each pattern's entity and attribute

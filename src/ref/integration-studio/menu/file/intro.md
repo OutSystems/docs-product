@@ -13,6 +13,7 @@ tags:
   - Platform Server
 audience:
   - Developer
+  - Platform administrator
 outsystems-tools:
   - integration studio
 coverage-type:

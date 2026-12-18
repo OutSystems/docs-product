@@ -110,28 +110,6 @@ In environments where many developers work on the same module at the same time, 
 
 ![Screenshot of the compare and merge window in OutSystems Service Studio indicating conflicts.](images/conflicts-detected-ss.png "Conflicts Detected")
 
-To supercharge the development process, OutSystems offers the following design tools:
-
-* For reactive Web apps, **Workflow Builder** empowers business experts, analysts, and process owners to solve their own internal productivity challenges through an easy-to-use wizard that abstracts the development process.
-
-### Workflow Builder
-
-[Workflow Builder](../../building-apps/case-management-workflow/workflow-builder/intro.md) is an IT-governed tool that allows anyone in the organization who designs and manages workflows to quickly build apps for task management and automation, thus extending the team of in-house app developers.
-
-![Screenshot of the Workflow Builder interface in OutSystems.](images/untap-talent-deliver-apps-figure-ss.png "Workflow Builder Interface")
-
-**Workflow Builder** generates reactive web apps and deploys them on your development environment, going through the same application development lifecycle as any other OutSystems app, with proper architecture, and following all the best practices.
-
-When published in the target environment, **Workflow Builder** bootstraps the app's configurations, which includes creating groups of users and app roles.
-
-While a workflow app can be designed from scratch, **Workflow Builder** includes templates to accelerate development for the following use cases:
-
-* Project request
-* Approval request
-* Issue report
-
-A workflow app, as it evolves, may outgrow its original design. For example, its scope may expand to require a feature that is not available in **Workflow Builder**, such as integration with an outside service like SAP or Salesforce. In this case, [the workflow app can be converted](../../building-apps/case-management-workflow/workflow-builder/how-convert-service-studio.md) to **Service Studio**, where it can continue to be developed with all of the capabilities available in the OutSystems platform.
-
 ## Test
 
 No one disputes the importance of testing throughout the application lifecycle. The heat in the discussion comes from details about automation, techniques, priorities, budget allocations, and team resources. However, everyone agrees that, if there were an ideal solution, it would be fast, efficient, automatic—and would catch that bug lurking in production, soon to be discovered by a dissatisfied user.

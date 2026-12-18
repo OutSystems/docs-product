@@ -56,10 +56,6 @@ There are several prebuilt elements that you can use to build your apps faster. 
 * [User interface patterns](https://www.outsystems.com/OutSystemsUIWebsite/PatternsOverview)
 * [Choose the right app for your project](right-app.md)
 
-You can also use OutSystems builder to prototype the front end of mobile apps or create workflows, if your product license includes these tools. With the builders you can start creating your apps without Service Studio.
-
-* [Workflow Builder](../building-apps/case-management-workflow/workflow-builder/intro.md) lets you create fully functional web apps to automate and manage simple workflows.
-
 <div class="info" markdown="1">
 
 With [OutSystems MCP](../agentic-development/outsystems-mcp-overview.md) (also known as OutSystems Agent Experience), the agent in an AI application that supports MCP explains, analyzes, and changes the module you have open in Service Studio. To connect your AI application, refer to [Get started with OutSystems MCP](../agentic-development/get-started.md).

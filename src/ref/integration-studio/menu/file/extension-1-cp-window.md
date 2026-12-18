@@ -9,6 +9,9 @@ tags:
   - 1-Click Publish
   - Deploy
   - Extensions
+  - Platform Server
+  - Troubleshooting
+  - UI
 audience:
   - Developer
 outsystems-tools:

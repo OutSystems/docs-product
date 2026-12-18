@@ -7,7 +7,9 @@ figma: https://www.figma.com/design/eFWRZ0nZhm5J5ibmKMak49/Reference?node-id=307
 summary: Learn about the Verify window in OutSystems 11 (O11), essential for extension verification and error handling.
 tags:
   - 1-Click Publish
+  - Debugging
   - Extensions
+  - Testing
   - Troubleshooting
 audience:
   - Developer

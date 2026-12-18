@@ -8,6 +8,7 @@ figma:
 tags:
   - Screens
   - Traditional Web
+  - Troubleshooting
   - Widgets
 audience:
   - Front-end developer

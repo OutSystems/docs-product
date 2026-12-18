@@ -4,6 +4,7 @@ tags:
   - Authentication
   - Authorization
   - Best Practices
+  - External Authentication
   - REST
   - Security
 locale: en-us

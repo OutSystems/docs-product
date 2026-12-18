@@ -7,6 +7,7 @@ platform-version: o11
 figma: https://www.figma.com/design/eFWRZ0nZhm5J5ibmKMak49/Reference?node-id=3072-5&t=wVzbD9aw4fUXUtiF-1
 tags:
   - Extensions
+  - UI
 audience:
   - Developer
 outsystems-tools:

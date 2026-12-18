@@ -10,6 +10,8 @@ coverage-type:
 topic:
   - adaptive-ui-patterns
 tags:
+  - Front-End
+  - Traditional Web
   - UI
   - UI Patterns
   - Web

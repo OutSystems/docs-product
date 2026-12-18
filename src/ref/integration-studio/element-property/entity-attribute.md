@@ -8,6 +8,7 @@ summary: Explore the detailed properties of entity attributes in OutSystems 11 (
 tags:
   - Data Model
   - Entities
+  - External Databases
 audience:
   - Developer
 outsystems-tools:

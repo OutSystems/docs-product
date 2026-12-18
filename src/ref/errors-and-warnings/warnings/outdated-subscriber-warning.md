@@ -9,7 +9,6 @@ platform-version: o11
 figma:
 tags:
   - Authentication
-  - External Authentication
   - Troubleshooting
 audience:
   - Developer

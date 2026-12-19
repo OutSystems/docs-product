@@ -12,8 +12,8 @@ tags:
   - UI Patterns
   - Widgets
 audience:
-  - Front-end developer
   - Developer
+  - Front-end developer
 outsystems-tools:
   - none
 coverage-type:

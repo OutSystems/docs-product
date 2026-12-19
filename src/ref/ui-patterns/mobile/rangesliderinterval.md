@@ -3,7 +3,7 @@ tags:
   - Events
   - OutSystems UI
   - UI Patterns
-summary: Explore the technical functionalities and events of OutSystems 11 (O11) Range Slider Interval for enhanced UI control in mobile and reactive web apps.
+summary: OutSystems 11 (O11) Range Slider Interval API reference covers events, drag-end changes, modifiers, and tooltip decimal formatting.
 locale: en-us
 guid: 0a4c0ebb-4ee1-4443-9ab8-971329ca1541
 app_type: mobile apps, reactive web apps

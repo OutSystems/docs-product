@@ -1,5 +1,5 @@
 ---
-summary: Learn how to create users, user roles and permissions management to restrict access to application screens, interface elements and operations by its end users.
+summary: OutSystems 11 (O11) user providers share users and sessions across modules and support single sign-on and multi-tenant apps.
 tags:
   - End-user Authentication
   - End-users

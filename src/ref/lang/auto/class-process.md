@@ -1,5 +1,5 @@
 ---
-summary: Learn how to integrate and manage business processes in your applications using OutSystems 11 (O11).
+summary: OutSystems 11 (O11) process properties define exposure, launch behavior, end-user details, and runtime identifiers in Service Studio.
 helpids: 17016
 locale: en-us
 guid: 27d0d6c8-85f1-45aa-adf1-a6333b01c3b9

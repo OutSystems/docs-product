@@ -1,5 +1,5 @@
 ---
-summary: OutSystems 11 (O11) Traditional Web Apps reference organizes documentation on web interfaces, logic tools, and system events unique to this app type.
+summary: OutSystems 11 (O11) Traditional Web Apps reference clarifies which documentation applies exclusively to Traditional Web Apps.
 tags:
   - Traditional Web
 locale: en-us

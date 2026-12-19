@@ -1,7 +1,9 @@
 ---
 tags:
+  - Front-End
   - Performance
   - Traditional Web
+  - UI
   - UI Patterns
 summary: Explore how OutSystems 11 (O11) enhances Traditional Web Apps with the Load on Visible feature, improving UI performance and efficiency.
 locale: en-us

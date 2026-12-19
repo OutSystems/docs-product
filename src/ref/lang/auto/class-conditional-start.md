@@ -10,6 +10,7 @@ tags:
   - Business Processes
   - Entities
   - Events
+  - Triggers
   - Workflows
 audience:
   - Developer

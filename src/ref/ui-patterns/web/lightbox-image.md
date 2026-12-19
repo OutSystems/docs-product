@@ -5,6 +5,7 @@ tags:
   - OutSystems UI
   - Themes
   - Traditional Web
+  - UI
   - UI Patterns
 summary: Learn to customize the Light Box Image UI Pattern in OutSystems 11 (O11) with CSS for enhanced visuals.
 locale: en-us

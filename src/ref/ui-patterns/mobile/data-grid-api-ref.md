@@ -2,6 +2,7 @@
 tags:
   - Front-End
   - JavaScript
+  - Sorting
   - Table
   - UI Patterns
   - Web

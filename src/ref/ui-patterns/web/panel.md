@@ -2,7 +2,9 @@
 tags:
   - CSS
   - Front-End
+  - Layouts
   - Traditional Web
+  - UI
   - UI Patterns
   - Widgets
 summary: Explore advanced UI customization in OutSystems 11 (O11) for Traditional Web Apps, including adding box-shadow effects to panels.

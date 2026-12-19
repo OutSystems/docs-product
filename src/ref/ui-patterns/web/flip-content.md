@@ -2,6 +2,9 @@
 tags:
   - CSS
   - Events
+  - Layouts
+  - Logic
+  - Screens
   - Traditional Web
   - UI Patterns
 summary: Explore the advanced use cases and CSS selectors for the Flip Content UI Pattern in OutSystems 11 (O11).

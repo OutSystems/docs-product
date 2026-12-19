@@ -9,6 +9,8 @@ figma:
 tags:
   - Accessibility
   - Events
+  - Pagination
+  - Sorting
   - Table
   - UI
   - Widgets

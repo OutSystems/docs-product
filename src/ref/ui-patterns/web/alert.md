@@ -1,9 +1,11 @@
 ---
 tags:
   - CSS
+  - Front-End
   - Traditional Web
   - UI
   - UI Patterns
+  - Web
 topic:
   - customize-ui-patterns
 summary: Explore the CSS selectors and advanced use cases for the Alert UI Pattern in OutSystems 11 (O11) for Traditional Web Apps.

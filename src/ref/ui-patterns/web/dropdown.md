@@ -2,8 +2,11 @@
 tags:
   - CSS
   - Front-End
+  - Layouts
   - Traditional Web
+  - UI
   - UI Patterns
+  - Web
   - Widgets
 summary: Explore dropdown component customization in Traditional Web Apps using OutSystems 11 (O11).
 locale: en-us

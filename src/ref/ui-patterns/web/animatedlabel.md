@@ -1,8 +1,11 @@
 ---
 tags:
   - CSS
+  - Front-End
+  - Layouts
   - OutSystems UI
   - Traditional Web
+  - UI
   - UI Patterns
 summary: "Animated Label UI Pattern in OutSystems 11 (O11): CSS selector classes, layout diagram, and steps to reposition the active label with custom CSS."
 locale: en-us

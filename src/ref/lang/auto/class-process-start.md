@@ -15,6 +15,7 @@ outsystems-tools:
   - service studio
 coverage-type:
   - remember
+  - apply
 topic:
   - conditional-process-start-o11
   - design-process-flow

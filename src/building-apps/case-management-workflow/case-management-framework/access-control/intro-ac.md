@@ -11,8 +11,8 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma:
 audience:
-  - Platform administrator
   - Developer
+  - Platform administrator
 outsystems-tools:
   - case management framework
 coverage-type:

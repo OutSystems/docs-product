@@ -16,6 +16,7 @@ figma: https://www.figma.com/design/rdSCF3WV51agwVCcEFkx2I/App-architecture?node
 audience:
   - Developer
   - Architect
+  - Tech lead
 outsystems-tools:
   - none
 coverage-type:

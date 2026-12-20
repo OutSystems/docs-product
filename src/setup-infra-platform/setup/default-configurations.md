@@ -7,7 +7,9 @@ platform-version: o11
 figma:
 tags:
   - Deploy
+  - External Databases
   - Infrastructure
+  - Logging
   - Platform Server
   - SQL
 audience:

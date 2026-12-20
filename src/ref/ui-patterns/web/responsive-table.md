@@ -2,9 +2,11 @@
 tags:
   - CSS
   - Front-End
+  - Layouts
   - Table
   - Traditional Web
   - UI Patterns
+  - Web
 summary: Learn how to configure responsive tables in Traditional Web Apps using OutSystems 11 (O11).
 locale: en-us
 guid: 7b507cb7-8c2c-4705-a564-69e0bda38397

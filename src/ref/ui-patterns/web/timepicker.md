@@ -2,9 +2,11 @@
 tags:
   - CSS
   - Events
+  - Front-End
   - Traditional Web
   - UI
   - UI Patterns
+  - Web
 summary: Explore the features and advanced use cases of the Time Picker UI component in OutSystems 11 (O11).
 locale: en-us
 guid: 19d186e8-664b-4066-9e83-e866c45cbba7

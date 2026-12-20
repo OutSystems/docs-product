@@ -1,9 +1,12 @@
 ---
 tags:
+  - Front-End
+  - Layouts
   - OutSystems UI
   - Traditional Web
   - UI
   - UI Patterns
+  - Widgets
 summary: Learn how to integrate the Button Group UI Pattern in Traditional Web Apps using OutSystems 11 (O11).
 locale: en-us
 guid: 42dbee79-dfe8-4f57-8fb7-d5a19e8bf87d

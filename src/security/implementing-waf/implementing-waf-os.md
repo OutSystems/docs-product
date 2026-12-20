@@ -1,6 +1,8 @@
 ---
 summary: OutSystems 11 (O11) security relies on a Web Application Firewall to filter HTTP/HTTPS traffic and align with OWASP Top 10 risks.
 tags:
+  - Logging
+  - Monitoring
   - OWASP
   - Security
   - Web

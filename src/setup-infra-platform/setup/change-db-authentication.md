@@ -3,6 +3,7 @@ summary: Guide on changing SQL Server database authentication modes in OutSystem
 tags:
   - Authentication
   - Infrastructure
+  - Platform Server
   - SQL
 locale: en-us
 guid: 34EF8749-5F32-456F-965D-5FF41037B82C

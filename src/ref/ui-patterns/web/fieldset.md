@@ -2,6 +2,7 @@
 tags:
   - CSS
   - Front-End
+  - Themes
   - Traditional Web
   - UI Patterns
 summary: Learn how to customize the Fieldset UI Pattern in Traditional Web Apps using custom CSS in OutSystems 11 (O11).

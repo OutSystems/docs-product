@@ -1,8 +1,11 @@
 ---
 tags:
   - CSS
+  - Front-End
   - Traditional Web
+  - UI
   - UI Patterns
+  - Web
 summary: Explore UI customization options for the Progress Circle in OutSystems 11 (O11).
 locale: en-us
 guid: 26092480-0d4f-441c-aeca-c82f31a3df51

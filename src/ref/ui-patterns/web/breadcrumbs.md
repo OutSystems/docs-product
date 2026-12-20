@@ -1,7 +1,11 @@
 ---
 tags:
+  - Developer
+  - Front-End
   - Traditional Web
+  - UI
   - UI Patterns
+  - Web
   - Widgets
 summary: Explore breadcrumb integration in Traditional Web Apps using OutSystems 11 (O11).
 locale: en-us

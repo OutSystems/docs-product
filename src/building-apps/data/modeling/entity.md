@@ -7,7 +7,6 @@ platform-version: o11
 figma:
 tags:
   - Data
-  - Data Integrity
   - Data Model
   - Entities
   - Indexes

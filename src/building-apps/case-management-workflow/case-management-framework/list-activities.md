@@ -1,6 +1,5 @@
 ---
 tags:
-  - Aggregates
   - Case Management framework
   - Entities
   - Screens

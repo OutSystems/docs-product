@@ -1,5 +1,5 @@
 ---
-summary: Explore widget functionalities in OutSystems 11 (O11) for efficient UI screen design.
+summary: OutSystems 11 (O11) widgets help you design screens with tables, inputs, navigation, conditions, and reusable blocks.
 tags:
   - Blocks
   - Front-End

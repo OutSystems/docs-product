@@ -26,7 +26,7 @@ topic:
 isautopublish: true
 ---
 
-# Mobile Plugins
+# Mobile plugins
 
 <div class="info" markdown="1">
 
@@ -64,7 +64,6 @@ You may also create mobile plugins by [wrapping an Apache Cordova plugin into a 
 | [OneSignal Notifications](<http://www.outsystems.com/forge/component/2119/onesignal-plugin/>) | Push notifications using OneSignal, with deep-linking and actions. | No |
 | [Payments](https://www.outsystems.com/forge/component-overview/13678/payments-plugin) | Allows the addition of a payments experience using Apple Pay and Google Pay. | No |
 | [Performance Monitoring](https://www.outsystems.com/forge/Component_Overview.aspx?ProjectId=10706) | Firebase-based plugin that lets you understand how you can improve the performance of your app. | No |
-| [Social Login Mobile](<https://www.outsystems.com/forge/component-overview/7895/social-login-mobile>) | Lets you set a login experience that resorts to an external provider, namely Google, Apple, Facebook, or LinkedIn. | Yes |
 | [SSL Pinning](<https://www.outsystems.com/forge/component-overview/1873/ssl-pinning-plugin>) | Provide an extra layer of security to HTTPS communications by adding a verification of the server certificate against hashes of public keys. | No |
 | [Touch ID](<https://www.outsystems.com/forge/component-details/1431/Touch+ID+Plugin/>) | Use authentication with biometrics in your application. | No |
 
@@ -90,7 +89,7 @@ To install a supported plugin from Forge:
 
 1. In the Forge plugin page, click **INSTALL** and follow the instructions to install the plugin and optionally the demo app that comes with the plugin.
 
-    ![Screenshot showing the INSTALL button on a Forge plugin page](images/forge-install.png "Forge Plugin Installation")
+    ![Screenshot showing the INSTALL button on a Forge plugin page](images/forge-install-fg.png "Forge Plugin Installation")
 
 1. Once the installation finishes, [reference the plugin in your module](#referencing-a-plugin).
 

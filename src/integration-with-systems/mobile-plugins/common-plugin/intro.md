@@ -12,6 +12,7 @@ tags:
   - Screens
 audience:
   - Developer
+  - Front-end developer
 outsystems-tools:
   - service studio
   - forge

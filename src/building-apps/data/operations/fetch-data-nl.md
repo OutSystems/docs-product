@@ -8,8 +8,8 @@ figma: https://www.figma.com/file/iBD5yo23NiW53L1zdPqGGM/Developing%20an%20Appli
 tags:
   - Aggregates
   - Data
+  - Entities
   - Sorting
-  - UX
 audience:
   - Developer
   - Front-end developer

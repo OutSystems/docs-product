@@ -8,7 +8,6 @@ figma:
 tags:
   - Front-End
   - Mobile app
-  - Traditional Web
   - UI
   - UI Patterns
   - UX

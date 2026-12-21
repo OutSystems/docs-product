@@ -7,7 +7,6 @@ figma: https://www.figma.com/file/iBD5yo23NiW53L1zdPqGGM/Developing%20an%20Appli
 summary: Learn how to design sequential activities in OutSystems 11 (O11) by connecting them in the flow path according to their execution order.
 tags:
   - Business Processes
-  - Logic
   - Workflows
 audience:
   - Developer

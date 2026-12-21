@@ -6170,6 +6170,13 @@ knowledge-needs:
         LdapFilterEncode() before assembling LDAP_Search, LDAP_Search_WithAuthenticationType,
         or LDAP_Login filters, so that attacker-controlled values can't alter
         the LDAP filter structure.
+    - name: Fix XSLT injection
+      id: fix-xslt-injection
+      description: Wants to resolve the Service Studio warning that an XSL
+        stylesheet passed to Xsl_Transform may be built from untrusted input,
+        by using a literal stylesheet and passing dynamic data through the Xml
+        input, in OutSystems 11, so that untrusted stylesheet content can't
+        execute privileged actions on the server.
     - name: Fix open redirect warning
       id: fix-open-redirect-warning
       description: Wants to resolve the Service Studio warning that an
@@ -6248,6 +6255,12 @@ knowledge-needs:
         action and validating its inputs and the user's permission for the
         specific record, so unauthorized or invalid changes cannot reach the
         database.
+    - name: Secure unsafe actions
+      id: secure-unsafe-actions
+      description: Wants to move unsafe built-in or system action calls out of
+        client-side logic into a server action and build or validate their inputs
+        on the server, so end users cannot tamper with inputs to trigger
+        unauthorized behavior.
     - name: Protect access control
       id: protect-access-control
       description: Wants to protect OutSystems 11 applications from access
@@ -24657,6 +24670,9 @@ knowledge-needs:
   - name: Code Patterns
     id: code-patterns
     subtopics:
+    - name: Conversion patterns
+      id: conversion-patterns
+      description: Wants to identify dependencies in an O11 application that ODC does not support before conversion, so they can plan replacements or workarounds.
     - name: Fix built-in function pattern
       id: fix-built-in-function-pattern
       description: Wants to manually replace O11 built-in functions that don't exist in ODC
@@ -24679,6 +24695,11 @@ knowledge-needs:
         before O11 to ODC conversion by routing the service through an ESB or API
         gateway, or replacing the integration with ODC custom code, so the
         dependency does not block conversion.
+    - name: SAP BAPI pattern
+      id: sap-bapi-pattern
+      description: Wants to replace an O11 SAP BAPI integration after O11 to ODC
+        code conversion with an ODC-supported external data connection and
+        Aggregate, so the migrated app can fetch SAP data.
     - name: Incompatible built-in functions
       id: incompatible-built-in-functions
       description: Wants to identify O11 built-in functions incompatible with ODC

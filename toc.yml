@@ -621,6 +621,10 @@
     # Convert Traditional to Reactive
     - href: building-apps/traditional-to-reactive/traditional-to-reactive.md
     - topics:
+        - href: building-apps/traditional-to-reactive/convert-with-ai-agent.md
+        - topics:
+            - href: building-apps/traditional-to-reactive/ai-agent-prompts.md
+        - href: building-apps/traditional-to-reactive/convert-manually.md
         - href: building-apps/traditional-to-reactive/conversion-mapping.md
 # Debugging apps
 - href: debugging-apps/intro.md

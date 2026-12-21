@@ -1,7 +1,7 @@
 ---
 guid: 6e74b8a7-7908-4096-a0ea-feaf4e9a3e60
 locale: en-us
-summary: Examples of what the agent in your MCP host reads and changes in an O11 module through OutSystems MCP, grouped by task.
+summary: OutSystems MCP in O11 reads data models, logic, screens, and module settings, and converts Traditional Web modules to Reactive.
 figma:
 coverage-type:
   - remember
@@ -22,7 +22,7 @@ tags:
   - Data Model
   - Logic
   - Screens
-  - Web
+  - Traditional Web
   - Widgets
 outsystems-tools:
   - service studio
@@ -32,7 +32,7 @@ isautopublish: true
 
 # OutSystems MCP capabilities
 
-The agent in your MCP host reads and changes an O11 module through the tools that the Service Studio MCP server exposes. This page groups examples of those capabilities by task: the data model and logic, screens and web blocks, other module elements, changes to the module, and advanced reads.
+The agent in your MCP host reads and changes an O11 module through the tools that the Service Studio MCP server exposes. This page groups examples of those capabilities by task, such as data model and logic, screens and web blocks, changes to the module, and conversion of Traditional Web modules to Reactive.
 
 Use this page to plan a request before you connect an MCP host, or to check whether a task fits what OutSystems MCP in O11 supports. The examples apply to the modules you have open in Service Studio and the elements they use from referenced modules. The examples are representative, not a complete list, and the exact tool set changes between releases.
 
@@ -79,6 +79,20 @@ The write capabilities on this page are Beta Features. Reads are Generally Avail
 The agent also changes the module you have open, the same as a change you make yourself in Service Studio. For example, when the agent renames an action, every place the module uses that action shows the new name. A change merges into the module according to the **Write permissions** setting in the **MCP Server** window. For the settings and who publishes under each one, refer to [Write review](security-data-handling.md#write-review).
 
 The agent also discards a pending change before it merges, and refreshes the module's references to their latest version, the same as the **Refresh All** action in the **Manage Dependencies** window.
+
+## Traditional to Reactive conversion {#conversion}
+
+The agent converts a Traditional Web module to a Reactive module and works through what the conversion leaves behind. For example, the agent:
+
+* Runs **Convert to Reactive** in Service Studio and fixes the errors, warnings, and mock elements that the conversion leaves.
+
+* Makes the changes that Reactive needs for data fetching and security.
+
+* Publishes the converted module and compares it with the Traditional app in a browser.
+
+These capabilities need the Traditional to Reactive skills in your MCP host, in addition to the OutSystems skill for O11. For the complete prerequisites and steps, refer to [Convert Traditional Web modules to Reactive with an AI agent](../building-apps/traditional-to-reactive/convert-with-ai-agent.md). Refer also to the [OutSystems MCP prerequisites](get-started.md#prerequisites)
+
+For the example prompts, refer to [Prompts to convert Traditional Web modules to Reactive](../building-apps/traditional-to-reactive/ai-agent-prompts.md).
 
 ## Advanced reads
 

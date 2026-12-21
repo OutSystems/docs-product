@@ -21,7 +21,7 @@ outsystems-tools:
 coverage-type:
   - apply
 topic:
-  - date-picker-reference
+  - date-picker-reference-o11
   - use-date-picker
 ---
 

@@ -22,6 +22,9 @@ outsystems-tools:
 coverage-type:
   - apply
   - understand
+topic:
+  - rest-auth-callback
+  - secure-rest-api
 isautopublish: true
 ---
 

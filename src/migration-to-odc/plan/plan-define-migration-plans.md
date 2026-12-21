@@ -7,6 +7,9 @@ coverage-type:
   - apply
   - understand
 topic:
+  - conversion-plan-dependencies
+  - conversion-plan-order
+  - create-conversion-plans
 app_type: mobile apps, reactive web apps
 platform-version: o11
 audience:

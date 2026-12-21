@@ -21,6 +21,10 @@ audience:
 outsystems-tools:
   - service studio
   - app conversion kit
+topic:
+  - create-conversion-plans
+  - design-odc-architecture
+  - plan-data-migration
 coverage-type:
   - understand
   - apply

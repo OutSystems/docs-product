@@ -14,6 +14,8 @@ platform-version: o11
 figma:
 coverage-type:
   - remember
+topic:
+  - workspace-elements
 isautopublish: true
 outsystems-tools:
   - none

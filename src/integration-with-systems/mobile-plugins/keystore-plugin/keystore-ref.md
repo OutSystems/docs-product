@@ -7,6 +7,8 @@ platform-version: o11
 figma:
 coverage-type:
   - remember
+topic:
+  - keystore-plugin-reference
 tags:
   - Android
   - Authentication

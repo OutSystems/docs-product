@@ -19,6 +19,8 @@ outsystems-tools:
 coverage-type:
   - understand
   - apply
+topic:
+  - design-odc-architecture
 ---
 
 # Map O11 to ODC architecture

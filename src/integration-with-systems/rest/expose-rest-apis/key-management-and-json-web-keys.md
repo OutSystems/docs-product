@@ -2,7 +2,7 @@
 summary: Learn how to design and manage JWT signing keys and JSON Web Keys (JWK) for securing exposed REST APIs in OutSystems 11 (O11).
 tags:
   - Authentication
-  - Forge
+  - Best Practices
   - REST
   - Security
 locale: en-us

@@ -7,9 +7,7 @@ figma:
 summary: OutSystems 11 (O11) provides three logging levels for REST APIs and SOAP Web Services - Default, Troubleshoot, and Full.
 tags:
   - Logging
-  - Monitoring
   - REST
-  - Security
   - SOAP
   - Troubleshooting
   - Web services

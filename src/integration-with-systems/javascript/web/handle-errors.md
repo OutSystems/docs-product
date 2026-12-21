@@ -3,6 +3,7 @@ summary: Explore how to manage JavaScript errors in OutSystems 11 (O11) for Trad
 tags:
   - Debugging
   - Extensions
+  - Front-End
   - JavaScript
   - Traditional Web
   - Web

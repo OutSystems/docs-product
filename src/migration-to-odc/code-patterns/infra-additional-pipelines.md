@@ -15,6 +15,7 @@ audience:
   - Platform administrator
 tags:
   - Architecture
+  - Deploy
   - Infrastructure
 outsystems-tools:
   - none

@@ -14,6 +14,7 @@ audience:
   - Developer
 tags:
   - REST
+  - Troubleshooting
   - Web services
 outsystems-tools:
   - conversion assessment tool

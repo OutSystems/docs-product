@@ -23610,6 +23610,12 @@ knowledge-needs:
       description: Wants to identify the Users component as the built-in
         sign-in and authentication provider for OutSystems 11 apps, so
         they know which platform component handles app access.
+    - name: Users app overview
+      id: users-app-overview-o11
+      description: Wants to know what the built-in Users application manages
+        in OutSystems 11, including end-users, application roles, and groups,
+        so that they can identify the correct component for role-based
+        security administration.
     - name: Register user actions
       id: register-user-system-actions-odc
       description: Wants to register a new end user in ODC's built-in
@@ -26124,6 +26130,11 @@ knowledge-needs:
         11 on-premises or private cloud infrastructure, including redundancy
         across servers, datacenters, or geographic areas, so that they can
         select an architecture that meets business continuity needs.
+    - name: Disaster recovery strategies
+      id: disaster-recovery-strategies
+      description: Wants to compare disaster recovery and high-availability
+        strategies for a self-managed infrastructure, so that they can select
+        complementary approaches for business continuity.
     - name: Disaster recovery plan
       id: disaster-recovery-plan
       description: Wants to create a disaster recovery plan for an OutSystems

@@ -11751,12 +11751,10 @@ knowledge-needs:
         configure chart data and formatting.
     - name: Configure Line Chart
       id: configure-line-chart
-      description: Wants to add the Line Chart widget to a screen and configure
-        its DataPointList (Label, Value, SeriesName) and Spline property,
-        then customize series and markers via SeriesStyling, in Service
-        Studio for OutSystems 11, so that a line chart with a smooth spline
-        line and custom markers displays correctly in traditional web apps,
-        mobile apps, and reactive web apps.
+      description: Wants to add and configure a Line Chart widget in Service
+        Studio for OutSystems 11, including its data, line smoothing, series,
+        and marker styling, so that a line chart displays correctly in
+        traditional web apps, mobile apps, and reactive web apps.
     - name: Configure Area Chart
       id: configure-area-chart
       description: Wants to add the Area Chart widget to a screen and configure
@@ -19733,6 +19731,11 @@ knowledge-needs:
         required PNG variants in a ZIP file and configuring splash screen paths and
         preferences in the Extensibility Configurations JSON, so that the app shows the
         intended splash screen before it finishes loading.
+    - name: Configure splash screens
+      id: configure-splash-screens
+      description: Wants to configure a mobile app's splash screen type, branding, loading
+        behavior, and startup screen options in ODC Studio, so that the app presents the
+        intended launch experience while it initializes.
     - name: Custom app icons
       id: custom-app-icons
       description: Wants to replace a mobile app's default icon with custom icon assets by
@@ -26759,6 +26762,12 @@ knowledge-needs:
         IP allowlisting) for streaming observability data from ODC to an
         APM tool, so they can prepare their APM tool's ingestion endpoint
         before configuring a stream.
+    - name: Stream status meanings
+      id: stream-status-meanings
+      description: Wants to understand the statuses a stream can report in the
+        ODC Portal and what each indicates about delivery, so they can tell
+        whether observability data is being delivered correctly to the
+        destination APM tool.
   - name: Stream configuration
     id: odc-stream-configuration
     subtopics:
@@ -26807,12 +26816,6 @@ knowledge-needs:
         by retrieving the New Relic API key and account location and configuring
         the stream in the ODC Portal, so that observability data reaches New
         Relic.
-    - name: Stream status meanings
-      id: stream-status-meanings
-      description: Wants to understand what the Active, Active with errors, and
-        Inactive statuses mean for a stream in the ODC Portal, so they can tell
-        whether observability data is being delivered correctly to the
-        destination APM tool.
 - name: O11 Data Migration
   guid: ''
   topics:
@@ -28072,12 +28075,16 @@ knowledge-needs:
   - name: Boot Camps
     id: boot-camps
     subtopics:
+    - name: Boot Camp pricing
+      id: boot-camp-pricing
+      description: Wants to find the price of an OutSystems Boot Camp, when planning
+        to attend instructor-led training, so that they can understand the payment
+        details before enrolling through a Training Partner.
     - name: Boot Camp registration
       id: boot-camp-registration
-      description: Wants to find the price of an OutSystems Boot Camp and register
-        for one, when planning to attend instructor-led training, so that they
-        can enroll through a Training Partner and receive schedule, location,
-        and payment details.
+      description: Wants to register for an OutSystems Boot Camp, when planning to
+        attend instructor-led training, so that they can enroll through a Training
+        Partner and receive schedule and location details.
   - name: Training and certification
     id: training-and-certification
     subtopics:

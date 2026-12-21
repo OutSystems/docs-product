@@ -6,8 +6,6 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma:
 tags:
-  - Developer
-  - Front-end developer
   - Logic
   - Troubleshooting
 audience:

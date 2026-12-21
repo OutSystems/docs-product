@@ -21,6 +21,7 @@ outsystems-tools:
 coverage-type:
   - apply
   - understand
+  - unblock
 topic:
   - trace-query-origin
 ---

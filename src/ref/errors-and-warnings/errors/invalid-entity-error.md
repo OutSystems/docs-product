@@ -11,6 +11,7 @@ tags:
   - Entities
   - Multi-Tenant
   - Troubleshooting
+  - Web services
 audience:
   - Developer
 outsystems-tools:

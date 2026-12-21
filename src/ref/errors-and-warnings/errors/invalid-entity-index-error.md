@@ -11,7 +11,6 @@ tags:
   - Debugging
   - Entities
   - Indexes
-  - SQL
   - Troubleshooting
 audience:
   - Developer

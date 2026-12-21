@@ -11,6 +11,7 @@ tags:
   - End-users
   - Entities
   - Infrastructure
+  - Testing
 audience:
   - Developer
   - Platform administrator

@@ -1,5 +1,5 @@
 ---
-summary: Explore how OutSystems 11 (O11) manages extensions efficiently in this detailed guide.
+summary: OutSystems 11 (O11) extensions support .NET integration, entity access, and reusable functionality in your apps.
 tags:
   - .NET
   - Entities

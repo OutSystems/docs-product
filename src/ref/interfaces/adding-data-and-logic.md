@@ -1,5 +1,5 @@
 ---
-summary: Explore how OutSystems 11 (O11) enhances data management and logic implementation in application development.
+summary: OutSystems 11 (O11) data and logic cover entities and application logic for building web and mobile apps.
 tags:
   - Data
   - Entities

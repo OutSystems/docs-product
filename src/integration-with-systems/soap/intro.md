@@ -1,5 +1,5 @@
 ---
-summary: Check how to consume or expose SOAP Web Services in OutSystems.
+summary: OutSystems 11 (O11) SOAP integration explains how to consume or expose SOAP web services in your apps.
 tags:
 - SOAP
 - Web services

@@ -17273,6 +17273,13 @@ knowledge-needs:
         details, adding one or more endpoints for the same model and version,
         setting endpoint priorities, and saving the configuration, so that the app
         can use Bedrock with prioritized failover endpoints.
+    - name: Add Azure OpenAI model
+      id: add-azure-openai-model
+      description: Wants to add an Azure OpenAI model in the AI Agent Builder app
+        by opening Configurations, selecting Azure OpenAI, entering model details,
+        adding one or more endpoints for the same model and version, setting
+        endpoint priorities, and saving the configuration, so that the app can use
+        Azure OpenAI with prioritized failover endpoints.
     - name: Configure Amazon Bedrock
       id: configure-amazon-bedrock
       description: Wants to request access to Amazon Bedrock Claude foundation models,

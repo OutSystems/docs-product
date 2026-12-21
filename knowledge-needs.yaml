@@ -14948,6 +14948,11 @@ knowledge-needs:
   - name: Service Studio workspace
     id: service-studio-workspace
     subtopics:
+    - name: Workspace elements
+      id: workspace-elements
+      description: Wants to look up the top-level elements that belong to web and
+        mobile applications, including modules, so they can identify the
+        building blocks available in the workspace.
     - name: Workspace navigation
       id: service-studio-workspace-navigation
       description: Wants to navigate the Service Studio workspace with
@@ -17856,6 +17861,11 @@ knowledge-needs:
         handle errors using each action's Success output, so that sensitive
         information like tokens or passwords is stored safely on iOS and
         Android devices.
+    - name: KeyStore plugin reference
+      id: keystore-plugin-reference
+      description: Wants to look up the KeyStore Plugin's client actions,
+        parameters, outputs, and platform-specific error codes, so that they
+        can implement secure key-value storage in an O11 mobile app.
     - name: KeyStore plugin availability
       id: keystore-plugin-availability
       description: Wants to troubleshoot the OS-PLUG-KSTR-0016 error by
@@ -24585,6 +24595,13 @@ knowledge-needs:
       description: Wants to understand how an existing OutSystems 11 app evolves
         into an ODC app through migration, using a worked example, so they can
         assess whether the migration approach fits a similar app.
+    - name: Design ODC architecture
+      id: design-odc-architecture
+      description: Wants to design the target ODC architecture by grouping
+        existing OutSystems 11 apps and modules into ODC apps and libraries,
+        separating mobile apps when needed, and identifying reusable components,
+        Forge components, and extensions before conversion, so they can plan a
+        migration structure that preserves clear asset boundaries.
   - name: Code Conversion
     id: code-conversion
     subtopics:
@@ -24672,6 +24689,25 @@ knowledge-needs:
         version, prior preparation steps, and unsupported deployment scenarios — so
         that they can confirm whether their environment is ready before starting the
         conversion process.
+  - name: Conversion planning
+    id: conversion-planning
+    subtopics:
+    - name: Create conversion plans
+      id: create-conversion-plans
+      description: Wants to create conversion plans in the Conversion Assessment
+        Tool by grouping ODC assets by app domain and selecting assets that are not
+        already assigned to another plan, so they can organize migration work for
+        development teams.
+    - name: Conversion plan dependencies
+      id: conversion-plan-dependencies
+      description: Wants to identify producer and consumer dependencies between
+        assets in different conversion plans, so they can account for cross-plan
+        dependencies when preparing apps for conversion.
+    - name: Conversion plan order
+      id: conversion-plan-order
+      description: Wants to determine the preparation and conversion order of
+        conversion plans from their dependency relationships, so they can prepare
+        producer plans before the consumer plans that depend on them.
   - name: Code Patterns
     id: code-patterns
     subtopics:

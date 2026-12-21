@@ -11339,21 +11339,26 @@ knowledge-needs:
       description: Wants to add the Date Picker UI Pattern to a screen, including adding
         the dependency when the widget does not appear in the Toolbox,
         creating the input and local variable, wiring the OnClose and OnSelect
-        events, and configuring its properties in Service Studio for
-        OutSystems 11, so that users can select a single date or a date range
-        in Traditional Web Apps.
+        events, assigning the selected date, and configuring its properties,
+        so that users can select a single date or a date range in an app.
     - name: Use Date Picker Range
       id: use-date-picker-range
-      description: Wants to add the Date Picker Range UI Pattern to a screen and configure
-        its properties, in Service Studio for OutSystems 11, so that users can
-        select a date range from a calendar, in mobile apps and reactive web
-        apps.
-    - name: Date Picker reference
-      id: date-picker-reference
+      description: Wants to add the Date Picker Range UI Pattern to a screen,
+        create local variables for the selected start and end dates, wire the
+        OnSelect event to those values, and configure its properties, so that
+        users can select a date range in an app.
+    - name: Date Picker reference O11
+      id: date-picker-reference-o11
       description: Wants to look up the Date Picker UI Pattern's configurable properties
         and advanced format options in Service Studio for OutSystems 11, so
         that they can correctly configure date selection behavior, disabled
         dates, default dates, and styling in Traditional Web Apps.
+    - name: Date Picker reference ODC
+      id: date-picker-reference-odc
+      description: Wants to look up the Date Picker UI Pattern's configurable
+        properties in ODC Studio, so that they can configure date formats,
+        selected dates, date limits, week-day order, and custom styling in
+        mobile apps and reactive web apps.
     - name: Search Balloon reference
       id: search-balloon-reference
       description: Wants to look up the Search Balloon UI Pattern's layout, events, and

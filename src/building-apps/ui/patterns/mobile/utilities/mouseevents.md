@@ -1,6 +1,5 @@
 ---
 tags:
-  - Accessibility
   - Events
   - Front-End
   - Mobile app

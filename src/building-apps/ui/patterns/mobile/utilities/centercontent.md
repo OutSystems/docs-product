@@ -1,9 +1,11 @@
 ---
 tags:
+  - Front-End
   - Mobile app
   - OutSystems UI
   - UI
   - UI Patterns
+  - Web
   - Widgets
 summary: Explore how to vertically center content in OutSystems 11 (O11) using the Center Content UI Pattern for mobile and reactive web apps.
 locale: en-us

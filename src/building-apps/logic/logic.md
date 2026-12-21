@@ -6,13 +6,13 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma:
 tags:
+  - Aggregates
   - Best Practices
   - Logic
   - Monitoring
   - Optimization
   - Performance
   - Timers
-  - Troubleshooting
 audience:
   - Developer
   - Front-end developer

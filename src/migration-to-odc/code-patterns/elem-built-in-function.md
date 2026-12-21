@@ -4,8 +4,9 @@ locale: en-us
 summary: This article provides guidelines for refactoring built-in functions usage to ensure compatibility with OutSystems Developer Cloud (ODC).
 figma: 
 coverage-type:
-  - unblock
   - understand
+  - apply
+  - unblock
 topic:
   - fix-built-in-function-pattern
   - incompatible-built-in-functions

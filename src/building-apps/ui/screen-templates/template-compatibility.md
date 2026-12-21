@@ -20,6 +20,7 @@ outsystems-tools:
   - service studio
 coverage-type:
   - apply
+  - unblock
 topic:
   - fix-theme-mismatch
 ---

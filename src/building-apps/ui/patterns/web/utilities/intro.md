@@ -6,9 +6,11 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma: https://www.figma.com/file/iBD5yo23NiW53L1zdPqGGM/Developing-an-Application?type=design&node-id=245%3A83&mode=design&t=u4ANW5BJS7Flsdmg-1
 tags:
+  - Front-End
   - Traditional Web
   - UI
   - UI Patterns
+  - Web
 audience:
   - Developer
   - Front-end developer

@@ -2,6 +2,7 @@
 summary: Explore setup, upgrade, and maintenance guides for OutSystems 11 (O11) infrastructure and platform.
 tags:
   - Infrastructure
+  - Lifecycle
   - Platform Server
 locale: en-us
 guid: 312AB9E8-0BED-4552-9A4F-DE948ED9A20B

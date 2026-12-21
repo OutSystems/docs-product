@@ -2,9 +2,11 @@
 tags:
   - CSS
   - Front-End
+  - Table
   - Traditional Web
   - UI
   - UI Patterns
+  - Widgets
 summary: Explore the integration of the User Initials UI Pattern in Traditional Web Apps using OutSystems 11 (O11).
 locale: en-us
 guid: 02ba4227-0341-4645-8202-58dcb3119d8d

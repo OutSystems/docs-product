@@ -16,6 +16,7 @@ tags:
   - Traditional Web
   - UI
   - UI Patterns
+  - Web
   - Widgets
 outsystems-tools:
   - none

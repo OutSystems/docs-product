@@ -7,11 +7,11 @@ platform-version: o11
 figma:
 tags:
   - Front-End
+  - Mobile app
   - OutSystems UI
   - Traditional Web
   - UI
   - UI Patterns
-  - UX
   - Web
 audience:
   - Developer

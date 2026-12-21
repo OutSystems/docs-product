@@ -1,7 +1,7 @@
 ---
 tags:
-  - Developer
   - Front-End
+  - Layouts
   - Traditional Web
   - UI
   - UI Patterns

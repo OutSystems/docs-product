@@ -1,5 +1,5 @@
 ---
-summary: Explore asynchronous JavaScript code handling in OutSystems 11 (O11) for efficient non-blocking operations in mobile and reactive web apps.
+summary: OutSystems 11 (O11) uses asynchronous JavaScript to call client actions with promises, $resolve(), and $reject() in mobile and reactive web apps.
 tags:
   - Asynchronous Processes
   - Best Practices

@@ -1,5 +1,5 @@
 ---
-summary: This article provides high-level overview on preparing O11 apps for conversion to OutSystems Developer Cloud (ODC).
+summary: O11 app conversion preparation covers architecture mapping, refactoring, QA deployment, and testing for OutSystems Developer Cloud (ODC).
 locale: en-us
 guid: 14a67d54-aa12-45bc-8262-48c9f2a2780c
 app_type: traditional web apps, mobile apps, reactive web apps

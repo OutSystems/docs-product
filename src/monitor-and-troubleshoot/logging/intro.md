@@ -1,5 +1,5 @@
 ---
-summary: OutSystems 11 (O11) features a scalable, efficient logging architecture that enhances application performance and security.
+summary: OutSystems 11 (O11) logging architecture uses asynchronous writes, separated log tables, and retention controls to protect application performance.
 locale: en-us
 guid: 08c5585e-6eef-4467-98a7-5fe02a6d6d53
 app_type: traditional web apps, mobile apps, reactive web apps

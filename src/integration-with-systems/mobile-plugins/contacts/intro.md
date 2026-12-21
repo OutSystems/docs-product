@@ -200,7 +200,7 @@ The following table lists the MABS versions that each Contacts plugin version su
 | Plugin version  | Compatible with MABS version |
 | :-------------- | :--------------------------- |
 | 5.0.0 and later | MABS 11.2 and later.         |
-| 4.0.7 and later | MABS 11.0 and later.         |
+| 4.0.7 and later | MABS 11.2 and later.         |
 
 ## Related resources {#related-resources}
 

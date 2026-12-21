@@ -59,7 +59,7 @@ After the build, test the app on a device. R8 can rename or remove code that you
 
 Supported OutSystems plugins include their own keep rules from the versions in the following table. Update the plugins that your app uses to these versions or later before you generate an optimized build. Plugins that aren't in the table don't need an update for R8.
 
-The versions apply to MABS 12.1 or later. If the MABS version that builds your app requires a higher plugin version, use the higher version.
+The versions apply to MABS 12.1 or later. If the MABS version that builds your app requires a higher plugin version, use the higher version. For the MABS 13 minimum versions, refer to [System requirements](https://success.outsystems.com/support/release_notes/mobile_apps_build_service_versions/mabs_13_release_notes/#system-requirements) in the MABS 13 release notes.
 
 The following table lists the minimum plugin versions for O11 apps.
 

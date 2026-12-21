@@ -1,6 +1,7 @@
 ---
 summary: Calendar Plugin for OutSystems 11 (O11) mobile apps lets you create, delete, and find device calendar events with iOS permission setup.
 tags:
+  - Android
   - Events
   - iOS
   - Mobile app
@@ -153,4 +154,6 @@ The table shows the compatibility of the Calendar Plugin with the Mobile Apps Bu
 | Plugin version  | Compatible with MABS version | Notes |
 | :-------------- | :--------------------------- | :---- |
 | 4.0.0 and later | MABS 11.2 and later.         |       |
-| 3.1.6 and later | MABS 11.0 and later.         |       |
+| 3.1.6 and later | MABS 11.2 and later.         |       |
+
+MABS 13 requires Calendar plugin 3.1.6 or later. For more information, refer to [System requirements](https://success.outsystems.com/support/release_notes/mobile_apps_build_service_versions/mabs_13_release_notes/#system-requirements) in the MABS 13 release notes.

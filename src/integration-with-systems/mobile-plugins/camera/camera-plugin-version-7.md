@@ -1,13 +1,13 @@
 ---
-summary: (Version 7) Explore the Camera plugin in OutSystems 11 (O11) for capturing and managing media in mobile and progressive web apps.
+summary: Camera plugin version 7 in OutSystems 11 (O11) supports photo capture, video recording, and gallery selection, with limitations in PWAs.
 tags:
+  - Android
   - Cordova
   - Logic
   - Mobile app
   - Native App
   - Plugins
   - Troubleshooting
-  - Widgets
 locale: en-us
 guid: fc2f349c-87b9-4529-a274-86b5c1577cce
 app_type: mobile apps
@@ -20,15 +20,16 @@ outsystems-tools:
   - service studio
   - forge
 coverage-type:
+  - remember
   - understand
   - apply
-  - remember
+  - unblock
 topic:
   - using-cordova-plugins
 isautopublish: true
 ---
 
-# Camera Plugin version 7
+# Camera plugin version 7
 
 <div class="info" markdown="1">
 
@@ -62,7 +63,7 @@ For example, the demo app shows how to:
 * Edit a picture taken with the camera or selected from the gallery.
 * Edit the picture displayed in the app.
 
-![Screenshot of the Camera Demo App interface showing options to take a picture, capture a video, select media from the gallery, and edit pictures.](images/camera-sample-app-v7-ss.png "Camera Demo App Screen")
+![Screenshot of the Camera Demo App interface showing options to take a picture, capture a video, select media from the gallery, and edit pictures.](images/camera-sample-app-v7-sa.png "Camera Demo App Screen")
 
 ## Take a picture
 
@@ -245,7 +246,9 @@ The following table shows the compatibility of the Camera plugin with the Mobile
 
 |Plugin version|Compatible with MABS version|Notes|
 |-|-|-|
-|7.6.4 and later|MABS 11.0 and later.||
+|7.6.4 and later|MABS 11.2 and later.||
+
+Camera plugin version 7 doesn't meet the MABS 13 minimum, which is version 8.0.4 or later. To build with MABS 13, migrate to version 8 or later. For the migration steps, refer to [Migrating camera plugin from version 7 to version 8](camera-plugin-migration-guide-7-to-8.md). For the MABS 13 minimum versions, refer to [System requirements](https://success.outsystems.com/support/release_notes/mobile_apps_build_service_versions/mabs_13_release_notes/#system-requirements) in the MABS 13 release notes.
 
 ## PWA functionality
 
@@ -285,7 +288,7 @@ If the camera stops working, swipe the open app up in App Switcher and reopen th
 In some Chrome versions, the picture displays rotated in the **Image** widget.
 There is no workaround.
 
-### CameraDirection setting has no effect
+### `CameraDirection` Setting has no effect
 
 **Applies to Android only.**
 

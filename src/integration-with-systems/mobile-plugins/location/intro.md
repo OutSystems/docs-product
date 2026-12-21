@@ -3,9 +3,11 @@ summary: Learn how to integrate GPS capabilities in your applications using the 
 tags:
   - Cordova
   - iOS
+  - Logic
   - Mobile app
   - Native App
   - Plugins
+  - Widgets
 locale: en-us
 guid: 73ec27db-dfe0-4318-852f-7eb8790ffa7d
 app_type: mobile apps
@@ -21,8 +23,9 @@ audience:
   - Front-end developer
 outsystems-tools:
   - service studio
+isautopublish: true
 ---
-# Location Plugin
+# Location plugin
 
 Use the Location Plugin to enable an application to access the GPS capabilities of the user device, like latitude, longitude, and altitude. This plugin works with native mobile apps, progressive web apps (PWAs), and web apps.
 
@@ -32,7 +35,13 @@ See [Adding plugins](../intro.md#adding-plugins) to learn how to install and ref
 
 </div>
 
-## Adding necessary permissions (Property List Keys) for Location (iOS only)
+## Adding necessary permissions for location plugin
+
+<div class="info" markdown="1">
+
+Applies to iOS only.
+
+</div>
 
 To use the Location Plugin on iOS, you should provide descriptions for two property list keys: **NSLocationWhenInUseUsageDescription** and **NSLocationAlwaysAndWhenInUseUsageDescription**.
 
@@ -129,5 +138,7 @@ The table shows the compatibility of the Location Plugin with the Mobile Apps Bu
 
 | Plugin version  | Compatible with MABS version | Notes |
 | --------------- | ---------------------------- | ----- |
-| 5.2.0 and later | MABS 10.0 and later.         |       |
-| 5.1.8 and later | MABS 9.0 and later.          |       |
+| 6.0.0 and later | MABS 11.2 and later.         |       |
+| 5.2.0 and later | MABS 11.2 and later.         |       |
+
+MABS 13 requires Location plugin 6.2.3 or later. For more information, refer to [System requirements](https://success.outsystems.com/support/release_notes/mobile_apps_build_service_versions/mabs_13_release_notes/#system-requirements) in the MABS 13 release notes.

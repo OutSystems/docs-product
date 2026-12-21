@@ -28,7 +28,7 @@ topic:
 isautopublish: true
 ---
 
-# Camera Plugin version 8
+# Camera plugin version 8
 
 <div class="info" markdown="1">
 
@@ -68,7 +68,7 @@ For example, the demo app shows how to:
 * Edit a photo taken with the camera or selected from the gallery.
 * Edit the photo displayed in the app.
 
-![Screenshot of the Camera Demo App interface showing options to take a photo, capture a video, select media from the gallery, and edit photos.](images/camera-sample-app-ss.png "Camera Demo App Screen")
+![Screenshot of the Camera Demo App interface showing options to take a photo, capture a video, select media from the gallery, and edit photos.](images/camera-sample-app-sa.png "Camera Demo App Screen")
 
 ## Take a photo
 
@@ -265,8 +265,10 @@ The following table shows the compatibility of the Camera plugin with the Mobile
 
 |Plugin version|Compatible with MABS version|Notes|
 |-|-|-|
-|8.0.0 and later|MABS 11.0 and later.||
-|7.6.4 and later|MABS 11.0 and later.||
+|8.0.0 and later|MABS 11.2 and later.||
+|7.6.4 and later|MABS 11.2 and later.||
+
+MABS 13 requires Camera plugin 8.0.4 or later, so version 7.x doesn't meet the MABS 13 minimum. For more information, refer to [System requirements](https://success.outsystems.com/support/release_notes/mobile_apps_build_service_versions/mabs_13_release_notes/#system-requirements) in the MABS 13 release notes.
 
 ## PWA functionality
 

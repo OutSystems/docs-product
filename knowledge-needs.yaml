@@ -28981,6 +28981,11 @@ knowledge-needs:
     description: Platform administrator wants to assess organizational needs for
       IP filters and gather the network information they need, so they can plan
       the implementation.
+  - name: IP filter strategy
+    id: ip-filter-strategy
+    description: Platform administrator wants to choose between allowlist and
+      denylist IP filter strategies based on organizational security and
+      flexibility needs, so they can plan access control.
   - name: IP rule evaluation order
     id: ip-rule-evaluation-order
     description: Platform administrator wants to understand how IP filter rules

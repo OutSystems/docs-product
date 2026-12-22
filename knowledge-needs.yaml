@@ -9460,6 +9460,13 @@ knowledge-needs:
         LifeTime, entering the LifeTime environment address and service
         account token, and saving the configuration, so that they can control
         what users can do and which shared services or components they can use.
+    - name: WFB hierarchy setup
+      id: wfb-hierarchy-setup
+      description: Wants to configure the end-user hierarchy for a Workflow
+        Builder app by importing user records with the Case Management
+        framework API and enabling the hierarchy capability, in OutSystems 11,
+        so that workflow tasks are assigned according to the app's roles and
+        groups.
     - name: WFB data privacy
       id: wfb-data-privacy
       description: 'Wants to understand what data Workflow Builder collects,

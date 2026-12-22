@@ -1797,6 +1797,12 @@ knowledge-needs:
         same transaction by using an extension module with the SAP
         Extensibility API, so they can begin and end a stateful SAP
         context and commit or roll back the changes.
+    - name: Stateless SAP calls
+      id: stateless-sap-calls
+      description: Wants to execute SAP remote function calls without
+        committing a transaction by using an extension module with the SAP
+        Extensibility API, so that calls that do not need database changes
+        avoid unnecessary transaction overhead.
     - name: Configure SAP callback
       id: configure-sap-callback
       description: Wants to configure the SAP Callback action for SAP remote
@@ -5999,11 +6005,12 @@ knowledge-needs:
         only the calling service's identity.
     - name: Validate JWT in OnAuthentication
       id: validate-jwt-onauthentication
-      description: Wants to implement token validation in an ODC exposed REST
-        API's OnAuthentication callback, extracting the bearer token from the
-        Authorization header and verifying its signature and standard claims
-        (iss, aud, nbf, exp), so that unauthorized or tampered requests are
-        rejected before business logic executes.
+      description: Wants to implement token validation in an exposed REST API's
+        OnAuthentication callback by extracting the bearer token from the
+        Authorization header, verifying its signature and standard claims
+        (iss, aud, nbf, exp), and applying authorization rules, so that
+        unauthorized or tampered requests are rejected before business logic
+        executes.
     - name: JWT security practices
       id: jwt-security-practices
       description: Wants to apply security best practices for JWT
@@ -6124,6 +6131,12 @@ knowledge-needs:
   - name: Injection attacks
     id: injection-attacks
     subtopics:
+    - name: HTML injection warning
+      id: html-injection-warning
+      description: Wants to resolve a warning that an expression contains
+        end-user input susceptible to HTML injection, by encoding or sanitizing
+        the value before rendering it, so that malicious content cannot execute
+        in the application.
     - name: Injection attack types
       id: injection-attack-types
       description: Wants to understand what injection attacks are, why they are dangerous,
@@ -15761,7 +15774,7 @@ knowledge-needs:
         so that they can reason about logging behavior without assuming user
         requests block on log persistence.
     - name: O11 separate log database
-      id: o11-separate-log-database
+      id: log-separation-o11
       description: Wants to understand how OutSystems 11 log data can be stored
         in a separate database from application data, so that they can plan
         capacity and reduce logging impact on transactional workloads.
@@ -21629,6 +21642,12 @@ knowledge-needs:
         access, and IP restrictions used in OutSystems Cloud
         environments, so that they can assess how the platform is
         isolated and operated.
+    - name: Cloud log separation
+      id: log-separation-cloud
+      description: Wants to understand how cloud environments store
+        application logs separately from application data, including the
+        architecture, activation requirements, and effects on log access, so
+        that they can plan and use separated log storage.
     - name: HA and compliance
       id: high-availability-design-cloud
       description: Wants to understand the high-availability and compliance options for
@@ -24978,6 +24997,16 @@ knowledge-needs:
   - name: Conversion Assessment
     id: conversion-assessment
     subtopics:
+    - name: Map O11 apps to ODC assets
+      id: map-o11-apps-to-odc-assets
+      description: Wants to map O11 apps to ODC apps and libraries in the
+        Conversion Assessment Tool, using automatic or manual mapping, so that
+        each target ODC asset contains the intended modules.
+    - name: Choose conversion mode
+      id: choose-conversion-mode
+      description: Wants to choose the conversion mode for each ODC asset based
+        on the O11 elements to retain, so that the conversion includes the
+        required data, logic, processes, or interface elements.
     - name: Review assessment report
       id: review-assessment-report
       description: Wants to view and validate the ODC Conversion Assessment Tool's
@@ -25105,6 +25134,12 @@ knowledge-needs:
         SQL Server or Azure SQL by setting server, database, authentication,
         advanced connection settings, and administrator/runtime credentials, so
         the Platform Server uses the intended platform database.
+    - name: Custom connection strings
+      id: custom-connection-strings
+      description: Wants to customize .NET connection string parameters for
+        Platform Server SQL Server connections in Configuration Tool, so they
+        can tune connection startup or performance without changing behavior
+        required by the platform.
     - name: Configure platform tab
       id: configure-platform-tab
       description: Wants to configure the Platform tab in Configuration Tool by

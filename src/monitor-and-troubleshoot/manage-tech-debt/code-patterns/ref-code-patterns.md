@@ -1,5 +1,5 @@
 ---
-summary: OutSystems 11 (O11) code analysis patterns are detailed, including fixes for architecture, performance, security, and maintainability issues.
+summary: OutSystems 11 (O11) Code Quality patterns identify architecture, performance, security, and maintainability issues in apps.
 locale: en-us
 guid: a7187cf7-6f1d-4f7c-8141-03f856639f08
 app_type: traditional web apps, mobile apps, reactive web apps
@@ -14,9 +14,10 @@ tags:
   - Security
   - Technical Debt
 audience:
-  - Front-end developer
-  - Developer
   - Architect
+  - Developer
+  - Front-end developer
+  - Tech lead
 outsystems-tools:
   - code quality
   - service studio
@@ -211,7 +212,7 @@ End-user screens that support business processes should only be provided at Orch
 
 Move end-user screens supporting business processes to end-user modules. If you are building test screens to validate your logic, remember to delete them when obsolete. If you want to keep the test for future reference, then move the screen to a test end-user module. This way, you can temporarily perform quick tests directly on the Module that you are developing. If you are building reusable popup screens, suffix them with 'popup' and they will be ignored.
 
-### Monolithic Service Module
+### Monolithic service module
 
 Module providing services with too many public elements.
 
@@ -957,9 +958,33 @@ Remove any usages of GetUserId in Block widget parameters, and replace them with
 
 For more information, refer to [Reactive web security best practices: Securing server calls](https://success.outsystems.com/Documentation/Best_Practices/Security/Reactive_web_security_best_practices#Securing_server_calls).
 
+### Unprotected sensitive actions on client side {#unprotected-actions}
+
+<div class="info" markdown="1">
+
+Applies to **Reactive Web** and **Mobile** apps only.
+
+</div>
+
+A client action directly executes a sensitive OutSystems Server Action, such as authenticating a user, granting a Role, waking a Timer, or sending a request to another server.
+
+#### Impact {#unprotected-actions-impact}
+
+In Reactive Web apps and Mobile apps, Server Actions used in the logic of a screen are automatically exposed as REST endpoints to enable client side consumption. Anyone who can reach that screen can call the endpoint directly, with whatever parameters they choose.
+
+A sensitive action is any action whose uncontrolled execution is prone to being abused. These are OutSystems APIs or actions that the platform generates for your Roles, Timers, and Processes. They authenticate users, grant or revoke Roles, switch tenants, change runtime configuration, start Timers and Processes, send emails, write to the audit log, or issue requests to other servers. These actions don't perform authorization checks, so the only protection is the logic you place around them.
+
+Hiding or disabling the widget that triggers the action doesn't prevent this, because a malicious actor can still manipulate the request.
+
+#### How to resolve {#unprotected-actions-resolve}
+
+Don't call sensitive OutSystems Server Actions from client-side logic. Create a Server Action that calls the sensitive action, and call that Server Action from the client action. The platform then exposes your Server Action as the endpoint, not the sensitive action.
+
+Use your Server Action to perform the specific operation your screen needs. Build or validate the sensitive arguments on the server, as some of these OutSystems actions take values that come from the screen. Review each case and decide which arguments can come from the client-side and which the server must build or check.
+
 ## Maintainability
 
-### Duplicated Code
+### Duplicated code
 
 The same logic is duplicated in different action flows.
 

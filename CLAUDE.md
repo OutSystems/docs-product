@@ -58,7 +58,7 @@ Key rules:
 * Use `*` for bullet lists (not `-`), indent nested lists by 4 spaces
 * Ordered lists: prefix every item with `1.`
 * ATX-style headings (`#`), sentence case, no skipping levels
-* Anchors: add `{#anchor}` to the headings that lack one when you generate or edit a draft. The [Anchors section](.github/doc-styles/markdown.md#anchors) and the `fix-heading-anchors` skill define the rules
+* Anchors: don't add them while you draft. At ready for review, run the `fix-heading-anchors` skill. The [Anchors section](.github/doc-styles/markdown.md#anchors) defines the rules
 * Bold for UI elements and property names; `inline code` for user-typed values
 * Do not use italic for emphasis (bold only); underscore `_` is the configured emphasis marker
 * Use "refer to" (not "see") for cross-references

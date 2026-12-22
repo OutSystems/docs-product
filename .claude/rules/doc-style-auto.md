@@ -17,7 +17,7 @@ Read the style files from `.github/doc-styles/` that apply. Don't work from memo
 |---|---|
 | Always | `formatting.md`, `tone.md`, `word-lists.md`, `content.md` |
 | Creating a page, adding a section, or rewriting more than a few sentences | also `structure.md`, `content.md`, `markdown.md` |
-| Adding a heading, or changing a heading's level | also `markdown.md` (the **Anchors** section) |
+| Adding or changing a link that has a `#fragment`, or touching an existing anchor | also `markdown.md` (the **Anchors** section) |
 | The page has numbered steps (procedure) | also `procedure-rules.md` |
 | The page covers a multi-task, end-to-end flow (process) | also `process-rules.md` |
 | Creating, renaming, or moving files or images, or touching `toc.yml` | also `working-with-files.md` |
@@ -37,7 +37,7 @@ Before you present a draft, check each factual claim against a primary source, s
 ## After your edits
 
 1. Check the changed text against the key rules in `CLAUDE.md`.
-2. Check the anchors only on headings you added or whose level you changed, not on every heading in the file. Apply the [Anchors section](../../.github/doc-styles/markdown.md#anchors) for the rules, and add missing anchors by following the `fix-heading-anchors` skill.
+2. Anchors: don't add them while you draft. At ready for review, run the `fix-heading-anchors` skill. The [Anchors section](../../.github/doc-styles/markdown.md#anchors) defines the rules.
 3. If `vale` or `markdownlint` is available, run it on the changed files and fix what it reports.
 4. Call the `docs-style-reviewer` agent (`subagent_type: "docs-style-reviewer"`) once your edits are done. Pass only the repository root and the edited file paths. Don't pass a summary of your changes or a claim that they comply. The agent fixes violations directly in the files. Relay its verdict, then resolve each open item or ask the user. A Stop hook enforces this step, so a session can't finish with unreviewed content pages.
 5. In your final reply, name the style files you applied. If you skipped any that the table above requires, say so and why.

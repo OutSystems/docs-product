@@ -13,7 +13,7 @@ Apply ALL documentation styling rules from these files when writing:
 @.github/doc-styles/word-lists.md
 @.github/doc-styles/working-with-files.md
 
-Heading anchors: when you create or edit a page, add an explicit `{#anchor}` to the headings that lack one. The [Anchors section](../../.github/doc-styles/markdown.md#anchors) and the `fix-heading-anchors` skill define the rules, including which headings get an anchor, how to treat existing anchors, and how to fix links.
+Heading anchors: don't add them while you draft. At ready for review, run the `fix-heading-anchors` skill. The [Anchors section](../../.github/doc-styles/markdown.md#anchors) defines the rules.
 
 Then complete the user's request below.
 

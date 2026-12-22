@@ -663,10 +663,8 @@ Create content drafts and open a pull request that strictly follow the approved 
     * Convert Figma design code to match the target project's technology stack and styling system when needed
     * Save extracted images or diagrams to the appropriate images directory in the repository
 1. **Heading anchors:**
-    * Add an explicit `{#anchor}` to the headings in each draft that lack one
-    * Follow the `fix-heading-anchors` skill and the [Anchors section](../.github/doc-styles/markdown.md#anchors) for the rules, including existing anchors and link fixes
+    * Don't add anchors while you draft. At ready for review, run the `fix-heading-anchors` skill. The [Anchors section](../.github/doc-styles/markdown.md#anchors) defines the rules
     * Update links in the same pull request as the draft
-    * Before you ask the user to approve the draft, confirm that no anchor repeats in any file you created or edited
 1. **Frontmatter guidelines:**
     * When generating drafts on **NEW** files, leave the `guid` field in the frontmatter empty. For changes to existing files, leave the `guid` as it is.
     * The `guid` will be automatically generated later through a GitHub action automation

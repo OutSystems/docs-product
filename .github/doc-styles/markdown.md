@@ -91,11 +91,16 @@ Once the page is published, these are the URL and title:
 
 An anchor is a short, stable identifier on a heading that links use as their target. Without an explicit anchor, the publishing tool builds the identifier from the heading text, so changing the heading text breaks every link that points to it. An explicit anchor keeps links working when you reword a heading.
 
-Add an anchor to every heading from level 2 to level 6, whether you write a new page, draft content with AI, or edit a page that doesn't have anchors yet. Follow these rules:
+Don't add anchors while you draft. Most headings are never linked to, and an anchor nobody uses adds noise. Add an anchor only in these cases, and only when the pull request moves from draft to ready for review:
 
-* Never add an anchor to the Heading 1. The Heading 1 defines the page title and URL.
+* **A new file has a link to one of its headings.** Add an anchor only to the headings that a link targets, in the same file or in any other file. Leave the other headings without an anchor.
+* **A link in a new or an existing file points to an anchor that doesn't exist.** Treat the link as an error. If the link targets a heading that exists, fix the link by adding an anchor to that heading. Don't change the heading text. If no heading matches the link, ask the author whether to remove the link.
+
+The `fix-heading-anchors` skill runs this check. Follow these rules when you add an anchor:
+
+* Never add an anchor to the Heading 1. The Heading 1 defines the page title and URL. A link to the Heading 1 resolves through the generated identifier and needs no anchor.
 * Use lowercase letters, numbers, and hyphens only. Separate words with a single hyphen. Don't use spaces, underscores, uppercase letters, or camelCase.
-* Use at most three words in a new anchor.
+* Use at most three words in a new anchor. The exception is a link that targets an anchor that doesn't exist: add the anchor exactly as the link wrote it, even if it's longer than three words, so the link keeps working.
 * Use each anchor once in a file. Anchors are compared within a single file.
 * Make the anchor meaningful. A reader who sees only the anchor recognizes the heading it belongs to. The heading text and the anchor don't have to match word for word.
 * Keep the anchor when you change the heading text. The anchor is a stable identifier, so rewording, correcting, or re-casing a heading never changes it and links to the heading keep working.
@@ -105,19 +110,21 @@ To choose an anchor for a heading, follow these steps:
 1. Identify the words that carry the meaning of the heading, usually the action and the object or product.
 1. Leave out the words that add no meaning, and keep the wording of the heading for the rest.
 1. Write at most three of those words in lowercase, joined by single hyphens.
-1. If the result is already an anchor in the file, replace one word with a word that distinguishes the heading, for example a word from the parent heading. Add a number only when no distinguishing word exists.
+1. If the result is already an anchor in the file, keep the first heading's anchor and replace one word in the later heading's anchor with a word that distinguishes it, for example a word from its parent heading. Add a number only when no distinguishing word exists.
 
-A Markdown snippet with anchors on headings:
+A Markdown snippet where only the heading that a link targets has an anchor:
 
 ```markdown
 # AI models
 
-## Overview {#overview}
+## Overview
 
-## Supported AI models {#supported-ai-models}
+## Supported AI models
 
 ### Configure a model {#configure-model}
 ```
+
+Another page links to the anchored heading with `[Configure a model](ai-models.md#configure-model)`.
 
 The following table shows anchors to write and anchors to avoid when you add a new anchor:
 
@@ -128,7 +135,7 @@ The following table shows anchors to write and anchors to avoid when you add a n
 | Select the model to use | `{#select-model-use}` | `{#select-the-model-to-use}` | Longer than three words. |
 | Configure the container to use in XYZ | `{#configure-container-xyz}` | `{#configure-the-container-to-use-in-xyz}` | Longer than three words. |
 
-When you add an anchor to an existing heading, search the repository for links to the file. Update the links that use the identifier the publishing tool generated from the heading text. Refer to the `fix-heading-anchors` skill for the search steps.
+When a link targets the identifier that the publishing tool generated from a heading's text, and that identifier no longer exists, add an explicit anchor that matches the link target to the heading. Don't change the heading text and don't rewrite every link. Refer to the `fix-heading-anchors` skill for the steps.
 
 Leave existing anchors as they are, even if they don't follow these rules. Don't rename or fix them when you write or edit a page. This applies to the case, the length, and any other part of an existing anchor, so that links to them keep working. When you review a page, report two kinds of existing anchors: anchors with uppercase letters (including camelCase) and anchors that appear more than once in the file. A duplicate anchor sends links to the wrong heading. Don't report any other existing anchor that breaks these rules, such as one longer than three words or one on the Heading 1. Don't edit the `translated/` folder, which the build generates from the English version. Auto-generated reference pages that define their own identifiers, such as pages that use `<a name="...">` tags, are an exception.
 

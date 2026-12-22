@@ -5082,6 +5082,12 @@ knowledge-needs:
         file can''t be found on the file system during extension creation,
         merge, or save in Integration Studio, by re-opening the extension to
         recover the files, so that the extension resource is restored.'
+    - name: Extension resource error
+      id: extension-resource-error
+      description: Wants to resolve the "Some resources of the extension are
+        missing. Please update source code again to generate the necessary
+        source files." error in Integration Studio by updating the extension
+        source code, so that the missing resources are generated again.
     - name: Extension warnings index
       id: extension-warnings-index
       description: Wants to identify the warnings Integration Studio shows when verifying or publishing an extension and open the relevant warning article from the list, so they can troubleshoot the extension issue.
@@ -15222,6 +15228,12 @@ knowledge-needs:
       description: Wants to add a resource file to an OutSystems 11 module and
         configure its Deploy Action and Target Directory, so they can package
         the file with the module and publish it correctly.
+    - name: Restricted resource path
+      id: restricted-resource-path
+      description: Wants to resolve the error that says a resource cannot be
+        located in a system resource directory, by changing the resource's
+        target directory to a non-system directory in Service Studio, so the
+        module can deploy successfully.
     - name: Resource paths and security
       id: resource-paths-and-security
       description: Wants to understand how a resource file's settings determine

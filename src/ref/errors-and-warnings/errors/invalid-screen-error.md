@@ -18,7 +18,9 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
-  - fix-invalid-screen-error
+  - fix-invalid-screen-error-caching
+  - fix-invalid-screen-error-corrupted-widget
+  - fix-invalid-screen-error-duplicate-bindings
 ---
 
 # Invalid Screen Error

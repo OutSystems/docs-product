@@ -15,7 +15,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
-  - missing-resource-error
+  - extension-resource-error
 ---
 
 # Missing Resource Error

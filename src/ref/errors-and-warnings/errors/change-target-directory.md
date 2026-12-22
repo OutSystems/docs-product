@@ -16,7 +16,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
-  - restricted-path-error
+  - restricted-resource-path
 ---
 
 # Change target directory error

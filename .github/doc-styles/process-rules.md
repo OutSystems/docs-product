@@ -24,8 +24,8 @@
 * Use a lead-in sentence followed by a bulleted or numbered list of high-level tasks.
 * Focus on describing tasks, not detailed step-by-step instructions.
 * Answer key questions:
-  * What are the tasks needed to implement the capability?
-  * Why are these tasks necessary?
+    * What are the tasks needed to implement the capability?
+    * Why are these tasks necessary?
 
 ## Examples
 

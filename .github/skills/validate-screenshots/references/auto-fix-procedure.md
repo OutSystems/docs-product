@@ -52,7 +52,6 @@ Skip entirely for an article with zero AUTO_FIX findings.
    `shadow: true` during detection — these are shadow donors for other frames on
    the same canvas.
 
-
 ## Apply the fixes
 
 Before the first `use_figma` call this session, load the `/figma-use` skill
@@ -74,10 +73,10 @@ about to be touched** — background and overlays alike — not just one.
 **The local PNG can be stale relative to Figma.** A frame's checked-in PNG
 may have been exported before a designer already fixed the underlying
 Figma frame, or before its PNG export settings were even configured — so
-the detection step's checkers and vision are judging a *snapshot*, not necessarily the
+the detection step's checkers and vision are judging a _snapshot_, not necessarily the
 frame's current state. Recoloring or reapplying an existing property
 (rules 3 wrong-color, 4, 5, 6) is harmless even when it turns out to
-already be correct — the mutation is idempotent. But *creating* a new node
+already be correct — the mutation is idempotent. But _creating_ a new node
 (rule 3 missing-highlight's instance, rule 7's redaction rectangle) is not:
 duplicating something that's already there is a real, visible mistake, not
 a no-op. Before either of those two fixes, call
@@ -103,6 +102,7 @@ page. This is a real visual regression, not a `has_shadow.py` calibration
 quirk — see the amendment to the rule 6 verification note in `auto-fix-verify.md`.
 
 Before **any** `download_assets` call in this skill:
+
 1. Check the frame's `exportSettings` (a plain property read via
    `use_figma`; cheap to fold into whatever other read-only check that
    rule's fix already does).
@@ -112,7 +112,7 @@ Before **any** `download_assets` call in this skill:
    This is the normal case for every rule below.
 1. If no PNG entry exists yet, set one first via `use_figma`
    (`frame.exportSettings = [{ format: "PNG", contentsOnly: true,
-   constraint: { type: "SCALE", value: 1 } }]`), confirm the write, *then*
+   constraint: { type: "SCALE", value: 1 } }]`), confirm the write, _then_
    call `download_assets` with no override. Never reach for `defaultFormat`
    as a shortcut past fixing the node's own setting — that shortcut is
    exactly what bakes in the canvas background.
@@ -134,7 +134,7 @@ what's in them; the preamble above (backup, re-export gotcha) applies to
 all of them.
 
 | Rule | Reference |
-|---|---|
+| --- | --- |
 | 1 — format | `references/rule-01-format.md` |
 | 10 — width | `references/rule-10-width.md` |
 | 2 — naming | `references/rule-02-naming.md` |
@@ -142,4 +142,3 @@ all of them.
 | 3 — missing highlight | `references/rule-03-missing-highlight.md` |
 | 3 wrong-color, 4, 5 — recolor | `references/rule-03-04-05-recolor.md` |
 | 7 — PII | `references/rule-07-pii.md` |
-

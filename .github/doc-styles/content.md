@@ -24,7 +24,7 @@ Technical content is friendly but structured and precise. It doesn't read as spo
 * **Enthusiasm:** exclamation points, "Great!", "Awesome,"
 * **Rhetorical questions:** "Wondering how to configure X?"
 
-**Examples**
+**Examples:**
 
 **No:** The cache expires after 10 minutes, so requests made after that trigger a new query.
 **Yes:** The cache expires after 10 minutes. Requests made after that trigger a new query.
@@ -45,7 +45,7 @@ Technical content is friendly but structured and precise. It doesn't read as spo
 
 Write short sentences and well-structured paragraphs. Don't repeat yourself.
 
-**Example**
+**Example:**
 
 **Yes:** The style guide is a document with your brand colors and patterns. The style guide is important for user interface usability and consistency, as well as for adherence to your brand rules.
 
@@ -67,7 +67,7 @@ Use American English. This applies to spelling, word use, and writing dates.
 
 Use the present tense whenever possible. Using the present tense helps make sentences clear and straightforward to understand.
 
-**Example**
+**Example:**
 
 **Yes:** Click the Save button. The data updates immediately.
 
@@ -79,7 +79,7 @@ Use common contractions instead of full forms. Some of the common contractions y
 
 Contractions keep sentences natural and direct. Full forms read as stiff in technical content. Avoid making contractions from a noun and a verb, especially with nouns denoting OutSystems products.
 
-**Examples**
+**Examples:**
 
 **Yes:** Don't use this function to encode text that might get executed as part of the SQL statement.
 
@@ -97,7 +97,7 @@ Contractions keep sentences natural and direct. Full forms read as stiff in tech
 
 The active voice makes the sentence dynamic and clear. It also makes it clear who (the user, the system, and so forth) is doing what. Name the actor as the subject, and don't use a process noun, such as "generation" or "extraction", as the subject of an action verb.
 
-**Example**
+**Example:**
 
 **Yes:** After you validate the new SQL element, delete or deactivate the original Aggregate.
 
@@ -117,7 +117,7 @@ This applies in three situations:
 * **Instructions:** Put the goal before the action.
 * **Conditions:** Put the condition before the consequence.
 
-**Examples**
+**Examples:**
 
 **Yes:** For more information, refer to [Asset portfolios](portfolios-overview.md).
 
@@ -149,7 +149,7 @@ This section applies to the modal verbs can, could, may, might, will, shall, wou
 
 **Modals to avoid:** could, may, might, shall, would, should. These introduce uncertainty, formality, or hedging that technical content doesn't need. Rephrase with can, must, the present tense, or a direct statement instead.
 
-**Examples**
+**Examples:**
 
 **Yes:** You can export the report as a CSV or PDF file.
 
@@ -175,7 +175,7 @@ Exceptions: Use "I" in FAQs.
 
 When referring to OutSystems, don't use we.
 
-**Examples**
+**Examples:**
 
 **Yes:** You can deploy and manage apps from the ODC Portal.
 
@@ -197,7 +197,7 @@ When referring to OutSystems, don't use we.
 
 The language in technical content must be clear and precise. Clarity and precision make content useful for the audience. The following examples demonstrate how being vague, blaming users, or taking their time and skills for granted weakens clarity.
 
-**Examples**
+**Examples:**
 
 **Yes:** Do the following in all of your apps.
 
@@ -248,7 +248,7 @@ Technical documentation describes how a product works. State facts and provide i
 * **Unverifiable claims:** easy, simple, straightforward, effortless, quick
 * **Unnecessary intensifiers:** very, really, highly, extremely, significantly
 
-**Examples**
+**Examples:**
 
 **No:** This powerful feature lets you build apps faster.
 **Yes:** This feature reduces the number of steps to build an app.
@@ -290,7 +290,7 @@ Use "streamline" only for the literal act of simplifying a specific step.
 
 For "wire up", refer to [Avoid conversational language](#avoid-conversational-language).
 
-**Examples**
+**Examples:**
 
 **No:** Leverage the Data Grid component to unlock advanced filtering.
 **Yes:** Use the Data Grid component to add advanced filtering.
@@ -310,7 +310,7 @@ Use a colon only to introduce a list, a code block, or a definition in the `**Te
 * **Explanation colon:** a statement, a colon, then the explanation, as in "X is Y: it does Z."
 * **Reveal colon:** a fragment, a colon, then the point, as in "The result: faster builds."
 
-**Examples**
+**Examples:**
 
 **No:** The cache improves speed: it stores results in memory.
 **Yes:** The cache stores results in memory, which improves speed.
@@ -335,7 +335,7 @@ Lead with what the reader needs to accomplish or the problem they're facing. Des
 
 **Why this matters:** A feature-first description reads as marketing copy and forces the reader to work out the relevance themselves. A problem-first description lets the reader immediately confirm this page answers their question.
 
-**Examples**
+**Examples:**
 
 **Yes:** If you need to detect suspicious account activity in real time, stream your transaction logs to your APM tool so you can flag unusual patterns as they happen.
 
@@ -368,7 +368,7 @@ Your content should be accessible to all people, to those without and with disab
 
 ## Don't use the words "sorry" and "please"
 
-**Examples**
+**Examples:**
 
 **Yes:** To view the document, click **View**.
 
@@ -378,7 +378,7 @@ Your content should be accessible to all people, to those without and with disab
 
 Capitalize the first letter in titles.
 
-**Examples**
+**Examples:**
 
 **Yes:** Configure application settings after deployment.
 
@@ -400,7 +400,7 @@ Whenever you're inclined to use parentheses, consider whether they're necessary.
 
 If you need to include parentheses in the middle of a sentence, keep the information in the parentheses short. Otherwise, consider using two sentences.
 
-**Examples**
+**Examples:**
 
 **Yes:** Enter a six-digit hex number, and then click **OK**. For example, if you want the color forest green, enter `228B22`.
 
@@ -408,9 +408,9 @@ If you need to include parentheses in the middle of a sentence, keep the informa
 
 ## Serial comma
 
-In a series of three or more items, use a comma before the final and or or to avoid potentially changing the meaning of the sentence. This comma is called a *serial comma*.
+In a series of three or more items, use a comma before the final and or or to avoid potentially changing the meaning of the sentence. This comma is called a _serial comma_.
 
-**Examples**
+**Examples:**
 
 **Yes:** Consider an infrastructure with the following environments: development, preproduction, and production.
 
@@ -441,7 +441,7 @@ Ensure your content is accessible to people of different cultures and speakers o
 * Don't try to be funny. Humor doesn't work well in technical content.
 * Don't use idioms. Idioms are difficult to translate, and not all people know them.
 
-**Example**
+**Example:**
 
 Here's an example of a copy: "It takes 23 years to become a Jedi, but it takes a lot less to master OutSystems, and it won't cost you an arm and a leg, or even a hand."
 
@@ -453,7 +453,7 @@ You should make the gender visible only if it's important to understand the cont
 
 For more details, refer to [Bias-free communication](https://docs.microsoft.com/en-us/style-guide/bias-free-communication) by Microsoft.
 
-**Examples**
+**Examples:**
 
 **Yes:**
 
@@ -471,11 +471,11 @@ When providing examples of domain names, use one of the domains reserved for suc
 
 Refer to [RFC 6761 - Special-Use Domain Names](https://tools.ietf.org/html/rfc6761) for more information.
 
-**Example**
+**Example:**
 
-**Yes:** Enter the email address, for example, john.smith@example.com.
+**Yes:** Enter the email address, for example, <john.smith@example.com>.
 
-**No:** Enter the email address, for example, john.smith@outsystems.com.
+**No:** Enter the email address, for example, <john.smith@outsystems.com>.
 
 ## Check the readability scores
 
@@ -485,7 +485,7 @@ A readability score shows the estimated education level needed to understand a g
 
 Don't use documentation, training videos, or other technical content to inform users about future developments. Users need support with the product that is available to them.
 
-**Example**
+**Example:**
 
 **Yes:** This feature has the following limitations. For more information about updates, refer to the release notes.
 
@@ -495,7 +495,7 @@ Don't use documentation, training videos, or other technical content to inform u
 
 Use "that is" instead of "i.e." and "for example" or "such as" instead of "e.g.".
 
-**Examples**
+**Examples:**
 
 **Yes:** Design the process behavior, that is, the process flow.
 
@@ -528,16 +528,21 @@ Avoid documenting future features or products, even in innocuous ways. Don't pre
 For when to use "you" and singular "they", refer to [Use second person](#use-second-person) and [Use gender-inclusive language](#use-gender-inclusive-language).
 
 ### Ensure pronoun references are unambiguous
+
 A pronoun should clearly refer to a specific noun (antecedent). If there is any potential for confusion, restate the noun.
 **Yes:** "If you are using the Data Grid, you can change the view in ODC Portal. This new feature simplifies the process."
 **No:** "If you are using the Data Grid, you can change the view in ODC Portal. It is a new feature."
 
 ### Use `that` and `which` correctly
+
 Use `that` for restrictive clauses (information essential to the meaning of the sentence). Use `which` for nonrestrictive clauses (information that can be removed without changing the core meaning).
+
 * **Yes:** "The platform service that handles all requests to the services is the Platform Load Balancer."
 * **Yes:** "OutSystems, which is a low-code development platform, helps you create apps."
 
 ### Use "who" for people
+
 The pronoun `who` should be used when referring to a person or people.
+
 * **Yes:** "The person who configures the security settings should be an administrator."
 * **No:** "The person that configures the security settings should be an administrator."

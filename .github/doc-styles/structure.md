@@ -6,7 +6,7 @@ Use these rules when writing or reviewing documentation in this repository.
 
 Use sentence case for headings and titles. Use descriptive headings and titles because they help a reader navigate their browser and the page. It's easier to jump between pages and sections of a page if the headings and titles are unique.
 
-Make headings self-contained. A heading must convey its topic without the reader needing to recall the page title or a prior heading, since readers can land directly on a heading from search results, a table of contents, or an anchor link. Avoid vague pronouns (*it*, *this*, *these*) and generic phrases that only make sense in context (for example, *what's in it*, *how it works*, *overview*, *high-level process*).
+Make headings self-contained. A heading must convey its topic without the reader needing to recall the page title or a prior heading, since readers can land directly on a heading from search results, a table of contents, or an anchor link. Avoid vague pronouns (_it_, _this_, _these_) and generic phrases that only make sense in context (for example, _what's in it_, _how it works_, _overview_, _high-level process_).
 
 **Yes:** Stages from legacy source to ODC app
 
@@ -22,7 +22,7 @@ Make headings self-contained. A heading must convey its topic without the reader
 
 Write section headings based on the type of content that's in the section.
 
-For a task-based heading, start with a [*bare infinitive*](https://wikipedia.org/wiki/Infinitive#English), also known as a *plain form* or [*base form*](https://wikipedia.org/wiki/English_verbs#Base_form) verb. In English, the *imperative mood* also uses the base form verb, so it looks the same as the bare infinitive.
+For a task-based heading, start with a [_bare infinitive_](https://wikipedia.org/wiki/Infinitive#English), also known as a _plain form_ or [_base form_](https://wikipedia.org/wiki/English_verbs#Base_form) verb. In English, the _imperative mood_ also uses the base form verb, so it looks the same as the bare infinitive.
 
 Task-based headings are frequently used in procedures
 
@@ -30,7 +30,7 @@ Task-based headings are frequently used in procedures
 
 **No:** Creating an app
 
-For a conceptual and overview or non-task-based heading, use a [*noun phrase*](https://wikipedia.org/wiki/Noun_phrase) that doesn't start with an *\-ing* verb.
+For a conceptual and overview or non-task-based heading, use a [_noun phrase_](https://wikipedia.org/wiki/Noun_phrase) that doesn't start with an _\-ing_ verb.
 
 Noun-phrase headings are frequently used in concept documentation.
 
@@ -38,13 +38,13 @@ Noun-phrase headings are frequently used in concept documentation.
 
 **No:**  Using workflows in ODC
 
-When possible, avoid using *\-ing* verb forms as the first word in any heading or title.
+When possible, avoid using _\-ing_ verb forms as the first word in any heading or title.
 
 **Yes**: Transfer data sets
 
 **No**: Transferring data sets
 
-An *\-ing* verb form is a present participle or gerund. These verb forms are inconsistently translated when they're used as the first word in a title, and they increase character count in limited spaces.
+An _\-ing_ verb form is a present participle or gerund. These verb forms are inconsistently translated when they're used as the first word in a title, and they increase character count in limited spaces.
 
 Avoid vague or conversational question-style headings. Use direct, descriptive headings whenever possible.
 
@@ -64,21 +64,21 @@ Avoid vague headings that depend on surrounding context or sound conversational,
 
 * Use sentence case for headings and titles. That is, capitalize only the first word in the title, the first word in a subheading after a colon, and any proper nouns or other terms that are always capitalized a certain way. Even though you're using sentence case, don't put a period at the end of a title or heading.  
   
-* Don't include numbers in headings to indicate a sequence of sections. 
-   
+* Don't include numbers in headings to indicate a sequence of sections.
+
 * Use punctuation in headings sparingly, if at all. Punctuation can be a sign that your heading is too complicated. Consider rewriting.  
   
 * Only use an abbreviation of a word in a page title or heading if it's the more commonly known version of the word. If you do use an abbreviation in the page title or heading, the first instance of the word in a paragraph needs to be defined. You can define the abbreviation in the page title or heading, but consider if the additional length adds value. For SEO, use the more prominent version of the term in headings. For more information, see [Abbreviations](https://developers.google.com/style/abbreviations).  
   
-* For ease of comprehension and translation, include definite and indefinite articles (*a*, *an*, and *the*) in your writing. Don't skip articles for brevity, including in headings and titles.  
+* For ease of comprehension and translation, include definite and indefinite articles (_a_, _an_, and _the_) in your writing. Don't skip articles for brevity, including in headings and titles.  
   
 * Use heading tags to structure your content hierarchically—for example, `<h1>`, `<h2>`, and `<h3>` in HTML, or `#`, `##`, and `###` in Markdown.  
 * Don't put a link in a heading because it can easily be confused as a style applied to a heading instead of a link.  
   
 * Use a heading hierarchy and take the following items under consideration:  
-  * Ensure that each page in your project includes a unique level-1 heading.   
-  * Don't skip levels of the heading hierarchy. For example, put an `<h3>` tag only under an `<h2>` tag.
-  * Use heading levels to show the relationship of ideas and to enable readers to easily scan and read selectively. Limit headings to three levels. Avoid using more than three levels of headings. If you think that you need more levels to structure the content, consider separating the content into smaller documents. 
+    * Ensure that each page in your project includes a unique level-1 heading.
+    * Don't skip levels of the heading hierarchy. For example, put an `<h3>` tag only under an `<h2>` tag.
+    * Use heading levels to show the relationship of ideas and to enable readers to easily scan and read selectively. Limit headings to three levels. Avoid using more than three levels of headings. If you think that you need more levels to structure the content, consider separating the content into smaller documents.
 * Add at least a sentence between a heading and an image or table, describing what follows. Introduce images and tables, so users know what they are looking at.  
 
 ### Headings in markdown
@@ -95,7 +95,7 @@ General rules for headings:
 
 * Don't add an anchor to a heading while you draft. Add one only to a heading that a link targets, and never to the Heading 1. For when to add an anchor and the anchor format, refer to [Anchors](markdown.md#anchors).
 
-*Example*
+**Example:**
 
 A Markdown snippet with three headings:
 
@@ -129,7 +129,7 @@ Similarly to putting the most important information first in a sentence, put the
 
 ## Types of lists
 
-Choose one of the following list styles. 
+Choose one of the following list styles.
 
 Use a table to compare attributes across several items. Use a numbered list to explain a sequence in which each item needs a sentence or more, such as the stages of a process. Don't use a table to narrate a sequence.
 
@@ -140,25 +140,25 @@ A set of items where the sequence is significant, such as ordered steps, phases,
 To install OutSystems in your infrastructure, follow these steps:
 
 1. Download the Platform Server installation binaries.  
-2. Install the Platform Server.  
-3. Download the LifeTime installation binaries.  
-4. Install the LifeTime in a dedicated environment.  
-5. Configure the infrastructure management console.  
-6. Install and configure the development tools.
+1. Install the Platform Server.  
+1. Download the LifeTime installation binaries.  
+1. Install the LifeTime in a dedicated environment.  
+1. Configure the infrastructure management console.  
+1. Install and configure the development tools.
 
 ### Bulleted list
 
-A set of items that's not a sequence, such as a set of nonsequential options or examples. Make sure it's clear whether or not every item is required. The following is an example of a bulleted list: 
+A set of items that's not a sequence, such as a set of nonsequential options or examples. Make sure it's clear whether or not every item is required. The following is an example of a bulleted list:
 
-Here's some of the benefits of using workflows: 
+Here's some of the benefits of using workflows:
 
-* Streamline tasks that require manual intervention. 
+* Streamline tasks that require manual intervention.
   
-* Automate repetitive tasks and notifications, leading to faster response times and better operational efficiency. Include multiple conditional paths that route your business process based on specific criteria. 
+* Automate repetitive tasks and notifications, leading to faster response times and better operational efficiency. Include multiple conditional paths that route your business process based on specific criteria.
 
 ### Description list that uses bulleted run-in headings
 
-A set of introductory terms or phrases, each followed by a description, definition, or explanation. Use this type of list if you want to highlight and explain several concepts or save space. 
+A set of introductory terms or phrases, each followed by a description, definition, or explanation. Use this type of list if you want to highlight and explain several concepts or save space.
 
 The following is an example of a description list that uses bulleted run-in headings:
 
@@ -181,8 +181,8 @@ If the list doesn't need any additional context other than the heading that imme
 To stream logs to Datadog, follow these steps:
 
 1. Get the Datadog API key.  
-2. Set up the [OpenTelemetry Collector](https://success.outsystems.com/documentation/11/monitoring_and_troubleshooting_apps/introduction_to_log_streaming/configuring_the_log_streaming_service_in_lifetime/set_up_the_opentelemetry_collector/) with Datadog as the exporter.  
-3. Get the OpenTelemetry Collector endpoint and authentication credentials.
+1. Set up the [OpenTelemetry Collector](https://success.outsystems.com/documentation/11/monitoring_and_troubleshooting_apps/introduction_to_log_streaming/configuring_the_log_streaming_service_in_lifetime/set_up_the_opentelemetry_collector/) with Datadog as the exporter.  
+1. Get the OpenTelemetry Collector endpoint and authentication credentials.
 
 Here are some examples of events that can occur in an app:
 
@@ -192,11 +192,11 @@ Here are some examples of events that can occur in an app:
 
 **No:**
 
-To stream logs to Datadog, 
+To stream logs to Datadog,
 
 1. Get the Datadog API key.  
-2. Set up the [OpenTelemetry Collector](https://success.outsystems.com/documentation/11/monitoring_and_troubleshooting_apps/introduction_to_log_streaming/configuring_the_log_streaming_service_in_lifetime/set_up_the_opentelemetry_collector/) with Datadog as the exporter.  
-3. Get the OpenTelemetry Collector endpoint and authentication credentials.
+1. Set up the [OpenTelemetry Collector](https://success.outsystems.com/documentation/11/monitoring_and_troubleshooting_apps/introduction_to_log_streaming/configuring_the_log_streaming_service_in_lifetime/set_up_the_opentelemetry_collector/) with Datadog as the exporter.  
+1. Get the OpenTelemetry Collector endpoint and authentication credentials.
 
 ### Parallel syntax
 
@@ -235,7 +235,7 @@ If you end up with inconsistent punctuation in your list, then either rewrite yo
 
 When you write a list in a paragraph, use [serial commas](https://developers.google.com/style/commas#serial-commas) to separate the items.
 
-Avoid ending a list with *etc.* or phrases like *and so on*. Instead, introduce the list in a way that makes it clear that the list isn't all-inclusive.
+Avoid ending a list with _etc._ or phrases like _and so on_. Instead, introduce the list in a way that makes it clear that the list isn't all-inclusive.
 
 **Yes**: The service processes data such as event logs, clickstream data, social network interactions, and e-commerce transactions.
 
@@ -277,17 +277,17 @@ When you write a descriptive phrase as link text, help readers quickly determine
 
 ### Avoid vague link text
 
-Write link text that makes sense without the surrounding text. Don't use phrases such as *this document*, *this article*, or *click here*.
+Write link text that makes sense without the surrounding text. Don't use phrases such as _this document_, _this article_, or _click here_.
 
-## Write link introductions 
+## Write link introductions
 
 When you dedicate a separate sentence to a cross-reference, introduce the cross-reference using consistent language—specifically, use the phrase "For more information, refer to..." or "For more information about..., refer to... ."
 
-Include the "about..." clause when the link text or surrounding context doesn't clearly indicate why you're referring the reader to this information. 
+Include the "about..." clause when the link text or surrounding context doesn't clearly indicate why you're referring the reader to this information.
 
-Don't use *on* instead of *about*.
+Don't use _on_ instead of _about_.
 
-Use *refer to* to refer to links and cross-references. For more information, refer to …
+Use _refer to_ to refer to links and cross-references. For more information, refer to …
 
 **Yes**: For more information, refer to [Worflows in ODC](https://success.outsystems.com/documentation/outsystems_developer_cloud/building_apps/about_business_processes/workflows_in_odc/).
 
@@ -299,15 +299,15 @@ Use *refer to* to refer to links and cross-references. For more information, ref
 
 Make sure that the surrounding context or the link text itself clearly indicates why you're referring the reader to this information. Make the explanation specific, but don't repeat the link text.
 
-If you're introducing a cross-reference with "For more information..." phrasing, then you can do this by adding an "about..." phrase. 
+If you're introducing a cross-reference with "For more information..." phrasing, then you can do this by adding an "about..." phrase.
 
 **Yes**: For more information about OAuth authentication and authorization, refer to
 
-## 
+##
 
 ## Formatting placeholders
 
-Placeholders in sample code and commands represent values that the reader must replace when they use the sample input. Placeholders in example output can also represent other values that vary. 
+Placeholders in sample code and commands represent values that the reader must replace when they use the sample input. Placeholders in example output can also represent other values that vary.
 
 For example, the placeholder `PROJECT_ID` represents a project ID in
 sample code, commands, and example output.
@@ -317,10 +317,10 @@ HTTP response code; the reader isn't expected to set this to a specific value.
 
 ## Placeholders
 
-When you create placeholders follow this general guidance around using the letter *x*:
+When you create placeholders follow this general guidance around using the letter _x_:
 
-* In general, don't use a single *x* or a series of *x*'s as placeholders; use a more informative placeholder.  
-* In some contexts (such as HTTP status codes), a series of *x*'s is the standard, so it's OK to use (for example) *xx* in those cases.  
+* In general, don't use a single _x_ or a series of _x_'s as placeholders; use a more informative placeholder.  
+* In some contexts (such as HTTP status codes), a series of _x_'s is the standard, so it's OK to use (for example) _xx_ in those cases.  
 * In Markdown, wrap inline placeholders in backticks only
   (`PLACEHOLDER_NAME`).
 * If your placeholders are in a block of code, wrap the code block in a code
@@ -373,4 +373,3 @@ the following:
 * Your document is lengthy.
 * You've introduced several other placeholders in a long procedure.
 * Your document isn't intended to be read from beginning to end.
-

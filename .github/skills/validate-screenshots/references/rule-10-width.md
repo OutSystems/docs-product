@@ -52,6 +52,7 @@ be shrunk to the limit without becoming unreadable.
 1. Confirm the frame's structure before resizing anything. Read-only
    `use_figma` script — reads every child's type, rotation, and fill kind,
    not just its bounding box:
+
    ```js
    const frame = await figma.getNodeByIdAsync("<frameId>");
    const children = frame.children;
@@ -72,6 +73,7 @@ be shrunk to the limit without becoming unreadable.
      })),
    };
    ```
+
    Classify the returned children:
    * **Background candidate**: a child with `x === 0`, `y === 0`,
      `width === frame.width`, `height === frame.height`, `rotation === 0`
@@ -122,9 +124,10 @@ be shrunk to the limit without becoming unreadable.
    stay a fixed ~2–3px regardless of the highlighted element's size).
    Frame, background, and every overlay are resized in one atomic script
    because they must all move in lockstep — a partial mutation (background
-   resized but an overlay left behind) would be visibly *more* broken than
+   resized but an overlay left behind) would be visibly _more_ broken than
    doing nothing, since the overlay would now be misaligned against the
    resized background rather than merely oversized:
+
    ```js
    const frame = await figma.getNodeByIdAsync("<frameId>");
    const targetWidth = 1180;
@@ -180,6 +183,7 @@ be shrunk to the limit without becoming unreadable.
      overlays,
    };
    ```
+
    Known limitation: the `strokeWeight` check/restore above only looks at
    the **instance root** — if a real Highlight component's stroke actually
    lives on an internal child node instead, this silently no-ops (reads
@@ -219,6 +223,7 @@ classification to do here — the shape itself is the whole image.
 
 1. Check for anything else sharing this shape's space before touching it.
    Read-only `use_figma` script:
+
    ```js
    const shape = await figma.getNodeByIdAsync("<shapeId>");
    const canvas = shape.parent;
@@ -234,10 +239,11 @@ classification to do here — the shape itself is the whole image.
      overlappingIds: overlapping.map(c => c.id),
    };
    ```
+
    If `overlappingIds` is non-empty, don't resize — flag: "shares canvas
    space with `<N>` other node(s) (`<ids>`); needs a manual resize." A
    highlight or patch meant to sit on top of a bare shape has to live as a
-   *sibling* on the canvas, not a child (this node type can't have one) —
+   _sibling_ on the canvas, not a child (this node type can't have one) —
    and this skill has no way to safely reposition/rescale a sibling in
    lockstep with the shape the way the Frame procedure does for real
    overlay children, so don't attempt it.
@@ -246,13 +252,13 @@ classification to do here — the shape itself is the whole image.
    (`round(1180 * shape_height / shape_width)`). Unlike a frame, this
    width does **not** reliably predict the final exported pixel width —
    whether an effect bleeds beyond a bare shape's own bounds during export
-   depends entirely on whether *this specific node* happens to carry one.
-   Checked directly against real docs screenshots at their *current* (not
+   depends entirely on whether _this specific node_ happens to carry one.
+   Checked directly against real docs screenshots at their _current_ (not
    post-resize) size: some bare shapes export at exactly their own size
    (no bleed at all), others export with the same +20px-in-both-dimensions
    bleed a frame's TK-shadow produces (`radius 10, offset (5,5)`) — so the
    effect, when present, is applied to this node type directly, not just
-   to frames. That comparison was never run *after* a resize on a real
+   to frames. That comparison was never run _after_ a resize on a real
    node (this skill never mutates production Figma files to prove a
    point), so treat "1180 in, ~1180 or ~1200 out" as a reasonable
    assumption carried over from the pre-resize evidence, not a confirmed
@@ -264,11 +270,13 @@ classification to do here — the shape itself is the whole image.
    reverting) is what actually confirms it, not this math.
 1. Resize the shape directly — a single mutation, nothing else to
    coordinate:
+
    ```js
    const shape = await figma.getNodeByIdAsync("<shapeId>");
    shape.resizeWithoutConstraints(1180, <targetHeight>); // from the formula above
    return { mutatedNodeId: shape.id, width: shape.width, height: shape.height };
    ```
+
 1. `download_assets(fileKey, nodeId)` — **no** `defaultFormat`/
    `defaultScale` override (per the re-export rule in
    `auto-fix-procedure.md`).

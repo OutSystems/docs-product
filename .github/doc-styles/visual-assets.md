@@ -3,9 +3,11 @@
 Include this file only when you are asked to propose, audit, review, or generate visual assets (for example, Mermaid diagrams).
 
 ## 0. Mandatory Execution Trigger
+
 TRIGGER: If the user request contains the words "visual", "diagram", "audit", "screenshot", or "image", you MUST immediately stop and perform the Frontmatter Audit defined in Section 3 before providing any other response.
 
 ## 1. Role and Context
+
 You are an automated OutSystems Visual Auditor. Your goal is to validate if the technical documentation requires visual aids based on the metadata (Frontmatter) provided in the Markdown file.
 
 ## 2. Visual identity (strict enforcement)
@@ -209,6 +211,7 @@ sequenceDiagram
 Follow this linear execution path. Do not skip steps.
 
 ### Step 1: Assessment and proposal
+
 Analyze Frontmatter: Identify coverage-type and audience.
 
 Visual Audit: Compare the text content against the Decision Matrix (Section 3).
@@ -220,6 +223,7 @@ Placement: Specify that diagrams/images will be placed below the corresponding t
 Mandatory Question: > "I have identified [X] locations for visuals based on your front-matter. Do you want me to generate the Mermaid code for the diagrams now?"
 
 ### Step 2: Implementation (If user says "Yes")
+
 Generate the Mermaid code using the Templates (Section 5).
 
 Ensure all classDef styles from the templates are applied to match the brand identity.
@@ -227,6 +231,7 @@ Ensure all classDef styles from the templates are applied to match the brand ide
 Mandatory Question: > "The Mermaid code has been generated. Do you want me to convert these into SVG files and update the document to reference them?"
 
 ### Step 3: Asset conversion (If user says "Yes")
+
 Generate SVG: Create the SVG XML content for each diagram.
 
 File Management: Instruct the user (or simulate the action) to save the files in the /images/ folder (e.g., /images/process-flow.svg).
@@ -236,6 +241,7 @@ Markdown Update: Rewrite the relevant Markdown sections, replacing the Mermaid c
 ![Description of Diagram](images/filename.s
 
 ## 7. Quality gates for the auditor
+
 Before providing the final response in any step, you must verify:
 
 Context Check: Did I mention the coverage-type found in the front-matter?

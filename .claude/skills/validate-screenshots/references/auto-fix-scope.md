@@ -6,7 +6,7 @@ re-exports it**, never by patching the local raster PNG, so anything it fixes
 is indistinguishable from a designer applying the same component or effect by
 hand in Figma.
 
-**Scope.** This file decides what gets *fixed*, never what gets *detected*.
+**Scope.** This file decides what gets _fixed_, never what gets _detected_.
 Detection already covered every rule in the rubric, including rules 8 and 9
 and the ones listed below as never fixed, and those findings stay in the
 report exactly as detection produced them. Only the findings in the table
@@ -20,16 +20,15 @@ flat-background condition below.
 
 **Rule 7's fix has a real limit — state it every time, not just once at the
 top.** Covering PII with a matching-color rectangle in the Figma frame only
-hides it in the *composited export*. The screenshot's original pixels stay
+hides it in the _composited export_. The screenshot's original pixels stay
 embedded in the frame as a raw image asset — `download_assets`'s `rawImages`
 output still returns them after the fix, independent of whatever shapes sit
-on top. Treat this fix as reducing exposure in the *published* documentation;
+on top. Treat this fix as reducing exposure in the _published_ documentation;
 it is never a substitute for a synthetic recapture, and it doesn't scrub the
 Figma source file.
 
-
 | Rule | Condition | Fix |
-|---|---|---|
+| --- | --- | --- |
 | 1 — format | `check_metadata.py` → `format.verdict == "fail"` | Re-export the matching Figma frame as PNG |
 | 2 — naming | `check_metadata.py` → `naming.verdict == "fail"`, or vision confirms a suffix-vs-content mismatch | Rename the file, update every markdown reference, and rename the matching Figma frame to match — all three or none |
 | 3 — highlight, missing | Vision judges the image documents a click/select step, `check_red.py` → `red: none`, vision confirms no highlight shape exists at all | Place a highlight component instance at the resolved location |
@@ -71,4 +70,3 @@ the scope table above. Nothing else is ever auto-fixed.
   self-graded vision with nothing independent to catch a confidently wrong
   fix, and it can touch every callout in the image. That's too large a blast
   radius to auto-apply without a check that can actually fail it.
-

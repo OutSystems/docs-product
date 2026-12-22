@@ -31,33 +31,35 @@ pixel-level geometry so the actual cover box is derived, never eyeballed.
    When the PII sits inside a longer line that also carries non-sensitive
    context worth keeping legible — "Revision 62 Published at 4:16 PM by
    `Isabel Martins`", "Created by: `dave@x.com`" — redact only the
-   backticked span. Cover the *whole* recognized run only when there's
+   backticked span. Cover the _whole_ recognized run only when there's
    nothing else in it worth keeping (a table cell that is only ever an
    email address, say). Which mode to use is a judgment call for vision to
    make from what the line actually says, same as the real-vs-synthetic
-   call in step 1 — but which *pixels* end up in the box is never a
+   call in step 1 — but which _pixels_ end up in the box is never a
    judgment call; a script decides that either way, per the two modes
    below.
    * **Whole run** — nothing to preserve alongside the PII:
+
      ```
      python3 -B <skill-dir>/scripts/redact_pii_region.py plan "<image_path>" <x> <y> <w> <h>
      ```
+
      Finds the window's dominant color (not just its four corners — a
      rounded badge's own corner radius routinely cuts the corners down to
      whatever sits behind it, so corner-sampling gets fooled by exactly
      the shapes this rule needs to handle), finds the tight bounding box
      of everything that isn't that color, and — only if a small padding
-     margin around that bounding box is *also* uniformly the same color —
+     margin around that bounding box is _also_ uniformly the same color —
      returns `{"safe": true, "cover_box": {...}, "color_rgb": [...],
      "color_hex": "..."}`. Otherwise `{"safe": false, "reason": "..."}`,
      and none of the reasons are worth pushing past by loosening `--tol`:
-     * *no single color dominates the window* — the background isn't flat
+     * _no single color dominates the window_ — the background isn't flat
        (a gradient, a texture, or the window straddles two different
        fills)
-     * *no non-background content found* — the window missed the text
-     * *detected content touches the search window edge* — the window
+     * _no non-background content found_ — the window missed the text
+     * _detected content touches the search window edge_ — the window
        wasn't proven to contain the whole text run; widen it and retry
-     * *padding margin isn't uniform background* — something else (an
+     * _padding margin isn't uniform background_ — something else (an
        icon, a border, adjacent text) sits close enough that a
        rectangular cover would clip it or leave a visible seam
      In practice, the two most common causes of the last two verdicts are
@@ -75,9 +77,11 @@ pixel-level geometry so the actual cover box is derived, never eyeballed.
      handful of genuinely different windows, stop and flag it rather than
      force a fit.
    * **Word range** — context worth keeping surrounds the PII:
+
      ```
      python3 -B <skill-dir>/scripts/redact_pii_region.py plan-word-range "<image_path>" <x> <y> <w> <h> <total_words> <pii_start_word> <pii_end_word>
      ```
+
      `total_words` is the line's whitespace-split word count as vision
      read it; `pii_start_word`/`pii_end_word` are the 0-indexed inclusive
      range of the PII within that split (e.g. `9 7 8` for the two-word
@@ -86,7 +90,7 @@ pixel-level geometry so the actual cover box is derived, never eyeballed.
      itself from a luminance-only "ink density" profile, which is
      deliberately a different (more forgiving) signal than the RGB-
      tolerance scan `plan` uses for the outer edges: at small or sub-pixel-
-     rendered text, a word *space* routinely still shows a stray
+     rendered text, a word _space_ routinely still shows a stray
      colour-fringed pixel that clears an RGB tolerance of 10 even though
      no glyph is really there, which is exactly what made finding these
      splits by eye necessary before this mode existed. Luminance-only
@@ -97,7 +101,7 @@ pixel-level geometry so the actual cover box is derived, never eyeballed.
      match `total_words` — the common failure mode is punctuation-heavy
      PII like an email address, whose `@`/`.`/`+` characters routinely
      create extra apparent breaks a plain word-count can't predict — it
-     *silently falls back* to covering the whole run (`"scope":
+     _silently falls back_ to covering the whole run (`"scope":
      "whole_line"` in the response, with `fallback_reason` saying why),
      the same safe result `plan` would have given. A response with
      `"scope": "word_range"` means the narrow box was used; report which
@@ -113,6 +117,7 @@ pixel-level geometry so the actual cover box is derived, never eyeballed.
    at `color_rgb` (divide each channel by 255) — inside the resolved frame.
    Batch every occurrence for the same image into one `use_figma` script,
    since they all land in the same frame and should appear together:
+
    ```js
    const frame = await figma.getNodeByIdAsync("<frameId>");
    const covers = [
@@ -132,6 +137,7 @@ pixel-level geometry so the actual cover box is derived, never eyeballed.
    }
    return { frameId: frame.id, createdIds };
    ```
+
 1. Re-export via `download_assets(fileKey, nodeId)` — no
    `defaultFormat`/`defaultScale` override (per the re-export rule in
    `auto-fix-procedure.md`) — and overwrite the local file (after the backup, as usual).
@@ -144,34 +150,38 @@ misses a real leak or fails a genuinely correct fix:
 
 * **Whole run** (`plan`): verify the **same search window** that was
   passed to `plan`, not just the cover box that was drawn:
+
   ```
   python3 -B <skill-dir>/scripts/redact_pii_region.py verify "<image_path>" <x> <y> <w> <h> <r> <g> <b>
   ```
+
   Scanning the whole original window, not just the rectangle, is what
   catches a fragment that leaked just outside the cover instead of letting
   it pass by construction — the window only ever contained the PII, so
   every pixel in it should be background after the fix.
 * **Word range** (`plan-word-range`): verify the **`cover_box` the response
   returned**, not the (much larger) search window passed in — the search
-  window was deliberately sized to see the *whole* line so the word
+  window was deliberately sized to see the _whole_ line so the word
   segmentation would work, and most of it is supposed to still show the
   kept-visible context text after the fix. Checking the full search window
   here doesn't add safety, it just fails a correct fix (the parts of the
   window outside `cover_box` were never meant to turn into background):
+
   ```
   python3 -B <skill-dir>/scripts/redact_pii_region.py verify "<image_path>" <cover_box.x> <cover_box.y> <cover_box.w> <cover_box.h> <r> <g> <b>
   ```
+
   This is still a meaningful check, not a rubber stamp: `plan-word-range`
   already proved every side of `cover_box` — the padded outer edges via the
   same RGB-tolerance margin check `plan` uses, the gap-derived inner
   edge(s) via the luminance scan that found the gap in the first place —
-  was ink-free *before* the fix, so nothing outside the box could have
+  was ink-free _before_ the fix, so nothing outside the box could have
   legitimately leaked from a correctly-drawn rectangle; re-verifying the
   box's own interior confirms the fill itself landed correctly (right
   color, right position, nothing left unpainted inside it).
 * When `plan-word-range` fell back to `"scope": "whole_line"`, verify it
   the same way as a plain `plan` result (the full search window) — the
-  fallback *is* a whole-run cover, geometrically and safety-wise, just
+  fallback _is_ a whole-run cover, geometrically and safety-wise, just
   produced by the other function.
 
 Pass condition either way: `verdict == "pass"` for **every** occurrence in
@@ -183,7 +193,7 @@ site serves. It says nothing about the frame's underlying raw image asset,
 which still holds the original pixels — repeat that caveat in the report
 line for every rule 7 fix, not only once (see the report format in `SKILL.md`).
 
-For rule 7 specifically, a fail on *any* occurrence means removing *every*
+For rule 7 specifically, a fail on _any_ occurrence means removing _every_
 cover rectangle created for that image, not just the one that failed — a
 half-covered set of occurrences is worse than none, since it looks fixed at
 a glance.

@@ -36,7 +36,7 @@ it changed. Anything it can't fix safely stays pending for a human.
 ## Quick reference
 
 | Step | What happens |
-|---|---|
+| --- | --- |
 | 1 | Collect the images to check, and find byte-identical duplicates |
 | 2 | Run the checker scripts, judge every rule, and print one NOTE per rule |
 | 3 | Classify the findings; ask once if a user is present, else just proceed |

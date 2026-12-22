@@ -9,7 +9,7 @@ backup/re-export preamble in `auto-fix-procedure.md` before using this file.
    `get_metadata`) for a node whose name or text matches that control, and
    independently confirm via vision on the raster image that the same
    control is visible at roughly that location. That raster image is the
-   *local* file, which can be stale — it may predate a designer already
+   _local_ file, which can be stale — it may predate a designer already
    placing the highlight directly in Figma, or predate the frame's PNG
    export settings being configured at all. Before concluding "no highlight
    exists" from the local image alone, call
@@ -34,6 +34,7 @@ backup/re-export preamble in `auto-fix-procedure.md` before using this file.
    library. If nothing plausible turns up after that, only then conclude no
    highlight component exists. Instantiate the match at the resolved
    bounding box:
+
    ```js
    const main = await figma.importComponentByKeyAsync("<componentKey>");
    const instance = main.createInstance();
@@ -42,6 +43,7 @@ backup/re-export preamble in `auto-fix-procedure.md` before using this file.
    instance.resize(W, H);
    return { newNodeId: instance.id, x: instance.x, y: instance.y, width: instance.width, height: instance.height };
    ```
+
 1. Re-export via `download_assets(fileKey, nodeId)` — no
    `defaultFormat`/`defaultScale` override (per the re-export rule in
    `auto-fix-procedure.md`) — and overwrite (after backup).

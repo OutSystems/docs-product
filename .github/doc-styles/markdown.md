@@ -20,7 +20,7 @@ Bold. Surround the words with ** (two asterisks), no spaces.
 
 Italic. Surround the words with _ (underscores), no spaces. You rarely, if ever, need italic.
 
-**Example**
+**Example:**
 
 Markdown:
 
@@ -43,7 +43,7 @@ General rules for headings:
 * Don't skip heading levels. For example, don't use a Heading 3 right after a Heading 1, without a Heading 2 in-between.
 * Always leave an empty line before and after a heading line.
 
-**Example**
+**Example:**
 
 A Markdown snippet with three headings:
 
@@ -66,7 +66,7 @@ This is content under Heading 3.
 
 By default, the URL of the topic is defined by the topic title. The topic title is the first Heading 1 line in the file. If you change the title of a topic, _you also change the final URL of the topic_.
 
-**Example**
+**Example:**
 
 Here's a sample Markdown snippet, with a file header and title.
 
@@ -129,7 +129,7 @@ Another page links to the anchored heading with `[Configure a model](ai-models.m
 The following table shows anchors to write and anchors to avoid when you add a new anchor:
 
 | Heading | Write | Avoid | Reason |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Configure the proxy for OutSystems | `{#configure-proxy-outsystems}` | `{#configureProxy}` | Uppercase letters. |
 | Preview a build | `{#preview-build}` | `{#preview_build}` | Underscore. |
 | Select the model to use | `{#select-model-use}` | `{#select-the-model-to-use}` | Longer than three words. |
@@ -151,7 +151,7 @@ Use relative paths to specify the destination. To help you build this path, use 
 
 Every relative link, if its destination is present in the toc.yml file, is validated when it is published. If the final URL of a relative link cannot be determined, and that link won't work, you get a warning message.
 
-**Examples**
+**Examples:**
 
 An example with a link to a file in the _same_ folder:
 
@@ -220,7 +220,7 @@ To link to articles in other repositories, do not use relative links. Instead, u
 
 Replace `GUID` with the unique identifier of the target article.
 
-_Example_
+**Example:**
 
 To link to an article, use the following URL:
 
@@ -252,7 +252,7 @@ Include an image in a topic using the following syntax:
 
 WARNING: Setting the width like `my-image.png?width=<size>` is _deprecated_. Instead of forcing the image width, edit the image so it has the width you need.
 
-**Example**
+**Example:**
 
 A Markdown snippet:
 
@@ -280,7 +280,7 @@ If your list items only have a few words, don't insert an empty line between the
 
 To get lists in code blocks check the section "Code block alternative syntax".
 
-_Examples_
+**Examples:**
 
 A Markdown snippet with lists:
 
@@ -317,7 +317,7 @@ Second term here, after an empty line
 :   Definition of the second term.
 ```
 
-**Example**
+**Example:**
 
 An example of a list definition you can create with our tools:
 
@@ -339,7 +339,7 @@ As a convention, indent the line right after the break with 4 spaces to make it 
 
 To add a second paragraph to the same list item, add an empty line between paragraphs and indent the second paragraph with 4 spaces per list level. For example, if you're adding a second paragraph to a list item in the first level of a list (not an element in a sub-list of that list), indent it with 4 spaces.
 
-**Examples**
+**Examples:**
 
 A Markdown snippet with breaks in paragraphs:
 
@@ -396,7 +396,7 @@ IMPORTANT: Don't indent `<tr>/<th>/<td>` elements with four spaces when formatti
 
 To insert a list in a cell of Markdown table, format the list as one line of HTML.
 
-**Examples**
+**Examples:**
 
 Unordered list:
 
@@ -430,7 +430,7 @@ To define a code block that spans one or more lines, use the code block syntax. 
 
 Optionally, put the programming language name at the beginning, to get syntax highlighting in the final document. The supported languages are: css, csharp, html, java, javascript, sql, xml. Use javascript for JSON blocks.
 
-**Examples**
+**Examples:**
 
 In this sentence there is `some code`.
 
@@ -467,7 +467,7 @@ Indent the code text with at least four spaces more than the current indentation
 
 For example, in body text, indent any code with four spaces. Inside a level-1 list item, indent your code with eight spaces to obtain a code block formatting, since extra paragraphs for the list item are defined using four spaces. For list items in deeper levels, follow the same approach, adding four spaces to the required indentation for adding more paragraphs to the list item.
 
-**Example**
+**Example:**
 
 A Markdown snippet with the alternative block syntax:
 
@@ -500,7 +500,7 @@ Don't use **Note:**, **Important:**, **Warning:**, or similar bold text as a sub
 
 Don't repeat the box's type as a label inside its content, for example **Note:** inside a `class="info"` box. The class already identifies the type of callout, so repeating it in the text is redundant.
 
-**Examples**
+**Examples:**
 
 Use a warning box for a risk:
 

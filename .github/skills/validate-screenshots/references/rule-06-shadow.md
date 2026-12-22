@@ -11,11 +11,14 @@ before using this file.
    the TK-shadow effect is a real Figma effect style applied on the frame.
 1. Pick a donor: a sibling frame on the same canvas whose detection verdict was
    `shadow: true`. Read its style with a read-only `use_figma` script:
+
    ```js
    const donor = await figma.getNodeByIdAsync("<donorFrameId>");
    return { effectStyleId: donor.effectStyleId, effects: donor.effects };
    ```
+
 1. Apply it to the broken frame:
+
    ```js
    const broken = await figma.getNodeByIdAsync("<brokenFrameId>");
    if (donorEffectStyleId) {
@@ -25,6 +28,7 @@ before using this file.
    }
    return { mutatedNodeId: broken.id, appliedEffectStyleId: broken.effectStyleId };
    ```
+
 1. If no sibling on this canvas currently passes, fall back to
    `search_design_system({ fileKey, query: "TK-shadow" })` (try a couple of
    query variants — the tool matches a single intent, not an OR of terms).
@@ -32,7 +36,7 @@ before using this file.
    (`figma.importStyleByKeyAsync`) and assign it the same way.
 1. If neither a donor nor a library style is found, don't synthesize a
    drop-shadow from `has_shadow.py`'s pixel-feather tolerances — those
-   describe the rendered *result* of the real effect, not its actual
+   describe the rendered _result_ of the real effect, not its actual
    parameters, and guessing risks merely fooling the detector rather than
    fixing anything. Flag it as manual-only instead.
 1. Re-export via `download_assets(fileKey, nodeId)` — no
@@ -74,7 +78,7 @@ Export UI output almost exactly. Sample size is small (three frames), so
 this isn't proven to eliminate every case the paragraph above describes —
 keep verifying rule 6 via `effectStyleId`/`effects` as the safe fallback,
 since it's cheap and never wrong — but if `has_shadow.py` keeps reading
-`wrong` on a frame this skill re-exported *without* a `defaultFormat`/
+`wrong` on a frame this skill re-exported _without_ a `defaultFormat`/
 `defaultScale` override, that's now a real signal worth investigating
 directly (e.g. a genuinely different or missing effect), not something to
 dismiss as the known calibration gap by default.

@@ -7,7 +7,7 @@ in `auto-fix-procedure.md` before using this file.
 ## Apply
 
 All three happen together, or none of them do. A finding that reached this
-step already has an unambiguous Figma frame resolved for its *old* stem in
+step already has an unambiguous Figma frame resolved for its _old_ stem in
 the frame map — if the frame map couldn't resolve one (no `figma:` key, no match, or
 ambiguous match), this finding was already downgraded to FLAG_ONLY and
 never reaches the apply step at all. Don't rename the local file for a rule 2
@@ -26,9 +26,11 @@ finding without a resolved frame.
    * If vision lands on the rubric's own documented ambiguous case (e.g. a
      `-sa` file matching neither the diagram nor Sample-app traits), don't
      rename — flag it.
+
 1. ```
    python3 -B <skill-dir>/scripts/rename_and_relink.py "<old_path>" "<new_path>"
    ```
+
    It re-validates the new name against `check_metadata.py`'s own rules
    before renaming, so it can never produce a name that still fails rule 2.
    It reports a collision or a missing repo root as an error rather than
@@ -38,11 +40,13 @@ finding without a resolved frame.
 1. On success, rename the Figma frame the frame map resolved for `<old_path>`'s
    stem, and confirm from the same return value — no separate read-back
    call, mirroring rule 6's pattern:
+
    ```js
    const frame = await figma.getNodeByIdAsync("<frameId>");
    frame.name = "<newStem>";
    return { mutatedNodeId: frame.id, name: frame.name };
    ```
+
    Pass condition: the returned `name` equals `<newStem>` exactly.
 1. If the `use_figma` call throws, or the returned name doesn't match, roll
    back the local side — see the Revert section below. Never leave the
@@ -54,12 +58,14 @@ finding without a resolved frame.
 Rule 2's revert works differently from the raster-mutation rules. There's
 no PNG backup to restore — the "fix" is a rename, not a pixel edit — so
 reverting means running the rename in reverse:
+
 ```
 python3 -B <skill-dir>/scripts/rename_and_relink.py "<new_path>" "<old_path>" --skip-naming-check
 ```
+
 This undoes both the file and the markdown reference in one call (the
 script's rewrite logic is symmetric). `--skip-naming-check` is required
-here: when rule 2 fired because the *original* name failed
+here: when rule 2 fired because the _original_ name failed
 `check_metadata.py`'s own naming check (not just a vision-only suffix
 mismatch), reverting to that name would otherwise be rejected by the same
 guard that flagged it in the first place. Then, best-effort, also attempt

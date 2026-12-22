@@ -10,7 +10,7 @@ Immediately after every fix, re-run exactly the checker that rule uses — a
 fix is never reported as done without a passing re-check:
 
 | Rule | Re-run | Pass condition |
-|---|---|---|
+| --- | --- | --- |
 | 1 | `check_metadata.py` | `format.verdict == "pass"` |
 | 2 | local `rename_and_relink.py` result + the `use_figma` return value from the apply step | local `renamed == true`, no errors, AND the Figma frame's returned `name` equals the new stem exactly |
 | 3 (either case) | `check_red.py` | `red: ok #F22800` |
@@ -46,8 +46,8 @@ command.
   with "— automatic fix reverted: <failing verdict>" appended. Never retry
   the same fix blindly after an error — if the cause isn't obviously
   fixable (e.g. a resize that still doesn't clear the width check), revert
-  and move on. For rule 7 specifically, a fail on *any* occurrence means
-  removing *every* cover rectangle created for that image, not just the one
+  and move on. For rule 7 specifically, a fail on _any_ occurrence means
+  removing _every_ cover rectangle created for that image, not just the one
   that failed — a half-covered set of occurrences is worse than none, since
   it looks fixed at a glance.
 * **Never commit or push.** `rename_and_relink.py`'s `git mv` stages the
@@ -58,7 +58,7 @@ command.
 ## Failure and ambiguity handling
 
 | Situation | Handling |
-|---|---|
+| --- | --- |
 | Multiple Figma frames share the target name | FLAG_ONLY for every AUTO_FIX finding on that image: "multiple Figma frames named `<name>` found (node IDs: …) — confirm the correct one and fix manually." |
 | No frame matches the image at all | FLAG_ONLY: "no matching Figma frame found for this screenshot." |
 | Article has no `figma:` key, or it's empty | All Figma-dependent findings for that article's images → FLAG_ONLY, noted once at the article level. This includes rule 2 — without a frame to rename, the naming issue is flagged rather than partially fixed — and rule 7, since there's no frame to draw a cover rectangle into. |

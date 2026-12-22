@@ -5631,6 +5631,12 @@ knowledge-needs:
         Salesforce API, by retrying later and contacting the Salesforce
         administrator or Salesforce support if the error persists, so that
         they can restore the connection to Salesforce.'
+    - name: Salesforce auth error
+      id: salesforce-auth-error-odc
+      description: Wants to resolve the OS-INTC-API-50002 Salesforce
+        authentication error in ODC when the Salesforce API is unreachable,
+        by reauthenticating Salesforce and opening a support case if the
+        error persists, so that they can authenticate in Salesforce.
     - name: Fix username not found
       id: fix-username-not-found
       description: 'Wants to resolve the "User with username <Username> was
@@ -5671,7 +5677,7 @@ knowledge-needs:
         in Salesforce and filling in the connection form in Integration
         Manager, so that they can restore the Salesforce connection.'
     - name: Fix Salesforce token error
-      id: fix-salesforce-token-error
+      id: fix-salesforce-token-error-o11
       description: Wants to resolve the OS-INBL-API-00050 Salesforce error,
         where the session ID or OAuth token is expired or invalid because
         the Salesforce authorization has expired or been revoked, by

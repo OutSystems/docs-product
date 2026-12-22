@@ -17515,6 +17515,9 @@ knowledge-needs:
       description: Wants to decide what legacy source and data they may upload
         for extraction, given personal data and their organization's policy,
         so they can protect sensitive information during the run.
+    - name: Choose analysis account
+      id: choose-legacy-analysis-account
+      description: 'Wants to decide whether legacy analysis runs on the OutSystems AWS account or on their own AWS account, comparing how each affects the included usage limit and where runs happen, so they can choose the account that fits their modernization plans.'
   - name: Run legacy modernization
     id: run-legacy-modernization
     subtopics:
@@ -17545,6 +17548,12 @@ knowledge-needs:
       description: Wants to resolve each open question and derived rule in the
         specifications by answering it, accepting the gap, or confirming the
         rule, so that the build doesn't carry guesses.
+    - name: Connect AWS account
+      id: connect-legacy-aws-account
+      description: 'Wants to connect their organization''s AWS account to ODC by creating the required AWS role from the provided template and registering it in the ODC Portal, so that legacy analysis runs on AWS Transform in that account.'
+    - name: Manage AWS connection
+      id: manage-legacy-aws-connection
+      description: 'Wants to change or remove the AWS account connection for legacy analysis, including moving it to another account or region, so they control which AWS account new runs use.'
   - name: Generate legacy app
     id: generate-legacy-app
     subtopics:
@@ -17631,6 +17640,12 @@ knowledge-needs:
       description: Wants to resolve checks that the agent marks as NOT
         OBSERVABLE instead of passed or failed, so that testing of the
         generated app gives a result.
+    - name: Fix AWS connection errors
+      id: fix-legacy-aws-connection-errors
+      description: 'Wants to fix an error that the ODC Portal shows when it can''t connect or test the AWS account for legacy analysis, so they can save a working connection.'
+    - name: Fix runs on AWS account
+      id: fix-legacy-runs-on-aws-account
+      description: 'Wants to find and fix the cause when a legacy analysis run fails on their connected AWS account, including a block from a policy outside the role, so they can start the run again.'
   - name: AI service benefits
     subtopics:
     - name: AI service benefits

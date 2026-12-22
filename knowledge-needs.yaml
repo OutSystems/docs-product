@@ -2320,6 +2320,11 @@ knowledge-needs:
       description: Wants to implement a master-detail pattern in a Screen using two
         Aggregates with different Fetch properties (At start and Only on demand),
         so that a list loads immediately while detail data loads only when needed.
+    - name: On-demand fetching
+      id: on-demand-fetching
+      description: Wants to know when an Aggregate with Fetch set to Only on demand
+        runs, so they can trigger its fetch explicitly from app logic rather than
+        rely on screen initialization.
     - name: Manage related records
       id: manage-related-records
       description: Wants to add related records to a parent record and display
@@ -4446,6 +4451,17 @@ knowledge-needs:
   - name: Integration Patterns
     id: integration-patterns
     subtopics:
+    - name: External system coupling
+      id: external-system-coupling
+      description: Wants to choose whether an application should read an external
+        system live or use a local copy, based on freshness, availability, and
+        change-management tradeoffs, so they can select an integration design that
+        meets the application's consistency and resilience needs.
+    - name: Local copy refresh
+      id: local-copy-refresh
+      description: Wants to choose how a local copy of external data is refreshed,
+        based on whether updates arrive in batches or when the source changes, so
+        consumers receive data with the intended freshness.
     - name: ODC integration options
       id: odc-integration-options
       description: Wants to understand which integration approaches ODC supports for
@@ -28159,6 +28175,11 @@ knowledge-needs:
       description: Wants to build a continuous learning practice for OutSystems
         teams, using structured learning and peer collaboration, so that teams
         develop skills and improve performance.
+    - name: Provide course feedback
+      id: provide-course-feedback
+      description: Wants to provide feedback on an online training experience
+        by using the course's feedback control and responding to prompts, so
+        that the training team can improve future learning content.
     - name: 14-day learning challenge
       id: 14-day-learning-challenge
       description: Wants to understand how the 14 Days of OutSystems challenge

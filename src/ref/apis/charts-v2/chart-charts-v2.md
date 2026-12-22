@@ -53,7 +53,7 @@ You can enrich your charts with add-ons to customize their elements, such as axe
 
 |Widget|Description|
 |---|---|
-|ChartXAxis|Chart addon used to customize the horizontal axis of the chart. However, if the chart is inverted, this is the vertical axis (for example, the Bar Chart).|
+|ChartXAxis|Chart addon used to customize the horizontal axis of the chart. However, if the chart is inverted, this is the vertical axis (for example, the Bar Chart). On a Radar Chart, the **MaxValue** property sets the number of slots around the circle. For more information, refer to [MaxValue of the X-axis on a Radar Chart](chart-radarchart-v2.md#maxvalue-of-the-x-axis-on-a-radar-chart).|
 |ChartYAxis|Chart addon used to customize the vertical axis of the chart. However, if the chart is inverted, this is the horizontal axis (for example, the Bar Chart).|
 |ChartLegend|Chart addon used to customize the box containing a symbol and a name for each series or data point in the chart.|
 |ChartSeriesStyling|Chart addon used to customize the styling of the chart series. You can bind it to a specific series or apply the styles to all of them.|

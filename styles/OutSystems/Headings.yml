@@ -105,6 +105,7 @@ exceptions:
   - Personal Edition
   - Platform Server
   - Private Gateway
+  - Radar chart
   - Self-hosted
   - Sentry
   - Service Center
@@ -187,6 +188,7 @@ exceptions:
   - ViewState
   - Web
   - WorkflowNewCustomerLoan
+  - X-axis
 
 # Events
   - On After Fetch

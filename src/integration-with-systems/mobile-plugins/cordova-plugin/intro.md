@@ -26,9 +26,10 @@ topic:
   - build-plugin-wrapper
   - customize-plugin-hooks
   - reference-cordova-plugin
+isautopublish: true
 ---
 
-# Using Cordova Plugins
+# Using Cordova plugins
 
 <div class="info" markdown="1">
 
@@ -49,7 +50,7 @@ You can only test the functionality of Cordova plugins in native mobile applicat
 
 This document explains the process of wrapping an existing Cordova plugin into a module. For step-by-step instructions on how to create and wrap your own Cordova plugin, refer to [How to Create a Cordova Plugin from Scratch](<https://www.outsystems.com/blog/posts/how-to-create-a-cordova-plugin-from-scratch/>).
 
-## Reference Cordova Plugins
+## Reference Cordova plugins
 
 Wrap a Cordova plugin through the **Extensibility Configuration** module property. Specify the plugin using one of the following keys within the JSON settings:
 
@@ -63,9 +64,9 @@ You can use JSON for configuring additional settings required by the plugin. For
 
 ![Extensibility Configuration window in OutSystems showing where to specify the Cordova plugin settings](images/plugin-exensibility-window-ss.png "Extensibility Configuration Window")
 
-### JSON Examples
+### JSON examples
 
-Following is a sample JSON file for the **Extensibility Configuration** module property. You can use only one of the plugin references in the `plugin` key: `url` or `identifier` or `resource`.
+Following is a sample JSON file for the **Extensibility Configuration** module property. You can use only one of the plugin references in the `plugin` key: `url`, `identifier`, or `resource`.
 
 A plugin from the npm registry:
 
@@ -152,7 +153,7 @@ For example, to have your plugin failing in the installation with either of the 
 
 you must make the following changes:
 
-1. A hook on your plugin, running at either the installation or build phases. For detailed information, refer to [hook phases](https://cordova.apache.org/docs/en/11.x/guide/appdev/hooks/).
+1. A hook on your plugin, running at either the installation or build phases. For detailed information, refer to [hook phases](https://cordova.apache.org/docs/en/latest/guide/appdev/hooks/).
 1. A hook that logs the error in the format `OUTSYSTEMS_PLUGIN_ERROR:`. In this example, the following code for the hook was used
 
 ```
@@ -162,3 +163,7 @@ module.exports = function (ctx) {
     throw new Error(`OUTSYSTEMS_PLUGIN_ERROR: Error occurred on ${ctx.hook}`)
 };
 ```
+
+## Cordova plugin requirements for MABS 13 {#mabs-13}
+
+MABS 13 adopts cordova-ios 8.2.0 and cordova-android 15.1.0 with Android Gradle Plugin 9, which affects the plugins you wrap and the hooks you write. For the changes that apply to Cordova plugins, refer to the [MABS 13 breaking changes](https://success.outsystems.com/support/release_notes/mobile_apps_build_service_versions/mabs_13_release_notes/#breaking-changes).

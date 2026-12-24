@@ -16,6 +16,7 @@ tags:
 audience:
   - Architect
   - Developer
+  - Tech lead
 outsystems-tools:
   - service studio
 coverage-type:

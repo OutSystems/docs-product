@@ -1,5 +1,5 @@
 ---
-summary: Explore the detailed properties and configurations of modules in OutSystems 11 (O11) for traditional web applications.
+summary: OutSystems 11 (O11) module properties reference covers DBMS, themes, validation messages, multi-tenancy, and web service namespaces.
 helpids: 1011
 locale: en-us
 guid: 1189b6d2-baf6-4b9f-bfc7-e88033ba8e7b

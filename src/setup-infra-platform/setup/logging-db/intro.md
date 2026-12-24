@@ -20,7 +20,8 @@ outsystems-tools:
 coverage-type:
   - understand
 topic:
-  - o11-separate-log-database
+  - log-separation-o11
+  - view-log-entities-ss
 ---
 
 # Keep OutSystems log data in a separate database

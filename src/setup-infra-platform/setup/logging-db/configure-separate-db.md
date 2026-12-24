@@ -20,8 +20,9 @@ coverage-type:
   - apply
 topic:
   - configure-log-tab
+  - configure-oracle-log-tab
   - create-log-database
-  - o11-separate-log-database
+  - log-separation-o11
 ---
 
 # Configure a separate database for log data

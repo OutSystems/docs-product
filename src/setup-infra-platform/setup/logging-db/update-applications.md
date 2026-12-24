@@ -21,7 +21,6 @@ coverage-type:
   - apply
 topic:
   - fix-multi-database-aggregate-join
-  - o11-separate-log-database
 ---
 
 # Update applications that access OutSystems log data

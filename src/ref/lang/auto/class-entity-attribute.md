@@ -7,8 +7,10 @@ platform-version: o11
 figma:
 tags:
   - Data
+  - Data Integrity
   - Data Model
   - Entities
+  - External Databases
   - Table
 audience:
   - Developer

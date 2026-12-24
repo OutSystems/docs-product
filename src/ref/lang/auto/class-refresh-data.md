@@ -7,6 +7,7 @@ platform-version: o11
 figma:
 tags:
   - Data
+  - Pagination
 audience:
   - Developer
   - Front-end developer

@@ -20,6 +20,7 @@ outsystems-tools:
   - lifetime
 coverage-type:
   - remember
+  - apply
 topic:
   - basic-deployment-concepts
 ---

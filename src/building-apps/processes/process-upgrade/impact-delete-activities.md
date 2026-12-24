@@ -21,6 +21,7 @@ outsystems-tools:
   - service center
 coverage-type:
   - understand
+  - apply
 topic:
   - process-upgrade-delete-activity-impact
 ---

@@ -1,11 +1,11 @@
 ---
 tags:
+  - Accessibility
   - Front-End
   - Mobile app
   - OutSystems UI
   - UI
   - UI Patterns
-  - UX
   - Widgets
 topic:
   - use-display-on-device

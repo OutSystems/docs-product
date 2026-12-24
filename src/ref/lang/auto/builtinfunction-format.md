@@ -7,9 +7,7 @@ platform-version: o11
 figma:
 tags:
   - Data
-  - Front-End
   - Logic
-  - Multi-language
 audience:
   - Developer
   - Front-end developer

@@ -7,7 +7,6 @@ platform-version: o11
 figma:
 tags:
   - Data Model
-  - Debugging
   - Entities
   - Modular Programming
   - Programming Model

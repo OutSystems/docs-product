@@ -10,8 +10,8 @@ tags:
   - Best Practices
   - CSS
   - Front-End
+  - Layouts
   - Style Guides
-  - UI
   - UI Patterns
 audience:
   - Front-end developer

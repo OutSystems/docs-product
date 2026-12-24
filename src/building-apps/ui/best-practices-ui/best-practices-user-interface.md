@@ -81,15 +81,15 @@ Using many records and record lists, will cause the page Viewstate to grow consi
 
 When splitting screens, the customer needs and the whole application logic must be accounted for. Logic must be reused and it's possible that just splitting the screen by half won't do the trick. Splitting in more than two parts, or unevenly, may be the best way to do it.
 
-## Cache screens and blocks
+## Cache Traditional Web App Web Blocks {#cache-screens-and-blocks}
 
 ### Description
 
-Use cached WebScreens/WebBlocks when repeated use yields the same result therefore saving the cost of processing the screen/block over and over again. Particularly useful in AJAX queries that retrieve lookup data.
+Use cached Web Blocks when repeated use yields the same result, saving the cost of processing the block repeatedly. This is particularly useful in AJAX queries that retrieve lookup data.
 
 ### Solution
 
-If the operation is executed via web screen, cache the entire contents of the screen. Keep in mind that this is based on parameters and these should vary as little as possible. This is particularly useful in AJAX queries that are used for retrieving long lived information like lookups.
+If the operation is executed in a Traditional Web App, cache the Web Block that contains the repeated content. Caching is based on parameters, so these parameters must vary as little as possible. This is particularly useful in AJAX queries that retrieve long-lived information, such as lookups.
 
 ### Importance
 

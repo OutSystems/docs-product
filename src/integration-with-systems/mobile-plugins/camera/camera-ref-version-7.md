@@ -1,5 +1,5 @@
 ---
-summary: (Version 7) Explore the Camera Plugin functionalities in OutSystems 11 (O11), including client actions, web blocks, and error handling.
+summary: Camera Plugin v7 reference for OutSystems 11 (O11) lists client actions, web blocks, media structures, and error codes.
 tags:
   - Android
   - Cordova

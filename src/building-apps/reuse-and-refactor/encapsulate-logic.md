@@ -1,5 +1,5 @@
 ---
-summary: OutSystems 11 (O11) enhances application maintainability by allowing logic encapsulation within actions that can be reused across modules.
+summary: OutSystems 11 (O11) actions let you extract and reuse logic in Service Studio to keep modules maintainable.
 tags:
   - Best Practices
   - Logic

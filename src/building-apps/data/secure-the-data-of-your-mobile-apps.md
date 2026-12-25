@@ -4,7 +4,6 @@ tags:
   - Best Practices
   - Data
   - Data Integrity
-  - Forge
   - Mobile app
   - Plugins
   - Security

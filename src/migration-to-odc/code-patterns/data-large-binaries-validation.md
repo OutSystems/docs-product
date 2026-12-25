@@ -12,6 +12,7 @@ audience:
   - Developer
 tags:
   - Data
+  - File Storage
 outsystems-tools:
   - service studio
 helpids: 30660

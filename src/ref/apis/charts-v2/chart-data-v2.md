@@ -3,7 +3,6 @@ tags:
   - Data
   - Front-End
   - Mobile app
-  - OutSystems UI
   - Traditional Web
   - UI
   - Widgets

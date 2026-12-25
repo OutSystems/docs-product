@@ -1,6 +1,7 @@
 ---
 summary: OutSystems 11 (O11) facilitates a Read/Write Data One-to-Many synchronization pattern for mobile apps, ensuring data consistency with a "last write wins" approach.
 tags:
+  - Data
   - Data Integrity
   - Data Model
   - Data Synchronization

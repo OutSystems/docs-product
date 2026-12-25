@@ -10,7 +10,6 @@ tags:
   - Infrastructure
   - IT Users
   - Refactoring
-  - Testing
 audience:
   - Developer
   - Front-end developer

@@ -12,6 +12,7 @@ figma: https://www.figma.com/file/iBD5yo23NiW53L1zdPqGGM/Developing%20an%20Appli
 audience:
   - Developer
   - Front-end developer
+  - Platform administrator
 outsystems-tools:
   - service studio
   - service center

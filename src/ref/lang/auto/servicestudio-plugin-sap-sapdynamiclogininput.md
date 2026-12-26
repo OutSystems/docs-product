@@ -13,6 +13,7 @@ topic:
 tags:
   - Authentication
   - Data
+  - Plugins
   - Programming Model
   - Web services
 audience:

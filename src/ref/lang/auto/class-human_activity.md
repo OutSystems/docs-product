@@ -7,7 +7,10 @@ figma: https://www.figma.com/file/eFWRZ0nZhm5J5ibmKMak49/Reference?node-id=607:5
 summary: Explore how OutSystems 11 (O11) implements Human Activity to manage user tasks within process flows.
 tags:
   - Business Processes
+  - End-users
+  - Events
   - Roles
+  - Security
   - Taskbox
   - Workflows
 audience:

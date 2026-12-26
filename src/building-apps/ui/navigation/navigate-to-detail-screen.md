@@ -19,6 +19,7 @@ audience:
 outsystems-tools:
   - service studio
 coverage-type:
+  - understand
   - apply
 topic:
   - navigate-to-detail-screen

@@ -21,6 +21,7 @@ outsystems-tools:
   - platform server
 coverage-type:
   - understand
+  - apply
 topic:
   - app-email-sending
   - email-css-compatibility

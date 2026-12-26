@@ -5,7 +5,7 @@ tags:
   - Best Practices
   - CSS
   - Front-End
-  - OutSystems UI
+  - Forms
   - Traditional Web
   - UI Patterns
 locale: en-us

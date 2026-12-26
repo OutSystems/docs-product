@@ -1,7 +1,6 @@
 ---
 summary: Explore how operands, literals, variables, and functions are utilized in expressions within OutSystems 11 (O11).
 tags:
-  - Best Practices
   - Data
   - Logic
   - Programming Model

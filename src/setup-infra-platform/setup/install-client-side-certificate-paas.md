@@ -2,6 +2,7 @@
 summary: Explore how to install client-side certificates in OutSystems 11 (O11) cloud environments for secure webservice consumption.
 tags:
   - Authentication
+  - External Authentication
   - Infrastructure
   - REST
   - Security

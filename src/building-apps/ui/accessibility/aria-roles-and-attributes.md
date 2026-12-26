@@ -4,9 +4,9 @@ tags:
   - Accessibility
   - Front-End
   - OutSystems UI
+  - Roles
   - UI
   - UI Patterns
-  - Web
   - Widgets
 locale: en-us
 guid: e4cd9450-4fe2-4145-8f1b-0852ab8c081d

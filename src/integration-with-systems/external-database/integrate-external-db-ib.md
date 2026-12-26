@@ -5,6 +5,7 @@ tags:
   - External Databases
   - Extensions
   - Platform Server
+  - SQL
 locale: en-us
 guid: fcc67384-67da-41a3-b52b-e2491db85b0c
 app_type: traditional web apps, mobile apps, reactive web apps

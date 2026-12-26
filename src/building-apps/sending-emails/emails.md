@@ -2,7 +2,9 @@
 summary: Explore how OutSystems 11 (O11) enables sending emails from traditional web applications, including dynamic content composition and asynchronous delivery.
 tags:
   - Asynchronous Processes
+  - Front-End
   - Logging
+  - Logic
   - Themes
   - Traditional Web
   - Widgets

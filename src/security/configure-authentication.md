@@ -1,5 +1,5 @@
 ---
-summary: Explore how to configure app authentication settings in OutSystems 11 (O11) to enhance security and user experience across different app types.
+summary: OutSystems 11 (O11) authentication settings cover single sign-on (SSO), cookies, cache time, and session expiration for mobile and reactive web apps.
 tags:
   - Authentication
   - Platform Server

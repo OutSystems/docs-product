@@ -7,7 +7,7 @@ platform-version: o11
 figma: https://www.figma.com/file/iBD5yo23NiW53L1zdPqGGM/Developing%20an%20Application?node-id=4036:29260
 tags:
   - Debugging
-  - Troubleshooting
+  - Widgets
 audience:
   - Developer
   - Front-end developer

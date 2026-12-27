@@ -8,7 +8,6 @@ figma: https://www.figma.com/file/iBD5yo23NiW53L1zdPqGGM/Developing%20an%20Appli
 tags:
   - Architecture
   - Best Practices
-  - Extensions
   - Libraries
   - Logic
   - Modular Programming

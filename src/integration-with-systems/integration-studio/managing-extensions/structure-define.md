@@ -6,6 +6,8 @@ platform-version: o11
 figma: https://www.figma.com/design/jSgZ0l0unYdVymLxKZasno/Integration-with-external-systems?node-id=3760-255&t=IqoLFGa1lr8bJxvT-1
 summary: OutSystems 11 (O11) enables complex data type definitions through Structures in Integration Studio for enhanced data handling in applications.
 tags:
+  - .NET
+  - Data
   - Extensions
 audience:
   - Developer

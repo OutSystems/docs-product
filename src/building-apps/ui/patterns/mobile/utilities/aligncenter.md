@@ -1,5 +1,6 @@
 ---
 tags:
+  - Accessibility
   - Layouts
   - Mobile app
   - OutSystems UI

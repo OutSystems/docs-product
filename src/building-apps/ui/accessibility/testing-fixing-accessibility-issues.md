@@ -3,7 +3,6 @@ summary: OutSystems 11 (O11) emphasizes early testing and fixing of accessibilit
 tags:
   - Accessibility
   - Front-End
-  - OutSystems UI
   - Screens
   - Testing
   - UI

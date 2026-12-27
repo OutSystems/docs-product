@@ -7,6 +7,8 @@ platform-version: o11
 figma: https://www.figma.com/file/rEgQrcpdEWiKIORddoVydX/Managing%20the%20Applications%20Lifecycle?node-id=257:65
 tags:
   - Deploy
+  - Infrastructure
+  - Lifecycle
 audience:
   - Developer
   - Platform administrator

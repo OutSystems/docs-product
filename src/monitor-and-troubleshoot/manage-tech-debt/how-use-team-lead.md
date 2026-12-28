@@ -2,7 +2,6 @@
 tags:
   - Infrastructure
   - IT Teams
-  - Monitoring
   - Technical Debt
 summary: 'Code Quality team lead workflow in OutSystems 11 (O11): check app and module debt, filter findings, update finding status, and use the Infrastructure overview dashboard.'
 locale: en-us

@@ -6,7 +6,6 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma: https://www.figma.com/design/rEgQrcpdEWiKIORddoVydX/Managing-the-Applications-Lifecycle?node-id=3942-809&t=yFA2dg85pciiAiog-1
 tags:
-  - Agile
   - CI/CD
   - Deploy
   - Development lifecycle

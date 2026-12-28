@@ -4,6 +4,9 @@ tags:
   - Deploy
   - Front-End
   - Infrastructure
+  - Monitoring
+  - Platform Server
+  - Testing
 locale: en-us
 guid: 525adee0-1259-458e-bc2d-b1f1d178a832
 topic:

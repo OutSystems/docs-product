@@ -7,9 +7,6 @@ platform-version: o11
 figma:
 tags:
   - Logic
-  - Mobile app
-  - Traditional Web
-  - Web
 audience:
   - Developer
   - Front-end developer

@@ -20,6 +20,7 @@ outsystems-tools:
   - service studio
 coverage-type:
   - remember
+  - understand
 topic:
   - programming-model-intro
 ---

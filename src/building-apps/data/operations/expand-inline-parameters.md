@@ -3,8 +3,8 @@ tags:
   - Best Practices
   - Optimization
   - Performance
-  - SQL
   - Security
+  - SQL
 summary: Explore best practices for avoiding expand inline parameters in OutSystems 11 (O11) to optimize SQL query performance.
 guid: 83c88799-85d5-4ac8-a882-f72bb417bb5c
 locale: en-us

@@ -7,7 +7,10 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma:
 tags:
+  - Caching
   - Logic
+  - Modular Programming
+  - Programming Model
 audience:
   - Developer
   - Architect

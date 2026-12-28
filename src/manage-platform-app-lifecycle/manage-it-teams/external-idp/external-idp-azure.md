@@ -4,6 +4,7 @@ tags:
   - Authentication
   - External Authentication
   - IdP
+  - OAuth
   - OIDC
   - SSO
 locale: en-us

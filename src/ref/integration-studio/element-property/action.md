@@ -7,6 +7,7 @@ figma: https://www.figma.com/design/eFWRZ0nZhm5J5ibmKMak49/Reference?node-id=306
 summary: OutSystems 11 (O11) action properties include mandatory and optional settings, defaults, and customization options.
 tags:
   - Extensions
+  - Settings
 audience:
   - Developer
 outsystems-tools:

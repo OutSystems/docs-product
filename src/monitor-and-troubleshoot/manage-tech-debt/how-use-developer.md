@@ -1,8 +1,5 @@
 ---
 tags:
-  - Mentor
-  - Mentor Studio
-  - Quality Assurance
   - Refactoring
   - Technical Debt
   - Troubleshooting

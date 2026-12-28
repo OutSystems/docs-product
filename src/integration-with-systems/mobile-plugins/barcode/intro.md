@@ -1,6 +1,7 @@
 ---
 summary: Learn how to integrate and utilize the Barcode Plugin in OutSystems 11 (O11) for scanning various barcode formats in native mobile apps.
 tags:
+  - Android
   - Cordova
   - Forge
   - Logic
@@ -51,11 +52,11 @@ OutSystems provides a demo app to help you learn how to use this plugin. Install
 * Use a predefined UI block
 * Create a settings page
 
-    ![Screenshot of the main screen in the Barcode Demo App showing options to scan a code, use a UI block, and create a settings page](images/sample-app-main-ss.png "Main Screen of the Barcode Demo App")
+    ![Screenshot of the main screen in the Barcode Demo App showing options to scan a code, use a UI block, and create a settings page](images/sample-app-main-sa.png "Main Screen of the Barcode Demo App")
 
     Here is the settings screen:
 
-    ![Screenshot of the settings screen in the Barcode Demo App with options to customize the scanner](images/sample-app-settings-ss.png "Settings Screen of the Barcode Demo App")
+    ![Screenshot of the settings screen in the Barcode Demo App with options to customize the scanner](images/sample-app-settings-sa.png "Settings Screen of the Barcode Demo App")
 
 ## Creating a user interface
 
@@ -148,6 +149,7 @@ Here is the list of parameters you can use in the plugin actions.
 | **ScannerFPS** | **Only applies to PWA/Web**. A direct mapping to HTML5Qr-Code `fps`. This number represents the number of frames per second the scanner reads and thus scans a code. Values over (and including) 1000 are not recommended as they will break the app. |
 | **AndroidScanningLibrary** | **Only applies to Android**. Defines which Android library to use when scanning - ML Kit or ZXing. |
 | **AccessibilityLabels** | **Doesn't apply to PWA/Web**. Sets the accessibility labels (alternative text) that screen readers announce for the scanner's Cancel and Torch buttons. It's a structure with the attributes **CancelButton**, **TorchButtonOn** (used while the torch is on), and **TorchButtonOff** (used while the torch is off). Any attribute left empty means no label is set for that button, keeping the default behavior. |
+| **VibrateOnScan** | **Doesn't apply to PWA/Web**. Available from plugin version 6.2.0. If set to True, the device vibrates when the plugin recognizes a code and when the user turns on the scan button. The default is False. On iOS, this parameter only has an effect in apps built with MABS 13 or later. |
 
 The Barcode Plugin uses a Cordova plugin. For more information, refer to [cordova-outsystems-barcode](https://github.com/OutSystems/cordova-outsystems-barcode).
 

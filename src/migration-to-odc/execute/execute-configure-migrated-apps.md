@@ -51,6 +51,7 @@ You may need to configure the following:
 ## Next steps
 
 * Test your apps before deploying them to the QA and Production stages.
+* Run a load test on the converted apps in ODC before you go live.
 * Deploy your apps to the stages where you want to migrate data to.
 * Delete any testing app data you added to the converted ODC apps.
 * [Migrate data](execute-about-migrate-data.md).

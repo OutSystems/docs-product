@@ -17,6 +17,7 @@ outsystems-tools:
   - none
 coverage-type:
   - apply
+  - unblock
 topic:
   - retrieve-azure-logs
 ---

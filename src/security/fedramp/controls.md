@@ -19,6 +19,7 @@ outsystems-tools:
   - none
 coverage-type:
   - understand
+  - evaluate
 topic:
   - fedramp-compliance-artifacts
   - fedramp-control-support

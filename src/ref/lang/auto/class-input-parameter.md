@@ -9,10 +9,8 @@ figma: https://www.figma.com/file/eFWRZ0nZhm5J5ibmKMak49/Reference?node-id=842:1
 tags:
   - Blocks
   - Data
-  - JavaScript
   - Logic
   - Programming Model
-  - REST
   - Screens
 audience:
   - Developer

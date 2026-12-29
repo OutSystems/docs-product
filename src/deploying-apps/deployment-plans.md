@@ -10,6 +10,7 @@ tags:
   - Development lifecycle
   - Infrastructure
   - Lifecycle
+  - Settings
 audience:
   - Platform administrator
   - Developer

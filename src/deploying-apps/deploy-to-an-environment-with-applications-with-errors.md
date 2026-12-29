@@ -10,6 +10,7 @@ tags:
   - Development lifecycle
   - Lifecycle
   - Platform Server
+  - Quality Assurance
   - Troubleshooting
 audience:
   - Developer

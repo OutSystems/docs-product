@@ -1,9 +1,11 @@
 ---
 tags:
   - CSS
+  - Front-End
   - OutSystems UI
   - Traditional Web
   - UI Patterns
+  - Web
   - Widgets
 summary: Explore how to integrate the Timeline UI Pattern with ListRecords in Traditional Web Apps using OutSystems 11 (O11).
 locale: en-us

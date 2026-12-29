@@ -6,10 +6,10 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma:
 tags:
-  - Aggregates
   - Architecture
   - Best Practices
   - Mobile app
+  - Modular Programming
   - Performance
   - Security
   - Technical Debt
@@ -981,6 +981,28 @@ Hiding or disabling the widget that triggers the action doesn't prevent this, be
 Don't call sensitive OutSystems Server Actions from client-side logic. Create a Server Action that calls the sensitive action, and call that Server Action from the client action. The platform then exposes your Server Action as the endpoint, not the sensitive action.
 
 Use your Server Action to perform the specific operation your screen needs. Build or validate the sensitive arguments on the server, as some of these OutSystems actions take values that come from the screen. Review each case and decide which arguments can come from the client-side and which the server must build or check.
+
+### Insufficient role check on client side {#insufficient-role-check}
+
+<div class="info" markdown="1">
+
+Applies to **Reactive Web** and **Mobile** apps only.
+
+</div>
+
+A screen uses a client-side Role check, for example in an If widget, to decide who sees data or triggers an action. The server side doesn't enforce the same Role.
+
+#### Impact {#role-check-impact}
+
+A Role check on the client side is a UI decision, not a security control. Aggregates and Server Actions behind the hidden content are still exposed as REST endpoints, and malicious users can use them directly without rendering the screen. If the same Role is not enforced on server side, malicious users can reach the data and actions behind it.
+
+#### How to resolve {#role-check-resolve}
+
+Check the user's Role on the server side, using `Check<RoleName>Role()` in a Server Action. Use the client-side check only as a convenience for the interface.
+
+Run the check at the start of the Server Action, before it reads or writes any data or calls any other action. Anything that runs before the Role check is already exposed.
+
+For more information, refer to [Best practices for reactive web security](../../../security/ext-rd-reactive-security-best-practices/ext-rd-reactive-security-best-practices.md).
 
 ## Maintainability
 

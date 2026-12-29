@@ -35,7 +35,7 @@ Applies only to Mobile Apps.
 
 </div>
 
-**OutSystems AppShield** is a licensed plugin available from the **Forge**. **AppShield** lets you harden the protection of your native Android and iOS apps. **AppShield** integrates with the Mobile Apps Build Service (MABS version 6.3 or later) and adds app protection at runtime and rest.
+**OutSystems AppShield** is a licensed plugin available from the **Forge**. **AppShield** lets you harden the protection of your native Android and iOS apps. **AppShield** integrates with the Mobile Apps Build Service and adds app protection at runtime and rest.
 
 <div class="info" markdown="1">
 
@@ -82,10 +82,6 @@ To keep your apps and data secure, OutSystems recommends that you always use the
 To ensure the integrity and protection of your apps with **AppShield**, you must meet the following requirements:
 
 * You have a license for **AppShield**.
-
-* You're using MABS 6.3 or later.
-
-    For more information about the supported operating systems, refer to [MABS and mobile operating systems life cycles](https://success.outsystems.com/Support/Release_Notes/Mobile_Apps_Build_Service_Versions).
 
 * The OutSystems Platform Server is running on version 11.
 
@@ -244,7 +240,6 @@ The following table lists the values available in the **AppShield** configuratio
 | `AllowIOSAppOnMacOSX` | Boolean | `false` | iOS | If set to `true`, the application is allowed to run on macOS via Catalyst or as an iPhone app on Mac. When set to `false` (default), the application exits when it detects it is running on macOS. You can configure an exit URL to redirect users when the app exits. For more information about configuring an exit URL, refer to [Configuring an exit URL for a blocked app](ExitOnUrl.md). macOS provides greater access to debugging and reverse engineering tools than a standard iOS device. Enable only if your app is designed to support macOS and your target audience requires it. |
 | `ApplicationSignerCertificate` | Text(Base64) | | iOS, Android | Adds the given certificate to the accepted signers whitelist of the final package. This option must be added for each certificate that you want to add to the whitelist. |
 | `AppShieldDebugMode` | Boolean | `false` | iOS, Android | If set to `true`, the shielding process is applied in debug mode, keeping debugging options used in Debug and Development builds. Used for extended developer troubleshooting. Builds with this option can't be uploaded to the Store, and, on Android, they need to be installed using `adb install` with the `-t` option. |
-| `AppShieldObfuscationRules` | Text(base64) | | Android | Custom rules for obfuscation. For more information, refer to [Creating custom obfuscation rules](obfuscate-custom-rules.md). |
 | `BlockDeveloperMode` | Boolean | `false` | iOS, Android | If set to `true`, the application is blocked from running on iOS devices that have Developer Mode enabled and Android devices with Developer Options unlocked. |
 | `BlockUntrustedKeyboards` | Boolean | `false` | Android | If set to `true`, untrusted keyboards are detected and blocked. |
 | `BlockUntrustedScreenreaders` | Boolean | `false` | Android | If set to `true`, untrusted screen readers are detected and blocked. Screen readers that come preinstalled on the device as system apps, such as TalkBack, are always trusted and are not blocked. Screen readers installed from an app store or other sources are checked and blocked if untrusted. |
@@ -259,6 +254,8 @@ The following table lists the values available in the **AppShield** configuratio
 | `BlockHiddenSEPolicyArtifacts` | Boolean | `false` | Android | If set to `true`, the application verifies the device's SELinux policy artifacts. If hidden artifacts indicating a tampered or compromised security policy are detected, the app will close. This covers advanced rooting and root-hiding techniques, including Magisk and KernelSU setups with modules such as TrickyStore. Note: all LineageOS devices ship with a modified SELinux policy. When this setting is enabled, end users on LineageOS devices will be blocked, including on unrooted devices. |
 | `DisableAppShielding` | Boolean | `false` | iOS, Android | Activates or deactivates App Shield. |
 | `ExitOnURL` | URL value | | iOS, Android | If an app feature is blocked due to a configured policy of the **AppShield** plugin, the default browser opens the URL where the problem may be explained. For more information, refer to [ExitOnURL](ExitOnUrl.md). |
+| `ProtectStrings` | Boolean | `true` | Android | If set to `false`, the shielding process doesn't scramble strings or use string binding. Used for troubleshooting apps where string protection causes issues. String binding always follows this setting, so you can't turn it off separately. |
+| `RemoveDebugInformation` | Boolean | `true` | Android | If set to `false`, the application keeps the source file names, line numbers, and other debug information in its classes. |
 | `RemoveQueryAllPackagesPermission` | Boolean | `true` (`false` for versions below 1.5.1) | Android | If set to `true`, AppShield removes the app's ability to check other installed applications. For more information, refer to [Query All Packages permission in Android apps using AppShield](query-all-packages.md). |
 | `android` | JSON value | | Android | The key denoting values that apply to Android devices. |
 | `global` | JSON value | | iOS, Android | Settings in this section apply to both Android and iOS builds. |
@@ -276,13 +273,7 @@ The shield phase occurs after the build phase, and a message at the end of the l
 
 ## Obfuscation
 
-Obfuscation has the following limitations:
-
-* Obfuscation applies only to the supported **OutSystems** mobile plugins.
-* Obfuscation of JavaScript files isn't supported.
-* Obfuscation of native iOS bitcode isn't supported.
-* Deobfuscation of the native Android logs that the plugin obfuscates in Service Center requires an external tool.
-* Access to the mapping files requires contacting Support.
+On Android apps, AppShield obfuscates the app's code. The `ProtectStrings` and `RemoveDebugInformation` preferences are the only obfuscation settings. For more information, refer to the [configuration reference](#configuration-reference).
 
 ### String binding
 
@@ -290,7 +281,7 @@ On Android apps, bindings are created between AppShield and the app so that the 
 
 The strength of the binding depends on the number of constants removed from the app and the distribution of removed constants across the code base. AppShield adds the removed constants to the encrypted runtime data.
 
-By default, Android apps have the binding active. For more information about configuring string binding, refer to [Creating custom obfuscation rules](obfuscate-custom-rules.md).
+By default, Android apps have the binding active. To turn it off, set `ProtectStrings` to `false`. This also turns off string scrambling. For more information, refer to the [configuration reference](#configuration-reference).
 
 ## Whitelist signing certificates
 

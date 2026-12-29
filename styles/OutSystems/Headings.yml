@@ -200,7 +200,12 @@ exceptions:
   - On Parameters Changed
   - On Ready
   - On Render
-# UI Patterns and Widgets
+  - OnSync
+  - SyncCompanies
+  - ServerDataSync
+  - SyncContacts
+  
+  # UI Patterns and Widgets
   - Action Sheet
   - Animated Label
   - Blank Slate

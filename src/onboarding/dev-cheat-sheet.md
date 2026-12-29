@@ -1,5 +1,5 @@
 ---
-summary: Explore essential development tasks in OutSystems 11 (O11) with this developer cheat sheet, covering data structures, screen creation, actions, and more.
+summary: OutSystems 11 (O11) developer cheat sheet covers Service Studio tasks for structures, screens, actions, aggregates, REST APIs, and data retrieval.
 tags:
   - Aggregates
   - Data Model

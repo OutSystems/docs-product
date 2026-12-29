@@ -152,8 +152,8 @@ exceptions:
   - In-House
   - Library
   - Local
-  - MediaMetadata data
-  - MediaResult data
+  - MediaMetadata 
+  - MediaResult
   - Method
   - Mobile
   - Module
@@ -191,6 +191,7 @@ exceptions:
   - X-axis
 
 # Events
+  - CheckCameraPlugin
   - On After Fetch
   - On Application Ready
   - On Application Resume

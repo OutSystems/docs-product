@@ -1,6 +1,7 @@
 ---
 summary: OutSystems 11 (O11) features an EnhancedWebReferences API for dynamically customizing SOAP web services and web reference requests.
 tags:
+  - Authentication
   - SOAP
   - Web services
 locale: en-us

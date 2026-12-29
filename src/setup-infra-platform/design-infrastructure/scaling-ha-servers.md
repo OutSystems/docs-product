@@ -6,8 +6,13 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma: https://www.figma.com/design/ZDYZVg9kmMXl758XX7ytXc/Setup-and-maintain-your-OutSystems-Infrastructure?node-id=3010-787&t=GvLiKHXITRsPv8hn-1
 tags:
+  - Caching
   - Infrastructure
+  - Optimization
   - Platform Server
+  - Performance
+  - SQL
+  - Timers
 audience:
   - Platform administrator
   - Developer

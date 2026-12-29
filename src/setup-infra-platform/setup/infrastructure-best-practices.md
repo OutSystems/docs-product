@@ -12,6 +12,8 @@ tags:
   - Optimization
   - Performance
   - Platform Server
+  - Settings
+  - SQL
 audience:
   - Platform administrator
 outsystems-tools:

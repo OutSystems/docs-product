@@ -4,7 +4,10 @@ tags:
   - IP Filters
   - Monitoring
   - Security
+  - Settings
+  - Testing
   - Traditional Web
+  - Web
 locale: en-us
 guid: 01082934-624A-43BE-B6D4-3A21E2D94689
 app_type: traditional web apps, reactive web apps

@@ -1,0 +1,4256 @@
+{
+	"swagger": "2.0",
+	"info": {
+		"title": "LifeTime REST API",
+		"description": "The LifeTime API allows you to manage applications, modules, environments, deployments, users, teams, roles and deployment zones of your OutSystems infrastructure. Please bear in mind that what while the LifeTime UI and API deal with the same concepts, there are scenarios that are supported only via UI.\n\nAll API operations are limited to the permissions associated with the Service Account used to call it, as defined in LifeTime. For operations on DB connections, the permissions are defined at the environment level. For more information about DB connection permissions, please refer to the following link: [Allow Integrations With External Databases](https://success.outsystems.com/documentation/11/managing_outsystems_platform_and_application_lifecycle/manage_it_users/allow_integrations_with_external_databases/).\n\nFor more information about authentication, follow the guidelines presented in [REST API Authentication](https://success.outsystems.com/documentation/11/reference/outsystems_apis/lifetime_api_v3/rest_api_authentication/) to authenticate your API requests.\n\nYou can download the Swagger file for the LifeTime API v3 in the download page of LifeTime Management Console binaries (available from LifeTime version 11.5.0). Go to the [Downloads area](https://www.outsystems.com/Downloads/search/LifeTime/11), and select your LifeTime version\n\nThe LifeTime API is available through your LifeTime environment, with the API base URL determined by your LifeTime environment's domain. For instance, if your LifeTime address is example-lt.example.com/lifetime, then the LifeTime API base URL is example-lt.example.com/lifetimeapi/rest/v3.\n\n<b>Base URL:</b> <lifetime-domain>/lifetimeapi/rest/v3\n\n<b>Version:</b> v3\n\n<b>Scheme:</b> https",
+		"version": "v3"
+	},
+	"basePath": "/lifetimeapi/rest/v3",
+	"schemes": [
+		"https"
+	],
+	"tags": [
+		{
+			"name": "/applications",
+			"description": "(Beta)"
+		},
+		{
+			"name": "/downloads",
+			"description": "(Beta)"
+		},
+		{
+			"name": "/environments",
+			"description": "(Beta)"
+		},
+		{
+			"name": "/identity-providers",
+			"description": "(Beta)"
+		},
+		{
+			"name": "/modules",
+			"description": "(Beta)"
+		}
+	],
+	"paths": {
+		"/applications/": {
+			"get": {
+				"tags": [
+					"/applications"
+				],
+				"description": "Returns a list of applications that exist in the infrastructure.",
+				"operationId": "Applications_List",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "limit",
+						"in": "query",
+						"required": false,
+						"type": "integer",
+						"format": "int32",
+						"default": 20,
+						"description": "Specifies the maximum number of rows to be returned in the response."
+					},
+					{
+						"name": "offset",
+						"in": "query",
+						"required": false,
+						"type": "integer",
+						"format": "int32",
+						"default": 0,
+						"description": "Specifies the number of rows to skip before starting to return data from the query."
+					},
+					{
+						"name": "nameOrTeamContains",
+						"in": "query",
+						"required": false,
+						"type": "string",
+						"default": "",
+						"description": "Search keyword for name or teams."
+					},
+					{
+						"name": "includeEnvStatus",
+						"in": "query",
+						"required": false,
+						"type": "boolean",
+						"default": false,
+						"description": "When set to true, the application status per environment is also returned. The default value is false."
+					},
+					{
+						"name": "includeModules",
+						"in": "query",
+						"required": false,
+						"type": "boolean",
+						"default": false,
+						"description": "When set to true, the modules are also returned. The default value is false."
+					},
+					{
+						"name": "environmentKeys",
+						"in": "query",
+						"required": false,
+						"type": "string",
+						"default": "",
+						"description": "Comma-separated list of environment keys (GUIDs) to filter by, in the format EnvKey1,EnvKey2,EnvKey3,...\nPassed as a URL query parameter, so the maximum number of keys is limited by the allowed URL length (client/server dependent, typically ~2,000–8,000 characters). Requests exceeding this limit may be truncated or rejected before reaching the endpoint.\nUse no spaces between values; case-insensitive."
+					},
+					{
+						"name": "applicationType",
+						"in": "query",
+						"required": false,
+						"type": "string",
+						"default": "",
+						"description": "Type of application to filter. Expected values include Traditional Web, Mobile, Service and Reactive."
+					},
+					{
+						"name": "applicationKeys",
+						"in": "query",
+						"required": false,
+						"type": "string",
+						"default": "",
+						"description": "Comma-separated list of application keys (GUIDs) to filter by, in the format AppKey1,AppKey2,AppKey3,... \nPassed as a URL query parameter, so the maximum number of keys is limited by the allowed URL length (client/server dependent, typically ~2,000–8,000 characters).Requests exceeding this limit may be truncated or rejected before reaching the endpoint. \nUse no spaces between values; case-insensitive."
+					},
+					{
+						"name": "sort",
+						"in": "query",
+						"required": false,
+						"type": "string",
+						"default": "",
+						"description": "Parameters to sort the records by. Use \"name\". Use \"-\" before the sort attribute to sort descending "
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A list of Application records including AppStatusInEnv sub-lists, if requested.",
+						"schema": {
+							"$ref": "#/definitions/ListApplication"
+						}
+					},
+					"400": {
+						"description": "Failed to retrieve applications because IncludeModules was requested but IncludeEnvStatus was not, or because the sort attribute is not supported.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to list the applications.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			},
+			"post": {
+				"tags": [
+					"/applications"
+				],
+				"description": "Creates a new application.",
+				"operationId": "Applications_Create",
+				"consumes": [
+					"application/json"
+				],
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "ApplicationCreate",
+						"in": "body",
+						"description": "A structure holding the name, description and other attributes of the new application.",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/ApplicationCreate_v3"
+						}
+					}
+				],
+				"responses": {
+					"201": {
+						"description": "The key of the newly created application.",
+						"schema": {
+							"$ref": "#/definitions/Application_v3"
+						},
+						"headers": {
+							"Location": {
+								"type": "string",
+								"default": ""
+							}
+						}
+					},
+					"400": {
+						"description": "Failed to create application due to invalid request, it might be caused by failing to identify mandatory parameters or invalid data.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"403": {
+						"description": "Failed to create application due to invalid permissions to do so.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Internal error creating a new application.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/applications/running-applications/": {
+			"get": {
+				"tags": [
+					"/applications"
+				],
+				"description": "Returns the applications running in the environments of the infrastructure, one record per environment and application. The results are paginated and can be filtered by environment.",
+				"operationId": "RunningApplications_List",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "environmentKeys",
+						"in": "query",
+						"required": false,
+						"type": "string",
+						"default": "",
+						"description": "When set (i.e. EnvKey1,EnvKey2,...), returns only the applications running in the provided environments. When empty, all the environments are considered."
+					},
+					{
+						"name": "limit",
+						"in": "query",
+						"required": false,
+						"type": "integer",
+						"format": "int32",
+						"default": 20,
+						"description": "Specifies the maximum number of rows to be returned in the response."
+					},
+					{
+						"name": "offset",
+						"in": "query",
+						"required": false,
+						"type": "integer",
+						"format": "int32",
+						"default": 0,
+						"description": "Specifies the number of rows to skip before starting to return data from the query."
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A list of RunningApplication records.",
+						"schema": {
+							"$ref": "#/definitions/ListRunningApplication"
+						}
+					},
+					"500": {
+						"description": "Failed to list the running applications.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/applications/{ApplicationKey}/": {
+			"get": {
+				"tags": [
+					"/applications"
+				],
+				"description": "Returns the details of a given application.",
+				"operationId": "Applications_Get",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "ApplicationKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the desired application."
+					},
+					{
+						"name": "includeModules",
+						"in": "query",
+						"required": false,
+						"type": "boolean",
+						"default": false,
+						"description": "When set to true, the modules details are also retrieved. The default value is false."
+					},
+					{
+						"name": "includeEnvStatus",
+						"in": "query",
+						"required": false,
+						"type": "boolean",
+						"default": false,
+						"description": "When set to true, the application status per environment is also returned. The default value is false."
+					},
+					{
+						"name": "environmentKeys",
+						"in": "query",
+						"required": false,
+						"type": "string",
+						"default": "",
+						"description": "Comma-separated list of environment keys (GUIDs) to filter by, in the format EnvKey1,EnvKey2,EnvKey3,...\nPassed as a URL query parameter, so the maximum number of keys is limited by the allowed URL length (client/server dependent, typically ~2,000–8,000 characters). Requests exceeding this limit may be truncated or rejected before reaching the endpoint.\nUse no spaces between values; case-insensitive."
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "An Application record including an AppStatusInEnv sub-list, if requested.",
+						"schema": {
+							"$ref": "#/definitions/Application_v3"
+						}
+					},
+					"400": {
+						"description": "Failed to retrieve application because the application does not exist in the environment or the IncludeModules and IncludeEnvStatus parameters were incorrect.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"403": {
+						"description": "Failed to retrieve application because user has insufficient permissions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed getting application because one of the environments was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to retrieve the application.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/applications/{ApplicationKey}/configurations/": {
+			"get": {
+				"tags": [
+					"/applications"
+				],
+				"description": "Get the application configurations in each environment for the application key provided.",
+				"operationId": "ApplicationsConfigurations_Get",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "ApplicationKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the desired application."
+					},
+					{
+						"name": "EnvironmentKey",
+						"in": "query",
+						"required": false,
+						"type": "string",
+						"default": "",
+						"description": "Optional filter. If present, only the configurations of the application in this environment are returned."
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "List of application configurations in each environment for the application provided.",
+						"schema": {
+							"$ref": "#/definitions/ListAppConfigurations"
+						}
+					},
+					"400": {
+						"description": "Failed getting application configurations because the parameter was incorrect.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"403": {
+						"description": "Failed getting application configurations because user has insufficient permissions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed getting application configurations because the application was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"405": {
+						"description": "Getting application configurations is not allowed in this infrastructure.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed getting application configurations.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			},
+			"patch": {
+				"tags": [
+					"/applications"
+				],
+				"description": "Updates the application configurations in the environments, using a list of JSON Patch operations.",
+				"operationId": "ApplicationsConfigurations_Patch",
+				"consumes": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "ApplicationKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the desired application."
+					},
+					{
+						"name": "Patch",
+						"in": "body",
+						"required": true,
+						"schema": {
+							"type": "array",
+							"items": {
+								"$ref": "#/definitions/Patch"
+							}
+						},
+						"description": "A list of JSON Patch operations to apply to the application configurations."
+					}
+				],
+				"responses": {
+					"204": {
+						"description": "The operation completed successfully and returns no content."
+					},
+					"400": {
+						"description": "Failed patching application configurations because the patch operations are invalid.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"403": {
+						"description": "Failed patching application configurations because user has insufficient permissions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed patching application configurations because the application was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"405": {
+						"description": "Patching application configurations is not allowed in this infrastructure.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed patching application configurations.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/applications/{ApplicationKey}/content/{EnvironmentKey}/": {
+			"get": {
+				"tags": [
+					"/applications"
+				],
+				"description": "Returns a link where the binary file for a given application can be downloaded. The link will expire in 60 minutes.",
+				"operationId": "Applications_DownloadRunning",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "EnvironmentKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the environment from which to get the application binary file link."
+					},
+					{
+						"name": "ApplicationKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the application for which to get the binary file link."
+					},
+					{
+						"name": "type",
+						"in": "query",
+						"required": false,
+						"type": "string",
+						"default": "oap",
+						"description": "The type of binary file to return, when applicable. One of “oap”, “apk” or “ipa”."
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "The link for the application binary file.",
+						"schema": {
+							"$ref": "#/definitions/DownloadLink"
+						},
+						"headers": {
+							"ExpiresAt": {
+								"type": "string",
+								"format": "date-time",
+								"description": "The expiration date and time of the returned link.",
+								"default": "2014-12-31T23:59:59.938Z"
+							}
+						}
+					},
+					"204": {
+						"description": "No binary file is available for the given application in the given environment."
+					},
+					"400": {
+						"description": "Failed to get the application binary file link because the requested type is invalid for the given application and environment.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"403": {
+						"description": "Failed to get the application binary file link because user has insufficient permissions or the environment is in maintenance mode.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to get the application binary file link because the environment or the application was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to get the application binary file link.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/applications/{ApplicationKey}/running-applications/": {
+			"get": {
+				"tags": [
+					"/applications"
+				],
+				"description": "Returns the version of the given application that is running on each environment the user can access, paginated. Use environmentKey to return only the given environment.",
+				"operationId": "RunningApplications_Get",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "ApplicationKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "Key of the application whose running versions are returned."
+					},
+					{
+						"name": "environmentKey",
+						"in": "query",
+						"required": false,
+						"type": "string",
+						"default": "",
+						"description": "When set, returns only the version running in the environment with this key."
+					},
+					{
+						"name": "limit",
+						"in": "query",
+						"required": false,
+						"type": "integer",
+						"format": "int32",
+						"default": 20,
+						"description": "Maximum number of results to return in the page. Defaults to 20."
+					},
+					{
+						"name": "offset",
+						"in": "query",
+						"required": false,
+						"type": "integer",
+						"format": "int32",
+						"default": 0,
+						"description": "Number of results to skip before the first result of the page. Defaults to 0."
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "Page of running versions of the application, one per environment, with pagination details.",
+						"schema": {
+							"$ref": "#/definitions/ListRunningApplication"
+						}
+					},
+					"404": {
+						"description": "Failed to get the running application because the environment was not found, or the application was not found or is not running in the requested environments.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to get the running application.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/applications/{ApplicationKey}/source-code/": {
+			"post": {
+				"tags": [
+					"/applications"
+				],
+				"description": "Request the creation of the source code package of the application to be downloaded.",
+				"operationId": "ApplicationsSourceCode_Create",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "ApplicationKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the desired application."
+					},
+					{
+						"name": "environmentKey",
+						"in": "query",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the environment from which to get the source code of the application."
+					}
+				],
+				"responses": {
+					"201": {
+						"description": "Operation key identifiers, status and operation messages.",
+						"schema": {
+							"$ref": "#/definitions/SourceCode_Output"
+						}
+					},
+					"403": {
+						"description": "Failed to request the source code package because user has insufficient permissions or the environment is in maintenance mode.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to request the source code package because the environment or the application was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to request the source code package of the application.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"501": {
+						"description": "The environment does not support the Source Code Access feature.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/applications/{ApplicationKey}/source-code/{PackageKey}/content/": {
+			"get": {
+				"tags": [
+					"/applications"
+				],
+				"description": "Returns a link where the source code package can be downloaded. The link will expire in 60 minutes.",
+				"operationId": "ApplicationsSourceCode_Download",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "ApplicationKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the desired application."
+					},
+					{
+						"name": "environmentKey",
+						"in": "query",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the environment from which to get the source code of the application."
+					},
+					{
+						"name": "PackageKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the application's source code operation."
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "The link for the application binary file.",
+						"schema": {
+							"$ref": "#/definitions/DownloadLink"
+						},
+						"headers": {
+							"expiresAt": {
+								"type": "string",
+								"format": "date-time",
+								"description": "The expiration date and time of the returned link.",
+								"default": "2014-12-31T23:59:59.938Z"
+							}
+						}
+					},
+					"403": {
+						"description": "Failed to get the source code package link because user has insufficient permissions or the environment is in maintenance mode.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to get the source code package link because the environment or the application was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to get the source code package link of the application.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"501": {
+						"description": "The environment does not support the Source Code Access feature.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/applications/{ApplicationKey}/source-code/{PackageKey}/status/": {
+			"get": {
+				"tags": [
+					"/applications"
+				],
+				"description": "Returns the status of a source code generation",
+				"operationId": "ApplicationsSourceCode_Status",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "ApplicationKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the application for which to get the source code."
+					},
+					{
+						"name": "environmentKey",
+						"in": "query",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the environment from which to get the source code of the application."
+					},
+					{
+						"name": "PackageKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the application's source code operation."
+					}
+				],
+				"responses": {
+					"201": {
+						"description": "Operation key identifier, status and operation messages.",
+						"schema": {
+							"$ref": "#/definitions/SourceCode_Status_v3"
+						}
+					},
+					"403": {
+						"description": "Failed to get the source code package status because user has insufficient permissions or the environment is in maintenance mode.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to get the source code package status because the environment or the application was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to get the source code package status of the application.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"501": {
+						"description": "The environment does not support the Source Code Access feature.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/applications/{ApplicationKey}/versions/": {
+			"get": {
+				"tags": [
+					"/applications"
+				],
+				"description": "Lists all versions of a specific application. The results are paginated and maybe filtered by changelog notes and may include moduleVersions.",
+				"operationId": "ApplicationsVersions_List",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "ApplicationKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the application for which to get the source code."
+					},
+					{
+						"name": "environmentKey",
+						"in": "query",
+						"required": false,
+						"type": "string",
+						"default": "",
+						"description": "Key for the environment to retrieve the versions from. When left empty, all application versions will be provided, from all environments. When provided, the list of application versions will be filtered for the given environment."
+					},
+					{
+						"name": "includeModulesVersions",
+						"in": "query",
+						"required": false,
+						"type": "boolean",
+						"default": false,
+						"description": "When set to true, the modules are also returned. The default value is false."
+					},
+					{
+						"name": "changeLogContains",
+						"in": "query",
+						"required": false,
+						"type": "string",
+						"default": "",
+						"description": "Optional filter. If present, only versions containing this string in the change log will be returned."
+					},
+					{
+						"name": "limit",
+						"in": "query",
+						"required": false,
+						"type": "integer",
+						"format": "int32",
+						"default": 5,
+						"description": "The maximum number of records to return. The default value is 5."
+					},
+					{
+						"name": "offset",
+						"in": "query",
+						"required": false,
+						"type": "integer",
+						"format": "int32",
+						"default": 0,
+						"description": "The number of records to skip before returning the remaining records."
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "List of Application Versions of the provided Application and Environment",
+						"schema": {
+							"$ref": "#/definitions/ListApplicationVersion"
+						}
+					},
+					"400": {
+						"description": "Failed to list the application versions because the request is invalid (e.g. a negative limit).",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"403": {
+						"description": "Failed to list the application versions because user has insufficient permissions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to list the application versions because the application was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to list the application versions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			},
+			"post": {
+				"tags": [
+					"/applications"
+				],
+				"description": "Creates a new application version based on current module versions on the environment identified",
+				"operationId": "ApplicationsVersions_Create",
+				"consumes": [
+					"application/json"
+				],
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "ApplicationKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the application whose version is being created."
+					},
+					{
+						"name": "ApplicationVersionCreate",
+						"in": "body",
+						"description": "An ApplicationVersion record.",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/ApplicationVersion_v3"
+						}
+					}
+				],
+				"responses": {
+					"201": {
+						"description": "An ApplicationVersion record.",
+						"schema": {
+							"$ref": "#/definitions/ApplicationVersion_v3"
+						},
+						"headers": {
+							"location": {
+								"type": "string",
+								"default": "",
+								"description": "Location Header to identify the new resource"
+							}
+						}
+					},
+					"400": {
+						"description": "Failed to create the application version because the request is invalid.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"403": {
+						"description": "Failed to create the application version because user has insufficient permissions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to create the application version because the application or the environment was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to create the application version.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/applications/{ApplicationKey}/versions/{ApplicationVersionKey}/": {
+			"get": {
+				"tags": [
+					"/applications"
+				],
+				"description": "Returns the details of a given version of the specified application.",
+				"operationId": "ApplicationsVersions_Get",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "ApplicationKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the desired application."
+					},
+					{
+						"name": "ApplicationVersionKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the desired application version."
+					},
+					{
+						"name": "includeModules",
+						"in": "query",
+						"required": false,
+						"type": "boolean",
+						"default": false,
+						"description": "When set to true, the modules details are also retrieved. The default value is false."
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "An ApplicationVersion record.",
+						"schema": {
+							"$ref": "#/definitions/ApplicationVersion_v3"
+						}
+					},
+					"403": {
+						"description": "Failed to retrieve the application version because user has insufficient permissions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to retrieve the application version because the application or the version was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to retrieve the application version.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			},
+			"delete": {
+				"tags": [
+					"/applications"
+				],
+				"description": "Discards an application version, if possible. Running versions, or versions used in Deployments cannot be deleted.",
+				"operationId": "ApplicationsVersions_Delete",
+				"parameters": [
+					{
+						"name": "ApplicationKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the application whose version to be deleted."
+					},
+					{
+						"name": "ApplicationVersionKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the application version to be deleted."
+					}
+				],
+				"responses": {
+					"204": {
+						"description": "The operation completed successfully and returns no content."
+					},
+					"400": {
+						"description": "Failed to delete the application version because the request is invalid.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"403": {
+						"description": "Failed to delete the application version because user has insufficient permissions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to delete the application version because the application or the version was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to delete the application version.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"501": {
+						"description": "Deleting application versions is not supported in this infrastructure.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/applications/{ApplicationKey}/versions/{ApplicationVersionKey}/content/": {
+			"get": {
+				"tags": [
+					"/applications"
+				],
+				"description": "Returns a temporary link to download the application binary (.oap).",
+				"operationId": "ApplicationsVersions_Download",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "ApplicationKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the desired application."
+					},
+					{
+						"name": "ApplicationVersionKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the application version for which to get the binary file link."
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "The link for the application binary file.",
+						"schema": {
+							"$ref": "#/definitions/DownloadLink_v3"
+						},
+						"headers": {
+							"expiresAt": {
+								"type": "string",
+								"format": "date-time",
+								"description": "The expiration date and time of the returned link.",
+								"default": "2014-12-31T23:59:59.938Z"
+							}
+						}
+					},
+					"204": {
+						"description": "No binary file is available for the given application version."
+					},
+					"400": {
+						"description": "Failed to get the application version binary file link because the request is invalid for the given keys.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"403": {
+						"description": "Failed to get the application version binary file link because user has insufficient permissions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to get the application version binary file link because the application or the version was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to get the application version binary file link.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"501": {
+						"description": "Downloading application versions is not supported by any environment of the infrastructure.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/downloads/{DownloadKey}/status": {
+			"get": {
+				"tags": [
+					"/downloads"
+				],
+				"description": "Gets the status of a binary file to be downloaded.",
+				"operationId": "Downloads_Status",
+				"parameters": [
+					{
+						"name": "DownloadKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The download identifier"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "Success.",
+						"headers": {
+							"status": {
+								"type": "string",
+								"default": "",
+								"description": "The status of download. It could be Ready, Failed, Invalid or Expired"
+							}
+						}
+					},
+					"404": {
+						"description": "The download was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to get the status of the download.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/environments/": {
+			"get": {
+				"tags": [
+					"/environments"
+				],
+				"description": "Lists all the environments in the infrastructure.",
+				"operationId": "Environments_List",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "limit",
+						"in": "query",
+						"required": false,
+						"type": "integer",
+						"format": "int32",
+						"default": 20,
+						"description": "Specifies the maximum number of rows to be returned in the response."
+					},
+					{
+						"name": "offset",
+						"in": "query",
+						"required": false,
+						"type": "integer",
+						"format": "int32",
+						"default": 0,
+						"description": "Specifies the number of rows to skip before starting to return data from the query."
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A list of Environment records.",
+						"schema": {
+							"$ref": "#/definitions/ListEnvironment"
+						}
+					},
+					"500": {
+						"description": "Failed to list the environments.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			},
+			"post": {
+				"tags": [
+					"/environments"
+				],
+				"description": "Register the environment in LifeTime.",
+				"operationId": "Environment_Register",
+				"consumes": [
+					"application/json"
+				],
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "EnvironmentData",
+						"in": "body",
+						"description": "An environment record",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/EnvironmentRegistration_v3"
+						}
+					}
+				],
+				"responses": {
+					"201": {
+						"description": "Environment registration response",
+						"schema": {
+							"$ref": "#/definitions/EnvironmentRegistrationOutput"
+						}
+					},
+					"405": {
+						"description": "The environment registration API is disabled.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to register the environment.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/environments/{EnvironmentKey}/": {
+			"get": {
+				"tags": [
+					"/environments"
+				],
+				"description": "Returns the details of a given environment.",
+				"operationId": "Environments_Get",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "EnvironmentKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the desired environment."
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "An Environment record.",
+						"schema": {
+							"$ref": "#/definitions/Environment_v3"
+						}
+					},
+					"402": {
+						"description": "Failed to retrieve the environment because it was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"403": {
+						"description": "Failed to retrieve the environment because user has insufficient permissions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to retrieve the environment.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			},
+			"patch": {
+				"tags": [
+					"/environments"
+				],
+				"description": "Method to allow changing some settings available on UI.",
+				"operationId": "Environment_Patch",
+				"consumes": [
+					"application/json"
+				],
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "Patch",
+						"in": "body",
+						"description": "List of operations to perform. For the path we expected to receive something like this: For CSP updates: /CSPDirectives/label_of_Security_CSP_Directive_Table (ex:base-uri)/value; For maintenance mode: /MaintenanceModeSetting/attribute(it could be \"IsMaintenanceModeEnabled\" or \"Reason\")",
+						"required": true,
+						"schema": {
+							"type": "array",
+							"items": {
+								"$ref": "#/definitions/Patch"
+							}
+						}
+					},
+					{
+						"name": "EnvironmentKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the desired environment."
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "The patch was processed but not all operations succeeded. The response details the result of each operation.",
+						"schema": {
+							"$ref": "#/definitions/EnvironmentPatchResponse_v3"
+						}
+					},
+					"201": {
+						"description": "Response of environment patch",
+						"schema": {
+							"$ref": "#/definitions/EnvironmentPatchResponse_v3"
+						}
+					},
+					"400": {
+						"description": "Failed to patch the environment because the patch operations are invalid.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"403": {
+						"description": "Failed to patch the environment because user has insufficient permissions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to patch the environment.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			},
+			"delete": {
+				"tags": [
+					"/environments"
+				],
+				"description": "Unregister the environment in LifeTime.",
+				"operationId": "Environment_Unregister",
+				"parameters": [
+					{
+						"name": "EnvironmentKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The environment identifier to be unregister."
+					}
+				],
+				"responses": {
+					"204": {
+						"description": "The operation completed successfully and returns no content.",
+						"headers": {
+							"success": {
+								"type": "boolean",
+								"description": "True if the method was successful, False otherwise.",
+								"default": false
+							}
+						}
+					},
+					"405": {
+						"description": "The environment registration API is disabled.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to unregister the environment.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/environments/{EnvironmentKey}/configurations/": {
+			"get": {
+				"tags": [
+					"/environments"
+				],
+				"description": "Retrieves the current configurations for the environment",
+				"operationId": "EnvironmentConfigurations_Get",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "EnvironmentKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "Unique environment key to retrieve environment configurations."
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "Record contains informations about configurations of an environment",
+						"schema": {
+							"$ref": "#/definitions/EnvironmentConfigurations"
+						}
+					},
+					"404": {
+						"description": "Failed to get the environment configurations because the environment was not found or the parameters are invalid.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to get the environment configurations.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"501": {
+						"description": "Getting the environment configurations is not supported by the environment.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			},
+			"patch": {
+				"tags": [
+					"/environments"
+				],
+				"description": "Updates the configurations that can be managed by API (maintenance mode and CSP)",
+				"operationId": "EnvironmentConfigurations_Patch",
+				"consumes": [
+					"application/json"
+				],
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "Patch",
+						"in": "body",
+						"description": "Partially update a resource, specifying the operation type, the target field path, and the new value to apply.",
+						"required": true,
+						"schema": {
+							"type": "array",
+							"items": {
+								"$ref": "#/definitions/Patch"
+							}
+						}
+					},
+					{
+						"name": "EnvironmentKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the desired environment."
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "The patch was processed but not all operations succeeded. The response details the result of each operation.",
+						"schema": {
+							"$ref": "#/definitions/EnvironmentConfigurationPatchResponse_v3"
+						}
+					},
+					"201": {
+						"description": "Response of environment configuration patch",
+						"schema": {
+							"$ref": "#/definitions/EnvironmentConfigurationPatchResponse_v3"
+						}
+					},
+					"400": {
+						"description": "Failed to patch the environment configurations because the patch operations are invalid.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"403": {
+						"description": "Failed to patch the environment configurations because user has insufficient permissions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to patch the environment configurations.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/environments/{EnvironmentKey}/solution/": {
+			"post": {
+				"tags": [
+					"/environments"
+				],
+				"description": "Method to create a solution file containing the applications with the keys provided by the user.",
+				"operationId": "EnvironmentSolution_Create",
+				"consumes": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "EnvironmentKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the environment."
+					},
+					{
+						"name": "SolutionDetails",
+						"in": "body",
+						"description": "The details of the solution: the name of the solution, the list of application keys to include in the solution, and a flag to inidcate if the referenced modules should be added to the solution.",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/SolutionCreate_v3"
+						}
+					}
+				],
+				"responses": {
+					"201": {
+						"description": "Success.",
+						"headers": {
+							"solutionKey": {
+								"type": "string",
+								"default": "",
+								"description": "The key of the solution."
+							}
+						}
+					},
+					"400": {
+						"description": "Failed to create the solution file because the request parameters are invalid.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to create the solution file because the environment or one of the applications was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"405": {
+						"description": "Creating solution files is not allowed in this infrastructure.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to create the solution file.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/environments/{EnvironmentKey}/solution/{SolutionKey}/content/": {
+			"get": {
+				"tags": [
+					"/environments"
+				],
+				"description": "Method that allows the user to download a solution given the correct environment and solution keys are provided.",
+				"operationId": "EnvironmentSolution_Download",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "EnvironmentKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the environment."
+					},
+					{
+						"name": "SolutionKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the solution."
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "The url address where the solution file is available to be downloaded.",
+						"schema": {
+							"$ref": "#/definitions/DownloadLink"
+						}
+					},
+					"400": {
+						"description": "Failed to get the solution file link because the request parameters are invalid.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to get the solution file link because the environment or the solution was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"405": {
+						"description": "Downloading solution files is not allowed in this infrastructure.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to get the solution file link.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/environments/{EnvironmentKey}/solution/{SolutionKey}/status/": {
+			"get": {
+				"tags": [
+					"/environments"
+				],
+				"description": "Method that allows users to know the status of the solution generation operation given the correct environment and solution keys are provided.",
+				"operationId": "EnvironmentSolution_Status",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "EnvironmentKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the environment."
+					},
+					{
+						"name": "SolutionKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the solution."
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "The status of the solution generation operation including its status and more detailed information about it.",
+						"schema": {
+							"$ref": "#/definitions/Status"
+						}
+					},
+					"400": {
+						"description": "Failed to get the solution file status because the request parameters are invalid.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to get the solution file status because the environment or the solution was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"405": {
+						"description": "Getting the solution file status is not allowed in this infrastructure.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to get the solution file status.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/identity-providers/": {
+			"get": {
+				"tags": [
+					"/identity-providers"
+				],
+				"description": "Returns a paginated list of the identity providers configured in the infrastructure. The results can be filtered by name and type.",
+				"operationId": "IdentityProviders_List",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "limit",
+						"in": "query",
+						"required": false,
+						"type": "integer",
+						"format": "int32",
+						"default": 20,
+						"description": "The maximum number of records to return."
+					},
+					{
+						"name": "offset",
+						"in": "query",
+						"required": false,
+						"type": "integer",
+						"format": "int32",
+						"default": 0,
+						"description": "The number of records to skip before returning the remaining records."
+					},
+					{
+						"name": "nameContains",
+						"in": "query",
+						"required": false,
+						"type": "string",
+						"default": "",
+						"description": "Optional filter. If present, only identity providers whose name contains this text are returned."
+					},
+					{
+						"name": "type",
+						"in": "query",
+						"required": false,
+						"type": "string",
+						"default": "",
+						"description": "Optional filter. If present, only identity providers of this type (e.g. OIDC) are returned."
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "Success.",
+						"schema": {
+							"$ref": "#/definitions/ListIdentityProvider"
+						}
+					},
+					"403": {
+						"description": "Failed to list the identity providers because the service account has insufficient permissions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to list the identity providers because a required resource was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to list the identity providers.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			},
+			"post": {
+				"tags": [
+					"/identity-providers"
+				],
+				"description": "Creates a new identity provider. The identity provider is created inactive.",
+				"operationId": "IdentityProviders_Create",
+				"consumes": [
+					"application/json"
+				],
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "IdentityProvider",
+						"in": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/IdentityProvider"
+						},
+						"description": "A structure holding the name, type, configuration URL, client identifier, scopes and claims of the new identity provider."
+					}
+				],
+				"responses": {
+					"201": {
+						"description": "Success.",
+						"schema": {
+							"$ref": "#/definitions/IdentityProvider"
+						},
+						"headers": {
+							"Location": {
+								"type": "string",
+								"default": ""
+							}
+						}
+					},
+					"400": {
+						"description": "Failed to create the identity provider because the request is invalid (e.g. the type is invalid or a key was sent in the request body).",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"403": {
+						"description": "Failed to create the identity provider because the service account has insufficient permissions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to create the identity provider because a required resource was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to create the identity provider.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"501": {
+						"description": "The identity providers feature is not active in this infrastructure.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/identity-providers/{IdentityProviderKey}/": {
+			"get": {
+				"tags": [
+					"/identity-providers"
+				],
+				"description": "Returns the details of a given identity provider.",
+				"operationId": "IdentityProviders_Get",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "IdentityProviderKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the desired identity provider."
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "Success.",
+						"schema": {
+							"$ref": "#/definitions/IdentityProvider"
+						}
+					},
+					"403": {
+						"description": "Failed to retrieve the identity provider because the service account has insufficient permissions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to retrieve the identity provider because it was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to retrieve the identity provider.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			},
+			"put": {
+				"tags": [
+					"/identity-providers"
+				],
+				"description": "Updates a given identity provider. Active identity providers cannot be updated.",
+				"operationId": "IdentityProviders_Update",
+				"consumes": [
+					"application/json"
+				],
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "IdentityProviderKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the identity provider to update."
+					},
+					{
+						"name": "IdentityProvider",
+						"in": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/IdentityProvider"
+						},
+						"description": "A structure holding the new name, type, configuration URL, client identifier, scopes and claims of the identity provider."
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "Success.",
+						"schema": {
+							"$ref": "#/definitions/IdentityProvider"
+						}
+					},
+					"400": {
+						"description": "Failed to update the identity provider because the request is invalid (e.g. no type was given, invalid parameters, or the identity provider is currently active).",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"403": {
+						"description": "Failed to update the identity provider because the service account has insufficient permissions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to update the identity provider because it was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to update the identity provider.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"501": {
+						"description": "The identity providers feature is not active in this infrastructure.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			},
+			"delete": {
+				"tags": [
+					"/identity-providers"
+				],
+				"description": "Deletes a given identity provider.",
+				"operationId": "IdentityProviders_Delete",
+				"parameters": [
+					{
+						"name": "IdentityProviderKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the identity provider to delete."
+					}
+				],
+				"responses": {
+					"204": {
+						"description": "The operation completed successfully and returns no content."
+					},
+					"400": {
+						"description": "Failed to delete the identity provider because the request is invalid.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"403": {
+						"description": "Failed to delete the identity provider because the service account has insufficient permissions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to delete the identity provider because it was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to delete the identity provider.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"501": {
+						"description": "The identity providers feature is not active in this infrastructure.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/identity-providers/{IdentityProviderKey}/activate/": {
+			"post": {
+				"tags": [
+					"/identity-providers"
+				],
+				"description": "Activates a given identity provider, using the provided client secret.",
+				"operationId": "IdentityProviders_Activate",
+				"consumes": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "IdentityProviderKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the identity provider to activate."
+					},
+					{
+						"name": "IdentityProviderSecret",
+						"in": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/IdentityProvider_Secret"
+						},
+						"description": "A structure holding the client secret of the identity provider."
+					}
+				],
+				"responses": {
+					"201": {
+						"description": "Success."
+					},
+					"400": {
+						"description": "Failed to activate the identity provider because the request is invalid.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"403": {
+						"description": "Failed to activate the identity provider because the service account has insufficient permissions or an administrator account is required.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to activate the identity provider because it was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to activate the identity provider.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"501": {
+						"description": "The identity providers feature is not active in this infrastructure.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/identity-providers/{IdentityProviderKey}/test/": {
+			"post": {
+				"tags": [
+					"/identity-providers"
+				],
+				"description": "Tests the configuration of a given identity provider.",
+				"operationId": "IdentityProviders_Test",
+				"parameters": [
+					{
+						"name": "IdentityProviderKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the identity provider to test."
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "Success."
+					},
+					"403": {
+						"description": "Failed to test the identity provider because the service account has insufficient permissions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to test the identity provider because it was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to test the identity provider.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/modules/": {
+			"get": {
+				"tags": [
+					"/modules"
+				],
+				"description": "Returns a list of modules that exist in the infrastructure.",
+				"operationId": "Modules_List",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "includeEnvStatus",
+						"in": "query",
+						"required": false,
+						"type": "boolean",
+						"default": false,
+						"description": "When set to true, the module status per environment is also returned. The default value is false."
+					},
+					{
+						"name": "limit",
+						"in": "query",
+						"required": false,
+						"type": "integer",
+						"format": "int32",
+						"default": 20,
+						"description": "Specifies the maximum number of rows to be returned in the response."
+					},
+					{
+						"name": "offset",
+						"in": "query",
+						"required": false,
+						"type": "integer",
+						"format": "int32",
+						"default": 0,
+						"description": "Specifies the number of rows to skip before starting to return data from the query."
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "List of Module records",
+						"schema": {
+							"$ref": "#/definitions/ListModule"
+						}
+					},
+					"500": {
+						"description": "Failed to list the modules.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/modules/{ModuleKey}/": {
+			"get": {
+				"tags": [
+					"/modules"
+				],
+				"description": "Returns the details of a given module.",
+				"operationId": "Modules_Get",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "ModuleKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "Key of the module to list the details from."
+					},
+					{
+						"name": "includeEnvStatus",
+						"in": "query",
+						"required": false,
+						"type": "boolean",
+						"description": "Boolean to indicate if status per env should be returned. Default is false",
+						"default": false
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "An module record including a ModuleStatusInEnv sub-list, if requested.",
+						"schema": {
+							"$ref": "#/definitions/Module_v3"
+						}
+					},
+					"403": {
+						"description": "Failed to retrieve the module because user has insufficient permissions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to retrieve the module because it was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to retrieve the module.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/modules/{ModuleKey}/source-code/": {
+			"post": {
+				"tags": [
+					"/modules"
+				],
+				"description": "Request the creation of the source code package of the application to be downloaded.",
+				"operationId": "ModulesSourceCode_Create",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "ModuleKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the module for which to get the source code."
+					},
+					{
+						"name": "environmentKey",
+						"in": "query",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "Environment unique identifier."
+					}
+				],
+				"responses": {
+					"201": {
+						"description": "Operation key identifier, status and operation messages.",
+						"schema": {
+							"$ref": "#/definitions/SourceCode_Status_v3"
+						}
+					},
+					"403": {
+						"description": "Failed to request the source code package because user has insufficient permissions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to request the source code package because the module or the environment was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to request the source code package of the module.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"501": {
+						"description": "The environment does not support the Source Code Access feature.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/modules/{ModuleKey}/source-code/{PackageKey}/content/": {
+			"get": {
+				"tags": [
+					"/modules"
+				],
+				"description": "Returns a link where the source code package can be downloaded. The link will expire in 60 minutes.",
+				"operationId": "ModulesSourceCode_Download",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "ModuleKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the module for which to get the source code."
+					},
+					{
+						"name": "PackageKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the module's source code operation."
+					},
+					{
+						"name": "environmentKey",
+						"in": "query",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the environment from which to get the source code of the module."
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "The link for the module binary file.",
+						"schema": {
+							"$ref": "#/definitions/DownloadLink"
+						}
+					},
+					"403": {
+						"description": "Failed to get the source code package link because user has insufficient permissions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to get the source code package link because the module or the environment was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to get the source code package link of the module.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"501": {
+						"description": "The environment does not support the Source Code Access feature.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/modules/{ModuleKey}/source-code/{PackageKey}/status/": {
+			"get": {
+				"tags": [
+					"/modules"
+				],
+				"description": "Returns the details of a given source code packaging execution, including the status and messages.",
+				"operationId": "ModulesSourceCode_Status",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "environmentKey",
+						"in": "query",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the environment from which to get the source code of the module."
+					},
+					{
+						"name": "ModuleKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the module for which to get the source code."
+					},
+					{
+						"name": "PackageKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The key of the module's source code operation."
+					}
+				],
+				"responses": {
+					"201": {
+						"description": "Operation key identifier, status and operation messages.",
+						"schema": {
+							"$ref": "#/definitions/SourceCode_Status_v3"
+						}
+					},
+					"403": {
+						"description": "Failed to get the source code package status because user has insufficient permissions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to get the source code package status because the module or the environment was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to get the source code package status of the module.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"501": {
+						"description": "The environment does not support the Source Code Access feature.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/modules/{ModuleKey}/versions/": {
+			"get": {
+				"tags": [
+					"/modules"
+				],
+				"description": "Returns a list of versions of a given module.",
+				"operationId": "ModuleVersions_List",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "ModuleKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The module from where to retrieve the versions from."
+					},
+					{
+						"name": "limit",
+						"in": "query",
+						"required": false,
+						"type": "integer",
+						"format": "int32",
+						"default": 20,
+						"description": "Specifies the maximum number of rows to be returned in the response."
+					},
+					{
+						"name": "offset",
+						"in": "query",
+						"required": false,
+						"type": "integer",
+						"format": "int32",
+						"default": 0,
+						"description": "Specifies the number of rows to skip before starting to return data from the query."
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "List of record ModuleVersion",
+						"schema": {
+							"$ref": "#/definitions/ListModuleVersion"
+						}
+					},
+					"400": {
+						"description": "Failed to list the module versions because the request is invalid (e.g. a negative limit).",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"403": {
+						"description": "Failed to list the module versions because user has insufficient permissions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to list the module versions because the module was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to list the module versions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		},
+		"/modules/{ModuleKey}/versions/{ModuleVersionKey}/": {
+			"get": {
+				"tags": [
+					"/modules"
+				],
+				"description": "Returns the details of a given module version.",
+				"operationId": "ModuleVersion_Get",
+				"produces": [
+					"application/json"
+				],
+				"parameters": [
+					{
+						"name": "ModuleKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "The module from where to retrieve the versions from."
+					},
+					{
+						"name": "ModuleVersionKey",
+						"in": "path",
+						"required": true,
+						"type": "string",
+						"default": "",
+						"description": "Key of the module version to return."
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "Record of ModuleVersion",
+						"schema": {
+							"$ref": "#/definitions/ModuleVersion_v3"
+						}
+					},
+					"403": {
+						"description": "Failed to retrieve the module version because user has insufficient permissions.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"404": {
+						"description": "Failed to retrieve the module version because the module or the version was not found.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					},
+					"500": {
+						"description": "Failed to retrieve the module version.",
+						"schema": {
+							"$ref": "#/definitions/Error"
+						}
+					}
+				}
+			}
+		}
+	},
+	"definitions": {
+		"AppConfiguration": {
+			"description": "Configuration of an app",
+			"type": "object",
+			"properties": {
+				"environmentKey": {
+					"type": "string",
+					"default": "",
+					"description": "Environment unique identifier."
+				},
+				"isBlocked": {
+					"type": "boolean",
+					"example": false,
+					"description": "True if the app is blocked."
+				},
+				"blockedReason": {
+					"type": "string",
+					"default": "",
+					"description": "Reason for the app to be blocked."
+				}
+			},
+			"required": [
+				"isBlocked",
+				"blockedReason"
+			]
+		},
+		"Application_v3": {
+			"description": "Attributes from an application",
+			"type": "object",
+			"properties": {
+				"key": {
+					"type": "string",
+					"default": "",
+					"description": "Application unique identifier."
+				},
+				"name": {
+					"type": "string",
+					"default": "",
+					"description": "Name of the app."
+				},
+				"kind": {
+					"type": "string",
+					"default": "",
+					"description": "Identifies the kind of application. [Mobile|WebResponsive]"
+				},
+				"team": {
+					"type": "string",
+					"default": "",
+					"description": "The team that owns the application."
+				},
+				"teamKey": {
+					"type": "string",
+					"default": "",
+					"description": "The unique identifier of the team that owns the application."
+				},
+				"description": {
+					"type": "string",
+					"default": "",
+					"description": "Description of the application."
+				},
+				"urlPath": {
+					"type": "string",
+					"default": "",
+					"description": "Relative URL path of the application, starting from the hostname."
+				},
+				"iconHash": {
+					"type": "string",
+					"default": "",
+					"description": "Hash of the application icon. Can be used to detect changes in the application icon."
+				},
+				"iconURL": {
+					"type": "string",
+					"default": "",
+					"description": "The URL for the application icon."
+				},
+				"detailsURL": {
+					"type": "string",
+					"default": "",
+					"description": "The URL to access the application details in LifeTime."
+				},
+				"isSystem": {
+					"type": "boolean",
+					"example": false,
+					"description": "Indicates if the application is a built-in component of the AgilePlatform (e.g. ServiceCenter, LifeTime, ...)."
+				},
+				"appStatusInEnvs": {
+					"type": "array",
+					"items": {
+						"$ref": "#/definitions/AppStatusInEnv_v3"
+					},
+					"description": "Information about the status of the application in each environment it is running."
+				}
+			},
+			"required": [
+				"key"
+			]
+		},
+		"ApplicationCreate_v3": {
+			"description": "Information to create an app",
+			"type": "object",
+			"properties": {
+				"environmentKey": {
+					"type": "string",
+					"default": "",
+					"description": "Environment unique identifier."
+				},
+				"templateKey": {
+					"type": "string",
+					"default": "",
+					"description": "Template unique identifier."
+				},
+				"teamKey": {
+					"type": "string",
+					"default": "",
+					"description": "Team unique identifier."
+				},
+				"name": {
+					"type": "string",
+					"default": "",
+					"description": "Name of the app."
+				},
+				"description": {
+					"type": "string",
+					"default": "",
+					"description": "Description of the app."
+				},
+				"color": {
+					"type": "string",
+					"default": "",
+					"description": "Color of the app."
+				}
+			},
+			"required": [
+				"templateKey",
+				"teamKey",
+				"name",
+				"color"
+			]
+		},
+		"ApplicationTemplates": {
+			"description": "Information about application templates",
+			"type": "object",
+			"properties": {
+				"templates": {
+					"type": "array",
+					"items": {
+						"$ref": "#/definitions/Template_v3"
+					},
+					"description": "List of aplication templates"
+				},
+				"error": {
+					"$ref": "#/definitions/SimpleError",
+					"description": "Error that could happen due to permissions"
+				}
+			}
+		},
+		"ApplicationVersion_v3": {
+			"description": "Attributes from an Application Version",
+			"type": "object",
+			"properties": {
+				"key": {
+					"type": "string",
+					"default": "",
+					"description": "Application version unique identifier."
+				},
+				"applicationKey": {
+					"type": "string",
+					"default": "",
+					"description": "Application unique identifier."
+				},
+				"version": {
+					"type": "string",
+					"default": "",
+					"description": "Version of the application."
+				},
+				"changeLog": {
+					"type": "string",
+					"default": "",
+					"description": "Change Log associated to this Application Version."
+				},
+				"createdOn": {
+					"type": "string",
+					"format": "date-time",
+					"example": "2014-12-31T23:59:59.938Z",
+					"description": "When was the Application Version created."
+				},
+				"createdByKey": {
+					"type": "string",
+					"default": "",
+					"description": "Unique identifier of the user that created the version, publically accessible"
+				},
+				"createdByName": {
+					"type": "string",
+					"default": "",
+					"description": "Name of the user that created the version."
+				},
+				"createdByUsername": {
+					"type": "string",
+					"default": "",
+					"description": "Username of the user that created the version."
+				},
+				"inUse": {
+					"type": "boolean",
+					"example": false,
+					"description": "Defines if the Application Version is being used."
+				},
+				"mobileVersions": {
+					"type": "array",
+					"items": {
+						"$ref": "#/definitions/MobileVersion_v3"
+					},
+					"description": "List of mobile versions."
+				},
+				"primaryColor": {
+					"type": "string",
+					"default": "",
+					"description": "The primary color of the application interface."
+				},
+				"nativeHash": {
+					"type": "string",
+					"default": "",
+					"description": "The native has relative to the mobile platform."
+				},
+				"moduleVersions": {
+					"type": "array",
+					"items": {
+						"$ref": "#/definitions/ModuleVersion_v3"
+					},
+					"description": "List of module versions."
+				},
+				"environmentKey": {
+					"type": "string",
+					"default": "",
+					"description": "Environment unique identifier."
+				}
+			},
+			"required": [
+				"key"
+			]
+		},
+		"AppStatusInEnv_v3": {
+			"description": "Status of application in a given environment.",
+			"type": "object",
+			"properties": {
+				"environmentKey": {
+					"type": "string",
+					"default": "",
+					"description": "Environment unique identifier."
+				},
+				"baseApplicationVersionKey": {
+					"type": "string",
+					"default": "",
+					"description": "Base application version unique identifier. If app is not modified in environment, this is the application version deployed."
+				},
+				"baseApplicationVersionLabel": {
+					"type": "string",
+					"default": "",
+					"description": "Base application version label. If app is not modified in environment, this is the application version deployed."
+				},
+				"isModified": {
+					"type": "boolean",
+					"example": false,
+					"description": "True if the application has been changed since the last tag, false otherwise."
+				},
+				"isModifiedReason": {
+					"type": "string",
+					"default": "",
+					"description": "Indicates the application status."
+				},
+				"isModifiedMessage": {
+					"type": "string",
+					"default": "",
+					"description": "Indicates the application status."
+				},
+				"consistencyStatus": {
+					"type": "string",
+					"default": "",
+					"description": "Indicates the application consistency status."
+				},
+				"consistencyStatusMessages": {
+					"type": "string",
+					"default": "",
+					"description": "Messages regarding the consistency status of the application."
+				},
+				"createdByKey": {
+					"type": "string",
+					"default": "",
+					"description": "Unique identifier of the user that created the application, publically accessible"
+				},
+				"createdByUsername": {
+					"type": "string",
+					"default": "",
+					"description": "Username of the user who created the application."
+				},
+				"createdOn": {
+					"type": "string",
+					"format": "date-time",
+					"example": "2014-12-31T23:59:59.938Z",
+					"description": "When was the application created."
+				},
+				"mobileAppsStatus": {
+					"type": "array",
+					"items": {
+						"$ref": "#/definitions/MobileAppStatusInEnv_v3"
+					},
+					"description": "Status of mobile apps in environment."
+				},
+				"moduleStatusInEnvs": {
+					"type": "array",
+					"items": {
+						"$ref": "#/definitions/ModuleStatusInEnv_v3"
+					},
+					"description": "Status of modules in environment."
+				},
+				"deploymentZoneKey": {
+					"type": "string",
+					"default": "",
+					"description": "Deployment Zone unique identifier"
+				}
+			}
+		},
+		"CSPDirective_v3": {
+			"description": "CSP Directives for an application",
+			"type": "object",
+			"properties": {
+				"cspDirectiveId": {
+					"type": "integer",
+					"default": 0,
+					"format": "int32",
+					"description": "Security_CSP_Directive Identifier"
+				},
+				"value": {
+					"type": "string",
+					"default": "",
+					"description": "The value of parameter"
+				},
+				"isSetForEnv": {
+					"type": "boolean",
+					"example": false,
+					"description": "True if the directive is filled."
+				}
+			}
+		},
+		"CSPDirectives_v3": {
+			"description": "Hold the configuration about Content Security Policy.",
+			"type": "object",
+			"properties": {
+				"baseUri": {
+					"$ref": "#/definitions/CSPDirective_v3",
+					"description": "Specifies the domains which can be used as the application screens base URL. The following source expressions are allowed: 'self'"
+				},
+				"childSrc": {
+					"$ref": "#/definitions/CSPDirective_v3",
+					"description": "Specifies the domains which the application is allowed to embed framed. The following source expressions are allowed: 'self' and *."
+				},
+				"connectSrc": {
+					"$ref": "#/definitions/CSPDirective_v3",
+					"description": "Specifies the domains from which the application can load resources using script interfaces. The following source expressions are allowed: 'self' and *."
+				},
+				"defaultSrc": {
+					"$ref": "#/definitions/CSPDirective_v3",
+					"description": "Specifies the domains from which the application is allowed to load resources in case resource type dedicated directives  (e.g. Object-src, Img-src) are not defined. The following source expressions are allowed: 'self', data: and *."
+				},
+				"fontSrc": {
+					"$ref": "#/definitions/CSPDirective_v3",
+					"description": "Specifies the domains from which the application is allowed to load fonts. The following source expressions are allowed: 'self', data: and *."
+				},
+				"imgSrc": {
+					"$ref": "#/definitions/CSPDirective_v3",
+					"description": "Specifies the domains from which the application is allowed to load images. The following source expressions are allowed: 'self', data: and *."
+				},
+				"mediaSrc": {
+					"$ref": "#/definitions/CSPDirective_v3",
+					"description": "Specifies the domains from which the application is allowed to load media files. The following source expressions are allowed: 'self', data: and *."
+				},
+				"objectSrc": {
+					"$ref": "#/definitions/CSPDirective_v3",
+					"description": "Specifies the domains from which the application is allowed to load objects (for <object>, <embed> and <applet> elements). The following source expressions are allowed: 'self' and *."
+				},
+				"pluginTypes": {
+					"$ref": "#/definitions/CSPDirective_v3",
+					"description": "Specifies the valid plugins that the user browser may invoke."
+				},
+				"scriptSrc": {
+					"$ref": "#/definitions/CSPDirective_v3",
+					"description": "Specifies the domains from which the application is allowed to load scripts. The following source expressions are allowed: 'self', data: and *."
+				},
+				"styleSrc": {
+					"$ref": "#/definitions/CSPDirective_v3",
+					"description": "Specifies the domains from which the application is allowed to load styles. The following source expressions are allowed: 'self', data: and *."
+				},
+				"frameAncestors": {
+					"$ref": "#/definitions/CSPDirective_v3",
+					"description": "Specifies the domains which are allowed to embed the application in a frame. The following source expressions are allowed: 'self' and *."
+				},
+				"reportTo": {
+					"$ref": "#/definitions/CSPDirective_v3",
+					"description": "URI where content security violations will be reported."
+				},
+				"other": {
+					"$ref": "#/definitions/CSPDirective_v3",
+					"description": "Specify other directives that will be append to the Content Security Policy headers."
+				}
+			}
+		},
+		"DatabaseProvider": {
+			"description": "Information about environment database provider",
+			"type": "object",
+			"properties": {
+				"name": {
+					"type": "string",
+					"default": "",
+					"description": "Name of the database provider"
+				}
+			}
+		},
+		"DeploymentZone": {
+			"description": "Hold information about deployment zone",
+			"type": "object",
+			"properties": {
+				"key": {
+					"type": "string",
+					"default": "",
+					"description": "Key of the deployment zone"
+				},
+				"name": {
+					"type": "string",
+					"default": "",
+					"description": "Name of the deployment zone"
+				},
+				"isDefault": {
+					"type": "boolean",
+					"example": false,
+					"description": "True if the deployment zone its the Default in the environment"
+				},
+				"deploymentTechnology": {
+					"type": "string",
+					"default": "",
+					"description": "Name of deployment technology"
+				}
+			}
+		},
+		"DownloadLink": {
+			"description": "The link for the application binary file.",
+			"type": "object",
+			"properties": {
+				"url": {
+					"type": "string",
+					"default": "",
+					"description": "The link for the application binary file.\n"
+				},
+				"expires": {
+					"type": "string",
+					"format": "date-time",
+					"example": "2014-12-31T23:59:59.938Z",
+					"description": "The expiration date and time of the returned link."
+				}
+			}
+		},
+		"DownloadLink_v3": {
+			"description": "The link for the application binary file.",
+			"type": "object",
+			"properties": {
+				"url": {
+					"type": "string",
+					"default": "",
+					"description": "The link for the application binary file.\n"
+				},
+				"expires": {
+					"type": "string",
+					"format": "date-time",
+					"example": "2014-12-31T23:59:59.938Z",
+					"description": "The expiration date and time of the returned link."
+				},
+				"downloadKey": {
+					"type": "string",
+					"default": "",
+					"description": "The download identifier"
+				}
+			}
+		},
+		"EnviromentRolePermissions_v3": {
+			"description": "Pair of Role and permissions",
+			"type": "object",
+			"properties": {
+				"roleKey": {
+					"type": "string",
+					"default": "",
+					"description": "Role unique identifier"
+				},
+				"permissionLevel": {
+					"type": "integer",
+					"example": 0,
+					"format": "int32",
+					"description": "Level permission of  an environment"
+				},
+				"canCreateApplications": {
+					"type": "boolean",
+					"example": false,
+					"description": "True, if the role allows to create applications"
+				},
+				"canAddDependenciesToSystem": {
+					"type": "boolean",
+					"example": false,
+					"description": "True, if the role allows to add dependencies to system"
+				}
+			}
+		},
+		"Environment_v3": {
+			"description": "An environment and its information.",
+			"type": "object",
+			"properties": {
+				"key": {
+					"type": "string",
+					"default": "",
+					"description": "Unique identifier of the environment."
+				},
+				"name": {
+					"type": "string",
+					"default": "",
+					"description": "Name of the environment."
+				},
+				"osVersion": {
+					"type": "string",
+					"default": "",
+					"description": "Platform Server version. [X.X.X.X]"
+				},
+				"order": {
+					"type": "integer",
+					"example": 0,
+					"format": "int32",
+					"description": "The order of the environment as registered in Lifetime."
+				},
+				"detailsUrl": {
+					"type": "string",
+					"default": "",
+					"description": "The URL to access the environment details in LifeTime."
+				},
+				"hostName": {
+					"type": "string",
+					"default": "",
+					"description": "Hostname of the environment as registered."
+				},
+				"useHttps": {
+					"type": "boolean",
+					"example": false,
+					"description": "Indicates if connections to the environment are made using HTTPS."
+				},
+				"environmentType": {
+					"type": "string",
+					"default": "",
+					"description": "Indicates the type of the environment. [Development | Test | Production]"
+				},
+				"numberOfFrontEnds": {
+					"type": "integer",
+					"example": 0,
+					"format": "int32",
+					"description": "Number of front-end servers in the environment."
+				},
+				"applicationServerType": {
+					"type": "string",
+					"default": "",
+					"description": "Stack of the application server. [.NET | JAVA]"
+				},
+				"applicationServer": {
+					"type": "string",
+					"default": "",
+					"description": "Application server in use. [IIS | JBoss | WebLogic]"
+				},
+				"databaseProvider": {
+					"type": "string",
+					"default": "",
+					"description": "Type of database provider. [SqlServer | Oracle]"
+				},
+				"isCloudEnvironment": {
+					"type": "boolean",
+					"example": false,
+					"description": "Indicates if the environment is running on a cloud service."
+				},
+				"isOffline": {
+					"type": "boolean",
+					"example": false,
+					"description": "Gives information about the status of the environment: offline if true and online otherwise."
+				}
+			}
+		},
+		"EnvironmentConfigurationPatchResponse_v3": {
+			"description": "Structure to hold the response of environment configuration patch.",
+			"type": "object",
+			"properties": {
+				"success": {
+					"type": "boolean",
+					"example": false,
+					"description": "True if there are no errors updating any csp directives."
+				},
+				"environmentKey": {
+					"type": "string",
+					"default": "",
+					"description": "Unique environment identifier"
+				},
+				"errorDirectives": {
+					"type": "array",
+					"items": {
+						"type": "string",
+						"default": ""
+					},
+					"description": "list of errors"
+				},
+				"needsRecompilation": {
+					"type": "boolean",
+					"example": false,
+					"description": "True if needs recompilation."
+				},
+				"addedDataDirectives": {
+					"type": "array",
+					"items": {
+						"type": "string",
+						"default": ""
+					},
+					"description": "List of added data directives"
+				},
+				"addedSelfDirectives": {
+					"type": "array",
+					"items": {
+						"type": "string",
+						"default": ""
+					},
+					"description": "List of added self directives"
+				},
+				"addedInternalDirectives": {
+					"type": "array",
+					"items": {
+						"type": "string",
+						"default": ""
+					},
+					"description": "List of added internal directives"
+				},
+				"addedGapDirectives": {
+					"type": "array",
+					"items": {
+						"type": "string",
+						"default": ""
+					},
+					"description": "List of added gap directives"
+				}
+			}
+		},
+		"EnvironmentConfigurations": {
+			"description": "",
+			"type": "object",
+			"properties": {
+				"cspDirectives": {
+					"$ref": "#/definitions/CSPDirectives_v3",
+					"description": "Configurations about Content Security Policy."
+				},
+				"parallelDeployment": {
+					"$ref": "#/definitions/ParallelDeployment",
+					"description": "Hold information about parallel deployment"
+				},
+				"deploymentZone": {
+					"$ref": "#/definitions/DeploymentZone",
+					"description": "Hold information about deployment zone"
+				},
+				"maintenanceMode": {
+					"$ref": "#/definitions/MaintenanceMode",
+					"description": "Information about maintenance mode"
+				},
+				"databaseProvider": {
+					"$ref": "#/definitions/DatabaseProvider",
+					"description": "Information about environment database provider"
+				},
+				"applicationTemplates": {
+					"$ref": "#/definitions/ApplicationTemplates",
+					"description": "Information about application templates"
+				}
+			},
+			"required": [
+				"parallelDeployment"
+			]
+		},
+		"EnvironmentPatchResponse_v3": {
+			"description": "Structure to hold the response of environment patch.",
+			"type": "object",
+			"properties": {
+				"success": {
+					"type": "boolean",
+					"example": false,
+					"description": "True if there are no errors updating any csp directives."
+				},
+				"environmentKey": {
+					"type": "string",
+					"default": "",
+					"description": "Unique environment identifier"
+				},
+				"errorDirectives": {
+					"type": "array",
+					"items": {
+						"type": "string",
+						"default": ""
+					},
+					"description": "list of errors"
+				},
+				"needsRecompilation": {
+					"type": "boolean",
+					"example": false,
+					"description": "True if needs recompilation."
+				},
+				"addedDataDirectives": {
+					"type": "array",
+					"items": {
+						"type": "string",
+						"default": ""
+					},
+					"description": "List of added data directives"
+				},
+				"addedSelfDirectives": {
+					"type": "array",
+					"items": {
+						"type": "string",
+						"default": ""
+					},
+					"description": "List of added self directives"
+				},
+				"addedInternalDirectives": {
+					"type": "array",
+					"items": {
+						"type": "string",
+						"default": ""
+					},
+					"description": "List of added internal directives"
+				},
+				"addedGapDirectives": {
+					"type": "array",
+					"items": {
+						"type": "string",
+						"default": ""
+					},
+					"description": "List of added gap directives"
+				}
+			}
+		},
+		"EnvironmentRegistration_Users_v3": {
+			"description": "List of imported users",
+			"type": "object",
+			"properties": {
+				"username": {
+					"type": "string",
+					"default": "",
+					"description": "Username of an IT user."
+				},
+				"name": {
+					"type": "string",
+					"default": "",
+					"description": "Name of an IT user."
+				},
+				"email": {
+					"type": "string",
+					"default": "",
+					"description": "Email of an IT user."
+				}
+			},
+			"required": [
+				"username",
+				"name",
+				"email"
+			]
+		},
+		"EnvironmentRegistration_v3": {
+			"description": "Environment information needed to registration process",
+			"type": "object",
+			"properties": {
+				"environmentName": {
+					"type": "string",
+					"default": "",
+					"description": "Name that identifies the environment in LifeTime."
+				},
+				"environmentAddress": {
+					"type": "string",
+					"default": "",
+					"description": "Address that LifeTime will use to connect with the environment"
+				},
+				"serviceCenterUsername": {
+					"type": "string",
+					"default": "",
+					"description": "Username of a Service Center user with administrator privileges"
+				},
+				"serviceCenterPassword": {
+					"type": "string",
+					"default": "",
+					"description": "Password of a Service Center user with administrator privileges"
+				},
+				"lifeTimeAddress": {
+					"type": "string",
+					"default": "",
+					"description": "Address that the environment will use to communicate with LifeTime"
+				},
+				"environmentPosition": {
+					"type": "integer",
+					"example": 0,
+					"format": "int32",
+					"description": "The staging position order of the environment in Lifetime"
+				},
+				"overridePreviousLifetime": {
+					"type": "boolean",
+					"example": false,
+					"description": "If true, the environment registration will overrides the previous LifeTime of the environment (when the environment is already registered in another LifeTime)"
+				},
+				"environmentRolePermissions": {
+					"type": "array",
+					"items": {
+						"$ref": "#/definitions/EnviromentRolePermissions_v3"
+					},
+					"description": "List of roles and permissions"
+				}
+			},
+			"required": [
+				"environmentName",
+				"environmentAddress",
+				"serviceCenterUsername",
+				"serviceCenterPassword",
+				"lifeTimeAddress",
+				"environmentPosition"
+			]
+		},
+		"EnvironmentRegistrationOutput": {
+			"description": "Output data of an environment registration",
+			"type": "object",
+			"properties": {
+				"environmentKey": {
+					"type": "string",
+					"default": "",
+					"description": "Unique environment identifier"
+				},
+				"importedUsers": {
+					"type": "array",
+					"items": {
+						"$ref": "#/definitions/EnvironmentRegistration_Users_v3"
+					},
+					"description": "List of imported users"
+				}
+			}
+		},
+		"Error": {
+			"type": "object",
+			"properties": {
+				"errorCode": {
+					"type": "string",
+					"default": "OS-LT-API-00000",
+					"description": "Error identifier for easier identification."
+				},
+				"title": {
+					"type": "string",
+					"description": "Title of the error."
+				},
+				"errors": {
+					"type": "array",
+					"items": {
+						"type": "string",
+						"description": "Full detail of the error"
+					}
+				},
+				"status": {
+					"type": "integer",
+					"default": 500,
+					"description": "Status code raised with the error."
+				}
+			}
+		},
+		"IdentityProvider": {
+			"description": "",
+			"type": "object",
+			"properties": {
+				"key": {
+					"type": "string",
+					"default": ""
+				},
+				"name": {
+					"type": "string",
+					"default": ""
+				},
+				"type": {
+					"type": "string",
+					"default": "",
+					"description": "This attribute is used to identity the type of the provider, OIDC, ADAuth, etc... and will be used for creating new ODC providers."
+				},
+				"configurationURL": {
+					"type": "string",
+					"default": ""
+				},
+				"clientId": {
+					"type": "string",
+					"default": ""
+				},
+				"scopes": {
+					"type": "array",
+					"items": {
+						"type": "string",
+						"default": ""
+					}
+				},
+				"isActive": {
+					"type": "boolean",
+					"example": false
+				},
+				"claims": {
+					"$ref": "#/definitions/IdentityProviderClaims"
+				}
+			}
+		},
+		"IdentityProvider_Secret": {
+			"description": "",
+			"type": "object",
+			"properties": {
+				"secret": {
+					"type": "string",
+					"default": ""
+				}
+			}
+		},
+		"IdentityProviderClaims": {
+			"description": "",
+			"type": "object",
+			"properties": {
+				"usernameClaim": {
+					"type": "string",
+					"default": ""
+				},
+				"nameClaim": {
+					"type": "string",
+					"default": ""
+				},
+				"emailClaim": {
+					"type": "string",
+					"default": ""
+				}
+			}
+		},
+		"ListAppConfigurations": {
+			"description": "List fo app configurations",
+			"type": "object",
+			"properties": {
+				"results": {
+					"type": "array",
+					"items": {
+						"$ref": "#/definitions/AppConfiguration"
+					},
+					"description": "Results of the listing of app configurations."
+				},
+				"page": {
+					"$ref": "#/definitions/Page",
+					"description": "Pagination, to give informations about other records to be retrieved."
+				}
+			}
+		},
+		"ListApplication": {
+			"description": "List of Applications",
+			"type": "object",
+			"properties": {
+				"results": {
+					"type": "array",
+					"items": {
+						"$ref": "#/definitions/Application_v3"
+					},
+					"description": "Results of the list of applications."
+				},
+				"page": {
+					"$ref": "#/definitions/Page",
+					"description": "Pagination, to give informations about other records to be retrieved."
+				}
+			}
+		},
+		"ListApplicationVersion": {
+			"description": "List of Application Versions",
+			"type": "object",
+			"properties": {
+				"results": {
+					"type": "array",
+					"items": {
+						"$ref": "#/definitions/ApplicationVersion_v3"
+					},
+					"description": "List of Application Versions"
+				},
+				"page": {
+					"$ref": "#/definitions/Page",
+					"description": "Pagination, to give informations about other records to be retrieved."
+				}
+			}
+		},
+		"ListEnvironment": {
+			"description": "List of environments and pagination information",
+			"type": "object",
+			"properties": {
+				"results": {
+					"type": "array",
+					"items": {
+						"$ref": "#/definitions/Environment_v3"
+					},
+					"description": "Results of the list of environments."
+				},
+				"page": {
+					"$ref": "#/definitions/Page",
+					"description": "Pagination, to give informations about other records to be retrieved."
+				}
+			}
+		},
+		"ListIdentityProvider": {
+			"description": "",
+			"type": "object",
+			"properties": {
+				"results": {
+					"type": "array",
+					"items": {
+						"$ref": "#/definitions/IdentityProvider"
+					}
+				},
+				"page": {
+					"$ref": "#/definitions/Page"
+				}
+			}
+		},
+		"ListModule": {
+			"description": "List of modules",
+			"type": "object",
+			"properties": {
+				"results": {
+					"type": "array",
+					"items": {
+						"$ref": "#/definitions/Module_v3"
+					},
+					"description": "List of modules"
+				},
+				"page": {
+					"$ref": "#/definitions/Page",
+					"description": "Pagination, to give informations about other records to be retrieved."
+				}
+			}
+		},
+		"ListModuleVersion": {
+			"description": "List of module versions",
+			"type": "object",
+			"properties": {
+				"result": {
+					"type": "array",
+					"items": {
+						"$ref": "#/definitions/ModuleVersion_v3"
+					},
+					"description": "List of module version"
+				},
+				"page": {
+					"$ref": "#/definitions/Page",
+					"description": "Pagination, to give informations about other records to be retrieved."
+				}
+			}
+		},
+		"ListRunningApplication": {
+			"description": "A paginated list of applications running in the environments.",
+			"type": "object",
+			"properties": {
+				"results": {
+					"type": "array",
+					"items": {
+						"$ref": "#/definitions/RunningApplication_v3"
+					}
+				},
+				"page": {
+					"$ref": "#/definitions/Page"
+				}
+			}
+		},
+		"MaintenanceMode": {
+			"description": "Information about maintenance mode",
+			"type": "object",
+			"properties": {
+				"isOffline": {
+					"type": "boolean",
+					"example": false,
+					"description": "True if the environment in maitenance mode"
+				}
+			}
+		},
+		"Message": {
+			"description": "Message structure related to an operation.",
+			"type": "object",
+			"properties": {
+				"message": {
+					"type": "string",
+					"default": "",
+					"description": "The message retrieved during the operation."
+				}
+			}
+		},
+		"MobileAppStatusInEnv_v3": {
+			"description": "Status of mobile application in a given environment.",
+			"type": "object",
+			"properties": {
+				"environmentKey": {
+					"type": "string",
+					"default": "",
+					"description": "Environment unique identifier."
+				},
+				"nativePlatform": {
+					"type": "string",
+					"default": "",
+					"description": "Name of native platform. [Android | iOS]"
+				},
+				"versionNumber": {
+					"type": "string",
+					"default": "",
+					"description": "The version number, like for example 1.5.4, of the native build. It is used to be able to map the version to the version in the Andoid or iOS store."
+				},
+				"hasBinaryAvailable": {
+					"type": "boolean",
+					"example": false,
+					"description": "True if the binary of the application is available for the current configuration."
+				},
+				"isConfigured": {
+					"type": "boolean",
+					"example": false,
+					"description": "True if the application is configured."
+				},
+				"isConfigurationChanged": {
+					"type": "boolean",
+					"example": false,
+					"description": "True if the configuration of the Mobile Application has changed in the environment."
+				},
+				"isModified": {
+					"type": "boolean",
+					"example": false,
+					"description": "True if the Native Hash of the Mobile Application does not match the one in the AppVersionNativeBuild baseline."
+				},
+				"lastBuildMABSVersion": {
+					"type": "string",
+					"default": "",
+					"description": "The MABS version used in the most recent build"
+				}
+			}
+		},
+		"MobileVersion_v3": {
+			"description": "A mobile version and its information.",
+			"type": "object",
+			"properties": {
+				"nativePlatform": {
+					"type": "string",
+					"default": "",
+					"description": "Name of native platform. [Android | iOS]"
+				},
+				"versionNumber": {
+					"type": "string",
+					"default": "",
+					"description": "The version number, like for example 1.5.4, of the native build. It is used to be able to map the version to the version in the Andoid or iOS store."
+				},
+				"versionDescription": {
+					"type": "string",
+					"default": "",
+					"description": "The description of the mobile version."
+				}
+			}
+		},
+		"Module_v3": {
+			"description": "Module information and the status in the environments where the modules are running.",
+			"type": "object",
+			"properties": {
+				"key": {
+					"type": "string",
+					"default": "",
+					"description": "Module unique identifier."
+				},
+				"name": {
+					"type": "string",
+					"default": "",
+					"description": "Name of the module."
+				},
+				"description": {
+					"type": "string",
+					"default": "",
+					"description": "Description of the module."
+				},
+				"kind": {
+					"type": "string",
+					"default": "",
+					"description": "Module type (eSpace or Extension)."
+				},
+				"moduleStatusInEnv": {
+					"type": "array",
+					"items": {
+						"$ref": "#/definitions/ModuleStatusInEnv_v3"
+					},
+					"description": "Status of the module in environments"
+				}
+			}
+		},
+		"ModuleStatusInEnv_v3": {
+			"description": "Status of module in a given environment.",
+			"type": "object",
+			"properties": {
+				"applicationKey": {
+					"type": "string",
+					"default": "",
+					"description": "Application unique identifier."
+				},
+				"environmentKey": {
+					"type": "string",
+					"default": "",
+					"description": "Environment unique identifier."
+				},
+				"moduleVersionKey": {
+					"type": "string",
+					"default": "",
+					"description": "Module version unique identifier."
+				},
+				"moduleName": {
+					"type": "string",
+					"default": ""
+				},
+				"consistencyStatus": {
+					"type": "string",
+					"default": "",
+					"description": "Indicates the module consistency status."
+				},
+				"consistencyStatusMessages": {
+					"type": "string",
+					"default": "",
+					"description": "Messages regarding the consistency status of the module."
+				},
+				"createdByKey": {
+					"type": "string",
+					"default": "",
+					"description": "Unique identifier of the user that created the module, publically accessible"
+				},
+				"createdByUsername": {
+					"type": "string",
+					"default": "",
+					"description": "Username of the user who created the module."
+				},
+				"createdOn": {
+					"type": "string",
+					"format": "date-time",
+					"example": "2014-12-31T23:59:59.938Z",
+					"description": "When was the module created."
+				}
+			}
+		},
+		"ModuleVersion_v3": {
+			"description": "Module version and its information.",
+			"type": "object",
+			"properties": {
+				"key": {
+					"type": "string",
+					"default": "",
+					"description": "Module version unique identifier."
+				},
+				"moduleKey": {
+					"type": "string",
+					"default": "",
+					"description": "Module unique identifier."
+				},
+				"createdOn": {
+					"type": "string",
+					"format": "date-time",
+					"example": "2014-12-31T23:59:59.938Z",
+					"description": "Date and time of the module version creation."
+				},
+				"createdByKey": {
+					"type": "string",
+					"default": "",
+					"description": "Unique identifier of the user that created the version, publically accessible"
+				},
+				"createdByName": {
+					"type": "string",
+					"default": "",
+					"description": "Name of the user that created the version."
+				},
+				"createdByUsername": {
+					"type": "string",
+					"default": "",
+					"description": "Username of the user that created the version."
+				},
+				"generalHash": {
+					"type": "string",
+					"default": "",
+					"description": "Non-unique hash of the module version. Can be used to validate if two module versions have semantic differences."
+				},
+				"directUpgradeFromHash": {
+					"type": "string",
+					"default": "",
+					"description": "If this module version is the result of a direct upgrade of another version, then this field contains the key of that version"
+				}
+			}
+		},
+		"Page": {
+			"description": "Pagination information",
+			"type": "object",
+			"properties": {
+				"limit": {
+					"type": "integer",
+					"example": 0,
+					"format": "int32",
+					"description": "Specifies the maximum number of rows to be returned in the response."
+				},
+				"offset": {
+					"type": "integer",
+					"example": 0,
+					"format": "int32",
+					"description": "Specifies the number of rows to skip before starting to return data from the query."
+				},
+				"nextPageOffset": {
+					"type": "integer",
+					"example": 0,
+					"format": "int32",
+					"description": "The starting index of the next set of records to be skipped in the subsequent query."
+				},
+				"totalResults": {
+					"type": "integer",
+					"example": 0,
+					"format": "int32",
+					"description": "Total count of records matching the query, ignoring the maximum record limit."
+				},
+				"totalPages": {
+					"type": "integer",
+					"example": 0,
+					"format": "int32",
+					"description": "Total number of pages calculated based on the total results and the records per page."
+				}
+			}
+		},
+		"ParallelDeployment": {
+			"description": "Hold information about parallel deployment",
+			"type": "object",
+			"properties": {
+				"createParallelDeployment": {
+					"type": "boolean",
+					"example": false,
+					"description": "[Starting 11.25.3] Enables or disables parallel deployment creation for the environment."
+				},
+				"parallelDeploymentLimit": {
+					"type": "integer",
+					"example": 0,
+					"format": "int32",
+					"description": "Limit of parallel deployments for the environment"
+				}
+			},
+			"required": [
+				"createParallelDeployment",
+				"parallelDeploymentLimit"
+			]
+		},
+		"Patch": {
+			"description": "Represents a single patch operation to partially update a resource, specifying the operation type, the target field path, and the new value to apply",
+			"type": "object",
+			"properties": {
+				"op": {
+					"type": "string",
+					"default": "",
+					"description": "The operation to perform. Supported values: 'add', 'remove', 'replace', 'move', 'copy', or 'test'."
+				},
+				"path": {
+					"type": "string",
+					"default": "",
+					"description": "The path to the configuration property to be updated. It is expected to receive something like this: example for CSP update: /CSPDirectives/label_of_Security_CSP_Directive_Table (ex:base-uri)/value; For maintenance mode: /MaintenanceModeSetting/attribute(it could be \"IsMaintenanceModeEnabled\" or \"Reason\")"
+				},
+				"value": {
+					"type": "string",
+					"default": "",
+					"description": "The new value to apply to the specified path."
+				}
+			}
+		},
+		"RunningApplication_v3": {
+			"description": "An application running in an environment.",
+			"type": "object",
+			"properties": {
+				"environmentKey": {
+					"type": "string",
+					"default": "",
+					"description": "Key of the environment where the application is running."
+				},
+				"environmentName": {
+					"type": "string",
+					"default": "",
+					"description": "Name of the environment where the application is running."
+				},
+				"applicationKey": {
+					"type": "string",
+					"default": "",
+					"description": "Key of the application."
+				},
+				"applicationName": {
+					"type": "string",
+					"default": "",
+					"description": "Name of the application."
+				},
+				"baseApplicationVersionKey": {
+					"type": "string",
+					"default": "",
+					"description": "Key of the application version running in the environment."
+				},
+				"baseApplicationVersionLabel": {
+					"type": "string",
+					"default": "",
+					"description": "Label of the application version running in the environment."
+				},
+				"isModified": {
+					"type": "boolean",
+					"example": false,
+					"description": "True when the application was changed in the environment after the base version was tagged."
+				},
+				"lastPublished": {
+					"type": "string",
+					"format": "date-time",
+					"example": "2014-12-31T23:59:59.938Z",
+					"description": "Date and time of the last publish of the application in the environment."
+				},
+				"consistencyStatus": {
+					"type": "string",
+					"default": "",
+					"description": "Consistency status of the application in the environment."
+				},
+				"consistencyStatusMessages": {
+					"type": "string",
+					"default": "",
+					"description": "Messages detailing the consistency status."
+				}
+			}
+		},
+		"SimpleError": {
+			"description": "Information about error",
+			"type": "object",
+			"properties": {
+				"errorMessage": {
+					"type": "string",
+					"default": "",
+					"description": "Error Message"
+				},
+				"isError": {
+					"type": "boolean",
+					"example": false,
+					"description": "True if is error"
+				}
+			}
+		},
+		"SolutionCreate_v3": {
+			"description": "The details of a request to create a solution in an environment.",
+			"type": "object",
+			"properties": {
+				"solutionName": {
+					"type": "string",
+					"default": "",
+					"description": "The name of the solution."
+				},
+				"applicationKeys": {
+					"type": "array",
+					"items": {
+						"type": "string",
+						"default": ""
+					},
+					"description": "The list of application keys to be included in the solution."
+				},
+				"includeReferences": {
+					"type": "boolean",
+					"example": false,
+					"description": "Flag that indicates if the applications referenced by the applications included in the solution should also be included."
+				}
+			},
+			"required": [
+				"applicationKeys"
+			]
+		},
+		"SourceCode": {
+			"description": "Source Code structure",
+			"type": "object",
+			"properties": {
+				"applicationKey": {
+					"type": "string",
+					"default": "",
+					"description": "Application unique identifier."
+				},
+				"moduleKey": {
+					"type": "string",
+					"default": "",
+					"description": "Module unique identifier."
+				},
+				"environmentKey": {
+					"type": "string",
+					"default": "",
+					"description": "Environment unique identifier."
+				},
+				"packageKey": {
+					"type": "string",
+					"default": "",
+					"description": "Source Code binary unique identifier"
+				}
+			}
+		},
+		"SourceCode_Output": {
+			"description": "Source Code information",
+			"type": "object",
+			"properties": {
+				"sourceCode": {
+					"$ref": "#/definitions/SourceCode",
+					"description": "Source Code structure"
+				},
+				"status": {
+					"$ref": "#/definitions/SourceCode_Status_v3",
+					"description": "Information of source code status."
+				}
+			}
+		},
+		"SourceCode_Status_v3": {
+			"description": "Information of source code status.",
+			"type": "object",
+			"properties": {
+				"status": {
+					"type": "string",
+					"default": "",
+					"description": "Status of source code operations"
+				},
+				"packageKey": {
+					"type": "string",
+					"default": "",
+					"description": "Source Code binary unique identifier"
+				},
+				"messages": {
+					"type": "array",
+					"items": {
+						"$ref": "#/definitions/SourceCodeMessage"
+					},
+					"description": "List of messages from Source Code operations"
+				}
+			}
+		},
+		"SourceCodeMessage": {
+			"description": "Message structure for Source Code operatiosn",
+			"type": "object",
+			"properties": {
+				"message": {
+					"type": "string",
+					"default": "",
+					"description": "Generic message with operational information."
+				},
+				"detail": {
+					"type": "string",
+					"default": "",
+					"description": "Detailed message with operational information."
+				},
+				"extraInfo": {
+					"type": "string",
+					"default": "",
+					"description": "Extra Info regarding source code operation."
+				},
+				"type": {
+					"type": "string",
+					"default": "",
+					"description": "Type of the message"
+				}
+			}
+		},
+		"Status": {
+			"description": "",
+			"type": "object",
+			"properties": {
+				"status": {
+					"type": "string",
+					"default": "",
+					"description": "The status of the operation."
+				},
+				"info": {
+					"type": "string",
+					"default": "",
+					"description": "Extra detail about the status of the operation. Not always applicable."
+				},
+				"messages": {
+					"type": "array",
+					"items": {
+						"$ref": "#/definitions/Message"
+					},
+					"description": "The list of messages related with the operation."
+				}
+			},
+			"required": [
+				"messages"
+			]
+		},
+		"Template_v3": {
+			"description": "",
+			"type": "object",
+			"properties": {
+				"key": {
+					"type": "string",
+					"default": ""
+				},
+				"name": {
+					"type": "string",
+					"default": ""
+				},
+				"description": {
+					"type": "string",
+					"default": ""
+				},
+				"applicationKind": {
+					"type": "string",
+					"default": ""
+				}
+			}
+		}
+	}
+}

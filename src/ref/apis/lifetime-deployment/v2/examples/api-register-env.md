@@ -1,9 +1,11 @@
 ---
-summary: Explore how to use the LifeTime API in OutSystems 11 (O11) to register environments and manage role-based permissions.
+summary: Explore how to use the LifeTime API v2 in OutSystems 11 (O11) to register environments and manage role-based permissions.
 tags:
+  - Authorization
   - Infrastructure
   - REST
   - Roles
+  - Web services
 locale: en-us
 guid: fa3c3a72-304f-4171-b85a-77e614a20326
 topic:
@@ -19,9 +21,10 @@ outsystems-tools:
 coverage-type:
   - remember
   - apply
+isautopublish: true
 ---
 
-# Register an Environment using the LifeTime API
+# Register an environment using the LifeTime API v2
 
 In this example we will perform the following generic steps using API calls:
 

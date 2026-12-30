@@ -19,9 +19,10 @@ coverage-type:
   - apply
 topic:
   - manage-lifetime-environments
+isautopublish: true
 ---
 
-# Unregister an Environment using the LifeTime API
+# Unregister an environment using the LifeTime API v2
 
 In this example we will perform the following generic steps using API calls:
 

@@ -1,5 +1,5 @@
 ---
-summary: Explore troubleshooting steps for downloading application source code in OutSystems 11 (O11).
+summary: Explore troubleshooting steps for downloading application source code using the LifeTime API v2 in OutSystems 11 (O11).
 tags:
   - REST
   - Troubleshooting
@@ -20,11 +20,12 @@ coverage-type:
   - remember
   - apply
   - unblock
+isautopublish: true
 ---
 
 # Unable to download the source code of an application
 
-This article explains how you can troubleshoot if you are getting an error [downloading the source code package of an application](api-request-code.md).
+This article explains how you can troubleshoot if you are getting an error using the LifeTime API v2 to [download the source code package of an application](api-request-code.md).
 
 ## Step 1: Check if the user has Open and Debug over the application
 

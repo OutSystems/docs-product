@@ -1,10 +1,12 @@
 ---
-summary: OutSystems 11 (O11) provides a range of APIs for application integration, extension, and system management.
+summary: OutSystems API catalog covers OutSystems 11 (O11) references for process management, integrations, JavaScript, databases, security, and LifeTime.
 tags:
   - Business Processes
   - Extensions
   - JavaScript
   - REST
+  - SOAP
+  - Web services
 locale: en-us
 guid: f2cb6eb8-b4dc-437a-9838-0fca9cad116b
 app_type: traditional web apps, mobile apps, reactive web apps
@@ -20,6 +22,7 @@ coverage-type:
   - remember
 topic:
   - outsystems-api-catalog
+isautopublish: true
 ---
 
 # OutSystems APIs
@@ -42,7 +45,7 @@ Check here the available APIs:
 | --- | --- | --- |
 | [Charts API](auto/charts-api.final.md) | Referenced module | Allows you to plot charts for the web and mobile devices. |
 
-## Client-side Behavior
+## Client-side behavior
 
 | API Name | Available As | Description |
 | --- | --- | --- |
@@ -63,17 +66,17 @@ Check here the available APIs:
 | --- | --- | --- |
 | [Emails API](emails-api.md) | Referenced system module | Allows you to access data about your Emails. |
 
-## End User Management
+## End-user management
 
 | API Name | Available As | Description |
 | --- | --- | --- |
 | [Users API](auto/users-api.final.md) | Referenced module | Allows you to programmatically manage OutSystems Users and Roles. |
 
-## Infrastructure and IT Users management
+## Infrastructure and IT users management
 
 | API Name | Available As | Description |
 | --- | --- | --- |
-| [LifeTime API](auto/lifetime-deployment-api-v2.final.md) | REST API | Allows you to manage applications, modules, environments and deployments of your OutSystems infrastructure. |
+| [LifeTime API](lifetime-deployment/intro.md) | REST API | Allows you to manage applications, modules, environments, deployments, and users of your OutSystems infrastructure. |
 | [LifeTime Services API](auto/lifetime-services-api.final.md) | SOAP web services | Provides you functionality to manage the infrastructure made available by OutSystems. |
 | [LifeTime SDK](auto/lifetime-sdk.final.md) | Referenced module | API for extending the LifeTime functionality including developing your own plug-ins. |
 
@@ -88,7 +91,7 @@ Check here the available APIs:
 | [SAP Extensibility API](sap-extensibility-api.md) | .NET libraries | API that enables you to customize your connection and calls to SAP remote functions through an extension. |
 | [SOAP Extensibility API](soap-extensibility-api.md) | .NET classes | API that enables you to modify the SOAP connection, request and/or response message using .NET code.<br/>Applicable to consumed SOAP Web Services created in OutSystems 11. |
 
-## Monitoring and Traceability
+## Monitoring and traceability
 
 | API Name | Available As | Description |
 | --- | --- | --- |
@@ -108,7 +111,7 @@ Check here the available APIs:
 | --- | --- | --- |
 | [System Actions](auto/system-actions.final.md) | Referenced system module | Contains client and server actions that allow you to operate on system elements like lists and activities. |
 
-## Security and Cryptography
+## Security and cryptography
 
 | API Name | Available As | Description |
 | --- | --- | --- |

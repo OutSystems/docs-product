@@ -13,6 +13,7 @@ figma: https://www.figma.com/file/eFWRZ0nZhm5J5ibmKMak49/Reference?node-id=2322:
 audience:
   - Developer
   - Front-end developer
+  - Platform administrator
 outsystems-tools:
   - service studio
   - service center
@@ -72,7 +73,7 @@ Deploying an app and its modules from one environment to another implies that th
 
 ![Flowchart illustrating the deployment process of an app using LifeTime](images/deploy-lt.png "LifeTime App Deployment Flowchart")
 
-You can deploy your apps [using LifeTime](../../deploying-apps/deploy-an-application.md) or [using the LifeTime API](../apis/lifetime-deployment/examples/api-deploy-app.md).  
+You can deploy your apps [using LifeTime](../../deploying-apps/deploy-an-application.md) or [using the LifeTime API](../apis/lifetime-deployment/v2/examples/api-deploy-app.md).  
 
 ## Republish
 

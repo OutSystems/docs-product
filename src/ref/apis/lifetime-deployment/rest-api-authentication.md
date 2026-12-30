@@ -29,15 +29,17 @@ isautopublish: true
 
 # REST API authentication
 
-To invoke the REST methods of [LifeTime API](<../auto/lifetime-deployment-api-v2.final.md>) you will need a special type of account, called a **service account**.
+To invoke the REST methods of [LifeTime API](intro.md) you need a dedicated type of account, called a **service account**.
 
-A service account is a special account created in LifeTime used in machine-to-machine interactions with OutSystems. Service accounts follow the same permission model of regular user accounts, using roles and teams to define access privileges.
+A service account is a dedicated account created in LifeTime used in machine-to-machine interactions with OutSystems. Service accounts follow the same permission model of regular user accounts, using roles and teams to define access privileges.
 
 After creating a service account, LifeTime provides you with an **authentication token** string that you need to include in all REST API requests. Each authentication token contains all the required information to authenticate a specific service account.
 
+You can use the same service accounts to authenticate [LifeTime API v2](../auto/lifetime-deployment-api-v2.final.md) and [LifeTime API v3](../auto/lifetime-deployment-api-v3.md) requests.
+
 From LifeTime 11.16.0 and Platform Server 11.18.0 onwards, service accounts can also be used in [Performance Monitoring API](<../performancemonitoring-api.md>).
 
-## Security considerations
+## Security considerations {#security}
 
 All REST API method calls are audited and can be traced back to the service account through the authorization token in the request. The logs can be viewed in LifeTime in the activity log of the service account.
 
@@ -49,7 +51,7 @@ Take the following security considerations into account when using OutSystems RE
 
 The following sections show how to manage service accounts and tokens and how to authenticate REST API calls.
 
-## Creating a service account
+## Creating a service account {#create}
 
 To create a service account in LifeTime, do the following:
 
@@ -73,13 +75,13 @@ To create a service account in LifeTime, do the following:
 
     **Note**: As a security measure, the authentication token is only shown once. If you lose the token, you must generate a new one. In LifeTime 11.29.0 and later, the previous token remains valid for 24 hours after a new one is generated, giving you time to update your integrations. In earlier versions, the previous token is immediately revoked. For this overlap to also apply to Performance Monitoring API calls, the target environment must be running Platform Server 11.41.3 or later — on earlier versions, the previous token is revoked immediately at the Platform Server level.
 
-## Authenticating REST API calls
+## Authenticating REST API calls {#authenticate}
 
 To authenticate each REST API method call you will need to provide the authentication token of an active service account. The token should be included as an additional HTTP header of the REST API request, according to the following format:
 
     Authorization: Bearer <authentication_token>
 
-## Revoking an authentication token
+## Revoking an authentication token {#revoke}
 
 If you need to rotate or revoke a given authentication token, generate a new token for the corresponding service account as follows. In LifeTime 11.29.0 and later, the previous token is not immediately revoked — it remains valid for 24 hours to allow a smooth transition.
 

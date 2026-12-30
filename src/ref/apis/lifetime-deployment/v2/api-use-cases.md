@@ -1,5 +1,5 @@
 ---
-summary: Explore real-world examples of using LifeTime API methods in OutSystems 11 (O11) for tasks like application deployment and versioning.
+summary: Explore real-world examples of using LifeTime API v2 methods in OutSystems 11 (O11) for tasks like application deployment and versioning.
 locale: en-us
 guid: dcf82210-2b59-420c-9014-81f80f0d907a
 app_type: traditional web apps, mobile apps, reactive web apps
@@ -23,11 +23,12 @@ coverage-type:
   - apply
 topic:
   - lifetime-api-examples
+isautopublish: true
 ---
 
-# LifeTime API Examples
+# LifeTime API v2 examples
 
-See some real-world scenarios of using a set of LifeTime API methods to perform common tasks like:
+See some real-world scenarios of using a set of [LifeTime API v2](../../auto/lifetime-deployment-api-v2.final.md) methods to perform common tasks like:
 
 * [Create a new application version](examples/api-new-app-version.md)
 * [Deploy an application](examples/api-deploy-app.md)

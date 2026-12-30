@@ -2063,26 +2063,39 @@
             - href: ref/apis/javascript/modules/rolecheck.md
             - href: ref/apis/javascript/classes/validation.md
             - href: ref/apis/javascript/classes/view.md
-        # LifeTime API v2
-        - href: ref/apis/auto/lifetime-deployment-api-v2.final.md
+        # LifeTime API
+        - href: ref/apis/lifetime-deployment/intro.md
         - topics:
             - href: ref/apis/lifetime-deployment/rest-api-authentication.md
-            - href: ref/apis/lifetime-deployment/api-use-cases.md
+            - href: ref/apis/auto/lifetime-deployment-api-v3.md
             - topics:
-                - href: ref/apis/lifetime-deployment/examples/api-new-app-version.md
-                - href: ref/apis/lifetime-deployment/examples/api-deploy-app.md
-                - href: ref/apis/lifetime-deployment/examples/api-block-app-deploy.md
-                - href: ref/apis/lifetime-deployment/examples/api-rollback-mobile-app.md 
-                - href: ref/apis/lifetime-deployment/examples/api-deploy-infrastructure.md
-                - href: ref/apis/lifetime-deployment/examples/api-map-database-connections.md
-                - href: ref/apis/lifetime-deployment/examples/api-request-code.md
+                - href: ref/apis/lifetime-deployment/v3/api-v3-use-cases.md
                 - topics:
-                    - href: ref/apis/lifetime-deployment/examples/api-unable-to-download-code.md                
-                - href: ref/apis/lifetime-deployment/examples/api-register-env.md
-                - href: ref/apis/lifetime-deployment/examples/api-unregister-env.md
-
-        # LifeTime API v1
-        - href: ref/apis/auto/lifetime-deployment-api-v1.final.md
+                    - href: ref/apis/lifetime-deployment/v3/examples/api-v3-create-app.md
+                    - href: ref/apis/lifetime-deployment/v3/examples/api-v3-list-apps.md
+                    - href: ref/apis/lifetime-deployment/v3/examples/api-v3-search-apps.md
+                    - href: ref/apis/lifetime-deployment/v3/examples/api-v3-set-maintenance-mode.md
+                    - href: ref/apis/lifetime-deployment/v3/examples/api-v3-register-activate-idp.md
+                    - href: ref/apis/lifetime-deployment/v3/examples/api-v3-reconfigure-idp.md
+                    - href: ref/apis/lifetime-deployment/v3/examples/api-v3-revert-builtin-auth.md
+                    - href: ref/apis/lifetime-deployment/v3/examples/api-v3-list-idps.md
+                - href: ref/apis/lifetime-deployment/v3/migrate-v2-to-v3.md
+            - href: ref/apis/auto/lifetime-deployment-api-v2.final.md
+            - topics:
+                - href: ref/apis/lifetime-deployment/v2/api-use-cases.md
+                - topics:
+                    - href: ref/apis/lifetime-deployment/v2/examples/api-new-app-version.md
+                    - href: ref/apis/lifetime-deployment/v2/examples/api-deploy-app.md
+                    - href: ref/apis/lifetime-deployment/v2/examples/api-block-app-deploy.md
+                    - href: ref/apis/lifetime-deployment/v2/examples/api-rollback-mobile-app.md
+                    - href: ref/apis/lifetime-deployment/v2/examples/api-deploy-infrastructure.md
+                    - href: ref/apis/lifetime-deployment/v2/examples/api-map-database-connections.md
+                    - href: ref/apis/lifetime-deployment/v2/examples/api-request-code.md
+                    - topics:
+                        - href: ref/apis/lifetime-deployment/v2/examples/api-unable-to-download-code.md
+                    - href: ref/apis/lifetime-deployment/v2/examples/api-register-env.md
+                    - href: ref/apis/lifetime-deployment/v2/examples/api-unregister-env.md
+            - href: ref/apis/auto/lifetime-deployment-api-v1.final.md
         - href: ref/apis/auto/lifetime-sdk.final.md
         - href: ref/apis/auto/lifetime-services-api.final.md
         - href: ref/apis/outsystems-api-preloader-api.md

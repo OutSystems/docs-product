@@ -5,6 +5,7 @@ tags:
   - External Authentication
   - IdP
   - OIDC
+  - Platform administrator
   - SSO
 locale: en-us
 guid: 1730AE44-3570-4CA9-81BE-032CCF2D12B5
@@ -22,13 +23,20 @@ topic:
   - change-authentication-provider
   - local-administrator-setup
   - map-external-auth-users
+isautopublish: true
 ---
 
 # Configuring LifeTime authentication
 
+<div class="info" markdown="1">
+
+You can also perform this configuration using the [LifeTime API v3](../../../ref/apis/auto/lifetime-deployment-api-v3.md). Refer to [Register and activate an identity provider](../../../ref/apis/lifetime-deployment/v3/examples/api-v3-register-activate-idp.md) for an example.
+
+</div>
+
 To configure the external provider (OIDC) in LifeTime, follow these steps:
 
-1. Access the Lifetime console.
+1. Access the LifeTime console.
 
 1. Go to **User Management** > **Authentication Settings** and click **Add OpenId Connect Provider**.
 
@@ -154,7 +162,7 @@ If an OpenId Connect provider is activated before the LifeTime upgrade, to gain 
 
 Only one external identity provider method can be active at a time. When you activate one authentication mechanism, you automatically deactivate the currently active external identity provider.
 
-## Managing Users
+## Managing users
 
 The auto-provisioning of IT Users is not available. Therefore, you must create users manually even though OIDC providers can authenticate users regardless of their presence in LifeTime. The platform still requires that users exist in LifeTime so that they can be identified correctly when they successfully log in using the external IdP.
 

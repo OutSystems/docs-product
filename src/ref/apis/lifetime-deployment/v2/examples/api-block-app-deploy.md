@@ -1,5 +1,5 @@
 ---
-summary: Learn how to block applications from being deployed to environments using the LifeTime API in OutSystems 11 (O11).
+summary: Learn how to block applications from being deployed to environments using the LifeTime API v2 in OutSystems 11 (O11).
 locale: en-us
 guid: bcd187f6-c00a-409b-9e57-86c9781fb88a
 app_type: traditional web apps, mobile apps, reactive web apps
@@ -23,8 +23,9 @@ coverage-type:
   - apply
 topic:
   - block-app-deployment
+isautopublish: true
 ---
-# Block an app from deployment using the LifeTime API
+# Block an app from deployment using the LifeTime API v2
 
 To block an app from deployment using the APIs, follow these steps:
 

@@ -1,5 +1,5 @@
 ---
-summary: Learn how OutSystems 11 (O11) enables secure API-based source code retrieval for compliance and security integration in regulated industries for your applications and modules.
+summary: Learn how OutSystems 11 (O11) enables secure source code retrieval using the LifeTime API v2 for compliance and security integration in regulated industries for your applications and modules.
 locale: en-us
 guid: c0f22c7d-ac63-4704-b50f-97a3c697da44
 app_type: traditional web apps, mobile apps, reactive web apps
@@ -22,20 +22,21 @@ coverage-type:
 topic:
   - download-source-code
   - review-sast-findings
+isautopublish: true
 ---
 
-# Download source code
+# Download source code using the LifeTime API v2
 
 Highly regulated industries typically have internal organizational security and compliance policies that they must comply with. Frequently, these procedures include employing specific static code analysis tools to test applications security.
 
-The OutSystems platform provides an API that enables you to download the generated code for the current running apps and modules. The source code package returned by the API contains the following:
+The LifeTime API v2 enables you to download the generated code for the current running apps and modules. The source code package returned by the API contains the following:
 
 * **App**: Server-side code and the native code if it's a mobile application
 * **Module**: Server-side code
 
-With this capability, you can extend OutSystems's built-in security capabilities by integrating your preferred Static Application Security Testing (SAST) tool. This supports your security and compliance needs, facilitating integration into continuous deployment pipelines, where automated application source code security validations occur across multiple CI/CD stages.
+With this capability, you can extend OutSystems built-in security capabilities by integrating your preferred Static Application Security Testing (SAST) tool. This supports your security and compliance needs, facilitating integration into continuous deployment pipelines, where automated application source code security validations occur across multiple CI/CD stages.
 
-<div class = "info" markdown="1">
+<div class="info" markdown="1">
 
 Take into account the following notes:
 
@@ -245,7 +246,7 @@ The response contains the link to download the source code package of the applic
 
 ### Step 6: Download package
 
-Use the URL obtained from [Use download link](#step-5-get-download-link) and get the source code package of the application. The download link is a call to a Lifetime API. The authentication token is mandatory for the request. The API method "template" URL used to download the application source code package is:
+Use the URL obtained from [Use download link](#step-5-get-download-link) and get the source code package of the application. The download link is a call to a LifeTime API. The authentication token is mandatory for the request. The API method "template" URL used to download the application source code package is:
 
 `GET /lifetimeapi/rest/v2/downloads/{DownloadKey}`
 
@@ -426,7 +427,7 @@ The response contains the link to download the source code package of the module
 
 ### Step 6: Download package
 
-Use the URL obtained from [Use download link](#step-5-get-download-link) and get the source code package of the module. The download link is a call to a Lifetime API. The authentication token is mandatory for the request. The API method "template" URL used to download the source code package is:
+Use the URL obtained from [Use download link](#step-5-get-download-link) and get the source code package of the module. The download link is a call to a LifeTime API. The authentication token is mandatory for the request. The API method "template" URL used to download the source code package is:
 
 `GET /lifetimeapi/rest/v2/downloads/{DownloadKey}`
 

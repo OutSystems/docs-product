@@ -1,5 +1,5 @@
 ---
-summary: Learn how to map logical databases to database connections using the LifeTime API in OutSystems 11 (O11).
+summary: Learn how to map logical databases to database connections using the LifeTime API v2 in OutSystems 11 (O11).
 locale: en-us
 guid: f4b0e6fd-f612-4773-8e37-d2693ef6a005
 app_type: traditional web apps, mobile apps, reactive web apps
@@ -10,6 +10,8 @@ coverage-type:
   - apply
 tags:
   - Deploy
+  - Extensions
+  - External Databases
   - REST
 audience:
   - Platform administrator
@@ -18,8 +20,9 @@ outsystems-tools:
   - lifetime
 topic:
   - map-dbs-via-lifetime-api
+isautopublish: true
 ---
-# Map logical database to database connections using the LifeTime API
+# Map logical database to database connections using the LifeTime API v2
 
 In this example, perform the following generic steps using API calls:
 
@@ -31,7 +34,7 @@ In this example, perform the following generic steps using API calls:
 
 <div class="info" markdown="1">
 
-To map database connections using the LifeTime API you need LifeTime version 11.21.1, or higher.
+To map database connections using the LifeTime API v2 you need LifeTime version 11.21.1, or higher.
 
 </div>
 

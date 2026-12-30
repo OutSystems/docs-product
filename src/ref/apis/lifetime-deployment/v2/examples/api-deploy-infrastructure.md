@@ -1,10 +1,10 @@
 ---
-summary: Explore how OutSystems 11 (O11) enables app publishing across infrastructures using the LifeTime API for continuous deployment and governance.
+summary: Explore how OutSystems 11 (O11) enables app publishing across infrastructures using the LifeTime API v2 for continuous deployment and governance.
 locale: en-us
 guid: 8abfd804-e5d3-4765-a33c-8030ee2327a2
 app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
-figma:
+figma: https://www.figma.com/design/eFWRZ0nZhm5J5ibmKMak49/Reference?node-id=3035-240
 tags:
   - CI/CD
   - Deploy
@@ -22,15 +22,16 @@ coverage-type:
   - apply
 topic:
   - deploy-app-via-lifetime-api
+isautopublish: true
 ---
 
-# Publish an app across infrastructures using the LifeTime API
+# Publish an app across infrastructures using the LifeTime API v2
 
 With built-in download and publish capabilities, you can easily move app or solution files from your source environment to your target environment, even across different infrastructures. This facilitates continuous deployment at scale and strengthens governance within the Center of Excellence (CoE).
 
 <div class="info" markdown="1">
 
-To publish an app across infrastructures using the LifeTime API you need LifeTime version 11.22.0, or higher.
+To publish an app across infrastructures using the LifeTime API v2 you need LifeTime version 11.22.0, or higher.
 
 </div>
 
@@ -66,7 +67,7 @@ For the use-case of publishing apps from one infrastructure to another, consider
 * Deployment plans created via the LifeTime API will be shown in the LifeTime interface as read-only.
 * While publishing apps directly to production environments is possible, this option is disabled by default. This scenario can be enabled by changing the following setting, which can be found on [LifeTime settings.](https://hostname/lifetime/Settings.aspx)
 
-![Screenshot of the LifeTime deployment settings with the option to allow deployment of binaries to production environments toggled off.](images/deploy_apps_or_soutions.png "LifeTime Deployment Settings")
+![Screenshot of the LifeTime deployment settings with the option to allow deployment of binaries to production environments toggled off.](images/deploy-apps-solutions-lt.png "LifeTime Deployment Settings")
 
 The following are example API calls (requests and responses) for each step.
 

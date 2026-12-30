@@ -1,5 +1,5 @@
 ---
-summary: This article details how to rollback a mobile app to a previous version using the LifeTime API in OutSystems 11 (O11).
+summary: This article details how to rollback a mobile app to a previous version using the LifeTime API v2 in OutSystems 11 (O11).
 locale: en-us
 guid: 9e68edab-dc6e-4606-b3b8-ceb4f1c2d406
 app_type: traditional web apps, mobile apps, reactive web apps
@@ -20,9 +20,10 @@ coverage-type:
   - apply
 topic:
   - deploy-app-via-lifetime-api
+isautopublish: true
 ---
 
-# Rollback a Mobile App using the LifeTime API
+# Rollback a mobile app using the LifeTime API v2
 
 In this example we will rollback a mobile application deployed between the **Quality Assurance** environment and the **Production** environment to a previous version. For that, we will perform the following generic steps using API calls:
 

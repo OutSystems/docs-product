@@ -3,6 +3,7 @@ summary: Update SAML 2.0 login and logout flows in OutSystems 11 (O11) for React
 tags:
   - Authentication
   - End-user Authentication
+  - External Authentication
   - SAML
 locale: en-us
 guid: 11596936-2e31-4503-a83c-02513439f95d

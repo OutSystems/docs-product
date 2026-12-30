@@ -3,6 +3,7 @@ summary: Explore application composition in OutSystems 11 (O11), focusing on mod
 tags:
   - Architecture
   - Deploy
+  - Extensions
   - Lifecycle
   - Modular Programming
 guid: dd85b743-88c8-4cba-8214-de594cffeefa

@@ -1,8 +1,6 @@
 ---
 summary: OutSystems 11 (O11) mandates UTC time zone settings across all servers, impacting application development.
 tags:
-  - Data
-  - Debugging
   - Forge
   - Infrastructure
   - Settings

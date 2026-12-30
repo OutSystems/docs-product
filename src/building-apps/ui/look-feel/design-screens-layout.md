@@ -4,8 +4,6 @@ tags:
   - Blocks
   - Front-End
   - Layouts
-  - Mobile app
-  - OutSystems UI
   - Screens
   - UI
 locale: en-us

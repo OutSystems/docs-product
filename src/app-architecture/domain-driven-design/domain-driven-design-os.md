@@ -1,5 +1,5 @@
 ---
-summary: OutSystems 11 (O11) introduces features that support Domain Driven Design (DDD) to help users architect complex systems effectively.
+summary: OutSystems 11 (O11) domain-driven design covers domain decomposition, ownership, service interfaces, coupling, and architecture validation.
 tags:
   - Architecture
   - Best Practices

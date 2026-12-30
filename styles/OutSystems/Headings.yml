@@ -70,6 +70,7 @@ exceptions:
   - Case Management framework
   - Cloud Connector
   - Cloud demo
+  - Cloud Messaging plugin
   - CMf
   - Code Quality
   - Common plugin
@@ -274,6 +275,7 @@ exceptions:
   - Claude Haiku 4.5
   - Confluence
   - Cordova
+  - CocoaPods
   - Cursor
   - DB2
   - Docker

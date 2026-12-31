@@ -1,10 +1,12 @@
 ---
 summary: Learn how to apply and propagate a hotfix in OutSystems 11 (O11) to ensure seamless updates across environments without downtime.
 tags:
+  - Debugging
   - Deploy
   - Development lifecycle
   - Lifecycle
   - Quality Assurance
+  - Testing
 locale: en-us
 guid: e79dfbfc-4c0b-4239-ae8d-824f5da95d2d
 app_type: traditional web apps, mobile apps, reactive web apps

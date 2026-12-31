@@ -10,6 +10,9 @@ tags:
   - Multi-Tenant
   - Optimization
   - Performance
+  - SOAP
+  - Traditional Web
+  - Web services
 audience:
   - Developer
   - Front-end developer

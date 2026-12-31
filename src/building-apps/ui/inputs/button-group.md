@@ -2,6 +2,9 @@
 summary: Radio Group and Button Group widgets in OutSystems 11 (O11) let you bind a variable to a single-choice input across Reactive Web, Mobile, and Traditional Web apps.
 tags:
   - Forms
+  - Front-End
+  - Mobile app
+  - Screens
   - Traditional Web
   - UI
   - Widgets

@@ -17,8 +17,12 @@ audience:
   - Platform administrator
   - Tech lead
 tags:
+  - Android
+  - Deploy
+  - iOS
   - Mobile app
   - Native App
+  - Settings
 outsystems-tools:
   - service center
 helpids:

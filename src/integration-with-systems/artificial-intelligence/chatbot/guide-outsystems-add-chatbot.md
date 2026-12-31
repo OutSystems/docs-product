@@ -5,7 +5,6 @@ tags:
   - Blocks
   - Front-End
   - Screens
-  - Troubleshooting
   - UI
 locale: en-us
 guid: 4d218bfe-d4ed-474f-bc58-2b4573911a31

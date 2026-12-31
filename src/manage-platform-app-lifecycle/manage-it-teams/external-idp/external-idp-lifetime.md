@@ -4,6 +4,7 @@ tags:
   - Authentication
   - External Authentication
   - IdP
+  - IT Users
   - OIDC
   - Platform administrator
   - SSO

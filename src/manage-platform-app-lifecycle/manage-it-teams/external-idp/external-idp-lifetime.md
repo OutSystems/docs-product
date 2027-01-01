@@ -6,7 +6,7 @@ tags:
   - IdP
   - IT Users
   - OIDC
-  - Platform administrator
+  - Settings
   - SSO
 locale: en-us
 guid: 1730AE44-3570-4CA9-81BE-032CCF2D12B5

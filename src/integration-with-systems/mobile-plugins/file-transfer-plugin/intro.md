@@ -1,9 +1,11 @@
 ---
 summary: File transfer plugin for OutSystems mobile and PWA apps lets you download and upload files in the background, with progress tracking via events.
 tags:
+  - Asynchronous Processes
   - Blocks
   - Cordova
   - Events
+  - File Storage
   - Mobile app
   - Plugins
 locale: en-us

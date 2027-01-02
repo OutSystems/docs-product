@@ -1,5 +1,5 @@
 ---
-summary: OutSystems 11 (O11) supports external authentication providers for IT users, allowing integration with systems like Active Directory and LDAP.
+summary: OutSystems 11 (O11) external authentication lets you map IT users, configure providers, and test propagation across environments.
 tags:
   - Active Directory
   - Authentication

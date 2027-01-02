@@ -1,5 +1,5 @@
 ---
-summary: OutSystems 11 (O11) File Plugin enables file and folder management within mobile app sandboxes.
+summary: OutSystems 11 (O11) File Plugin v4 shows how to write, copy, list, and manage files in mobile app sandboxes.
 tags:
   - Cordova
   - Extensions

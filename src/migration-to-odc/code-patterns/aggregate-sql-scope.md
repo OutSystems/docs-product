@@ -1,5 +1,5 @@
 ---
-summary: Learn more about how to fix Aggregates and SQL nodes not identified after converting to ODC.
+summary: OutSystems Developer Cloud (ODC) aggregate scope, fix TrueChange errors by keeping aggregates and SQL nodes in their declared If branch.
 tags:
   - Aggregates
   - Logic

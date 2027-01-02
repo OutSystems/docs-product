@@ -4,6 +4,7 @@ locale: en-us
 summary: Learn how to ensure all O11 end users have valid and unique email addresses before converting to ODC.
 figma:
 coverage-type:
+  - apply
   - unblock
 topic:
 app_type: reactive web apps,mobile apps
